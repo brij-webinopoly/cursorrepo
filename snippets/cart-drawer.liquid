@@ -1,0 +1,100 @@
+<div id="dropdown-cart" class="js-popup-cart-ajax" data-popup-content> 
+  <div class="continue-shoping">
+    <span class="back_arrow">
+      <svg xmlns="http://www.w3.org/2000/svg" width="10" height="13" viewBox="0 0 10 13" fill="none">
+        <path d="M9 1L1 6.77778L9 12.5556" stroke="black" stroke-opacity="0.5"/>
+      </svg>
+    </span>
+    <span>SHOPPING BAG</span>
+    <a><i class="cs-font clever-icon-close"></i></a></div>
+    <div class="cart-empty">
+     <div class="empty-cart"> 
+     <h3> OH NO, YOUR BAG IS EMPTY.</h3>
+     <p>Get started by discovering our best sellers that we think you'll love.</p>   
+     </div>
+     <p class="continue-shopping-btn"><a class="btn" href="https://jadetrau.com/collections/best-sellers">SHOP BEST SELLERS</a></p>
+    </div>
+  <div class="mini_cart_header">
+    <ol class="cart-list">  
+      {% for item in cart.items %}
+      <li  data-hulkapps-lineitem class="item" id="cart-item-{{item.id}}">
+        <a href="{{item.url}}" title="{{item.title}}" class="product-image fdf"><img src="{{ item.image | product_img_url: 'master' }}" alt="{{item.title}}"></a>
+        <div class="product-inner">
+
+          <p class="product-name"><a href="{{item.url}}">{{ item.product.title }}</a></p>
+          <div class="option">
+            {% if item.product.variants.size != 0 %}
+            {% unless item.variant.title contains 'Default' %}
+            <small>{{ item.variant.title }}</small>
+            {% endunless %}
+            {% endif %}
+          </div>
+          {% if item.line_level_discount_allocations.size > 0 %}
+            <ul class="discounts list-unstyled" role="list" aria-label="{{ 'customer.order.discount' | t }}">
+              {%- for discount in item.line_level_discount_allocations -%}
+                <li class="discounts__discount">
+                  <svg class="icon icon-discount" viewBox="0 0 12 12"><path fill="currentColor" fill-rule="evenodd" d="M7 0h3a2 2 0 0 1 2 2v3a1 1 0 0 1-.3.7l-6 6a1 1 0 0 1-1.4 0l-4-4a1 1 0 0 1 0-1.4l6-6A1 1 0 0 1 7 0m2 2a1 1 0 1 0 2 0 1 1 0 0 0-2 0" clip-rule="evenodd"/></svg>
+                  <span>{{ discount.discount_application.title | escape }} (-{{- discount.amount | money -}})</span>
+                </li>
+              {%- endfor -%}
+            </ul>
+          {% endif %}
+          <div class="cart-collateral">
+            <div class="col-8 p-0">
+              {% comment %}<span class="qty-cart">{{ 'header.qty' | t }}:  {{item.quantity}}</span>{% endcomment %}
+              <span  data-hulkapps-ci-price data-key='{{item.key}}' class="price">
+                {% comment %} {{item.price | money}} {% endcomment %}
+                {%- if item.original_line_price != item.final_line_price -%}
+                  <dl class="cart-item__discounted-prices">
+                    <dd>
+                      <s class="cart-item__old-price price price--end">
+                        {{ item.original_line_price | money }}
+                      </s>
+                    </dd>
+                    <dd class="price price--end">
+                      {{ item.final_line_price | money }}
+                    </dd>
+                  </dl>
+                {%- else -%}
+                  <span class="price price--end">
+                    {{ item.original_line_price | money }}
+                  </span>
+                {%- endif -%}
+
+              </span>
+            </div>
+            <div class="col-4 p-0 q-cart"> 
+                <span class="qty-cart">{{ 'header.qty' | t }}:  {{item.quantity}}</span>
+                
+            </div>
+          </div>
+          <a href="javascript:void(0)" title="Remove Item" class="btn-remove">×</a>
+        </div>
+      </li>
+      {% endfor %}
+    </ol>
+    <div class="wrap-btcart">
+      <div class="summary">                
+        <p class="total">
+          <span class="label" style="color:#000">{{ 'header.total' | t }}:</span>
+          <span class="price">{{cart.total_price | money}}</span> 
+        </p>
+      </div>
+      {% if settings.calculte_free_shipping %}
+      <div class="progres-cart">
+        <div class="progressbar">
+          <div class="less-than-ten"> </div>
+          <p class="cart-congrats"><i class="cs-font clever-icon-truck"></i>Spend <span class="moneys">${{settings.calculte_free_shipping_number}}.00</span> to get Free Shipping</p>
+          <p class="full-free-ship"><i class="cs-font clever-icon-truck"></i>Free Shipping</p>
+        </div>
+      </div>
+      {% endif %}
+      <div class="actions">
+        <a href="/checkout" class="uppercase arimo shippingtaxes">Shipping & taxes calculated at checkout</a>
+        <button class="btn harman_btn4" onclick="window.location='/checkout'"><span data-hover="{{ 'header.checkout' | t }}">{{ 'header.checkout' | t }}</span></button>
+        <div class="view-cart"><a class="harman_btn4" href="/cart"><span data-hover="{{ 'header.viewcart' | t }}">{{ 'header.viewcart' | t }} (<span class="cart-count1">{{ cart.item_count }}</span>)</span></a></div>
+        
+      </div>
+    </div>
+  </div>
+</div>

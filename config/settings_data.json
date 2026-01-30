@@ -1,0 +1,3328 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "current": {
+    "favicon": "shopify://shop_images/JT_Favicon-25.png",
+    "layout_width_body": false,
+    "body_rtl": false,
+    "display_breadcrumb": false,
+    "breadcrumb_padding_top": 10,
+    "breadcrumb_padding_bottom": 10,
+    "display_backgound_images": false,
+    "breadcrumb_align": "center",
+    "home_block_title_7": "Coming Soon",
+    "home_block_sub_title_7": "",
+    "home_block_countdown_7": "",
+    "body_color": "#000000",
+    "body_link_color": "#000000",
+    "body_link_color_hover": "#efefef",
+    "bg_body_color": "#ffffff",
+    "promotion_box_bg_color": "#000000",
+    "promotion_box_color": "#ffffff",
+    "bg_header_top_color": "#000000",
+    "header_top_text_color": "#ffffff",
+    "header_top_link_color": "#ffffff",
+    "header_top_link_color_hover": "#efefef",
+    "bg_header_color": "#ffffff",
+    "background_megamenu_ticky": "#ffffff",
+    "link_megamenu_ticky": "#000000",
+    "link_hover_megamenu_ticky": "#7d7d7d",
+    "color_megamenu_ticky_text_cart": "#ffffff",
+    "color_megamenu_ticky_icon_cart": "#efefef",
+    "link_color_levertop": "#ffffff",
+    "link_color_levertop_hover": "#ffffff",
+    "background_dropdown": "#ffffff",
+    "link_color_title": "#ffffff",
+    "link_color_sub_menu": "#636363",
+    "link_color_sub_menu_hover": "#636363",
+    "white_slider_headding_1": "#ffffff",
+    "white_slider_headding_2": "#ffffff",
+    "white_slider_headding_3": "#ffffff",
+    "dark_slider_headding_1": "#000000",
+    "dark_slider_headding_2": "#000000",
+    "dark_slider_headding_3": "#000000",
+    "bg_footer_color": "#a2ba7a",
+    "footer_title_color": "#000000",
+    "footer_text_color": "#000000",
+    "footer_link_color": "#000000",
+    "footer_link_hover": "#7d7d7d",
+    "sale_tag_color": "#000000",
+    "sale_tag_bordercolor": "#000000",
+    "Second_sale_tag_bg_color": "#ffe0c0",
+    "new_tag_color": "#ffffff",
+    "new_tag_bordercolor": "#000000",
+    "Second_new_tag_bg_color": "#59b210",
+    "price_color_compare": "#959595",
+    "price_color": "#000000",
+    "breadcrumb_bg_color": "#f6f8fa",
+    "breadcrumb_border_color": "rgba(0,0,0,0)",
+    "breadcrumb_color": "#000000",
+    "primary_button_bg_color": "#7d7d7d",
+    "primary_button_border_color": "#7d7d7d",
+    "primary_button_text_color": "#fff",
+    "primary_button_bg_color_hover": "#ffffff",
+    "primary_button_border_color_hover": "#000000",
+    "primary_button_text_color_hover": "#ffffff",
+    "second_button_bg_color": "#ffffff",
+    "second_button_border_color": "#000000",
+    "second_button_text_color": "#000000",
+    "second_button_bg_color_hover": "#000000",
+    "second_button_border_color_hover": "#000000",
+    "second_button_text_color_hover": "#fff",
+    "second_button_bg_color_3": "rgba(0,0,0,0)",
+    "second_button_border_color_3": "#000000",
+    "second_button_text_color_3": "#000000",
+    "second_button_bg_color_hover_3": "rgba(0,0,0,0)",
+    "second_button_border_color_hover_3": "#000000",
+    "second_button_text_color_hover_3": "#000000",
+    "body_font_size": 14,
+    "fonts_name_0": "https://fonts.googleapis.com/css?family=Playfair+Display:400,700|SangBleu OG Light:300,400,500,600,700",
+    "fonts_name_1": "Columbia Sans",
+    "fonts_weight_1": "400",
+    "fonts_name_2": "Columbia Sans",
+    "fonts_weight_2": "400",
+    "fonts_name_3": "Columbia Sans",
+    "fonts_weight_3": "400",
+    "fonts_name_4": "'Columbia Sans','Playfair Display', serif;",
+    "fonts_weight_4": "400",
+    "enable_transforms": "capitalize",
+    "enable_buttons": "uppercase",
+    "enable_title": "normal",
+    "enable_navigation": "uppercase",
+    "collection_layout": "colection_fulwidth",
+    "isotope_collection_results_per_page": "18",
+    "collection_results_per_row": "3",
+    "collection_infinite_scrollings": "default",
+    "collection_infinite_scrolling_text": "Load More",
+    "collection_infinite_scrolling_no_more_product_text": "All Products Loaded",
+    "colection_boder": true,
+    "colection_gutter": false,
+    "flash_sold_min_qty": 5,
+    "flash_sold_max_qty": 25,
+    "flash_sold_min_time": 3,
+    "flash_sold_max_time": 8,
+    "product_visitors_min": 10,
+    "product_visitors_max": 25,
+    "product_visitors_stroke": 4,
+    "product_visitors_interval_min": 2,
+    "product_visitors_interval_max": 6,
+    "bagde_image": "",
+    "product_text_countdown_reset_time": 2,
+    "product_text_countdown_delivery_time": 3,
+    "percent_min_value": 4,
+    "percent_max_value": 2,
+    "instock_min_value": 2,
+    "instock_max_value": 100,
+    "product_flash_sold_enable": false,
+    "show_visitors": false,
+    "show_text_countdown": false,
+    "display_spend_shipping": true,
+    "product_bagde_image": false,
+    "use_color_swatch": true,
+    "swatch_style": "image_variant",
+    "sale_label_style": "percentage_label",
+    "space_between_product": "20",
+    "product_add_tocart": false,
+    "product_collection_show_options": false,
+    "product_collection_price": true,
+    "product_collection_lable_sale": true,
+    "product_collection_lable_new": true,
+    "product_collection_countdown": false,
+    "enable_product_compare": false,
+    "enable_quickview": false,
+    "enable_wishlist": true,
+    "display_product_reviews": false,
+    "product_image_hover": true,
+    "use_scale_product_image": false,
+    "product_scale_height": "200",
+    "product_container_scale_height": "200",
+    "designoption1": "default",
+    "designoption2": "default",
+    "designoption3": "default",
+    "product_colors": "",
+    "material_name_1": "",
+    "material_1": "",
+    "material_name_2": "",
+    "material_2": "",
+    "material_name_3": "",
+    "material_3": "",
+    "material_name_4": "",
+    "material_4": "",
+    "material_name_5": "",
+    "material_5": "",
+    "material_name_6": "",
+    "material_6": "",
+    "material_name_7": "",
+    "material_7": "",
+    "material_name_8": "",
+    "material_8": "",
+    "material_name_9": "",
+    "material_9": "",
+    "material_name_10": "",
+    "material_10": "",
+    "display_popup_newsletter": false,
+    "display_popup_mobile": false,
+    "display_popup_home": true,
+    "display_popup_colection": false,
+    "display_popup_product": false,
+    "display_popup_blog": false,
+    "display_popup_article": false,
+    "display_popup_other": false,
+    "display_ajax_mailchimp": true,
+    "popup_newsletter_delay": 3,
+    "notification_cookies_cookies_life": "1",
+    "popup_newsletter_title": "Let's Be Friends",
+    "popup_newsletter_sub_title": "Sign up here to get the latest news, updates and special offers.",
+    "popup_newsletter_message": "",
+    "footer_newsletter_go": "Sign Up",
+    "mailing_list_form_action": "",
+    "social_instagram_link": "https://www.instagram.com/jadetrau/",
+    "social_facebook_link": "https://m.facebook.com/JadeTrauNY/",
+    "social_pinterest_link": "https://www.pinterest.com/jadetrau/",
+    "social_tiktok_link": "https://www.tiktok.com/@jadetrau",
+    "footer_column_4_icon_link_6": "",
+    "footer_column_4_icon_link_7": "",
+    "footer_column_4_icon_link_8": "",
+    "age_verify": false,
+    "age_verify_title": "PLEASE VERIFY YOUR AGE",
+    "age_verify_subtitle": "This website contains adult material and is only suitable for those 18 years or older.<br>Click Enter only if you are at least 18 years of age.",
+    "age_verify_link": "https://themeforest.net/user/cleversoft/portfolio",
+    "show_multiple_currencies": false,
+    "currency_format": "money_format",
+    "supported_currencies_1": "USD",
+    "supported_currencies_2": "EUR",
+    "supported_currencies_3": "",
+    "supported_currencies_4": "",
+    "supported_currencies_5": "",
+    "calculte_free_shipping_number": "4999",
+    "shipping_calculator": "Enabled",
+    "shipping_calculator_heading": "Get shipping estimates",
+    "shipping_calculator_default_country": "United States",
+    "shipping_calculator_submit_button_label": "Calculate shipping",
+    "shipping_calculator_submit_button_label_disabled": "Calculating...",
+    "cart_notes": true,
+    "ajax_cart": true,
+    "ajax_bagde": false,
+    "calculte_free_shipping": true,
+    "calculte_agree_terms": false,
+    "page_id": "",
+    "enable_might_like": true,
+    "might_like_title": "wear it with",
+    "tabnew_collection": "classic-signatures",
+    "checkout_header_image": "",
+    "checkout_logo_image": "shopify://shop_images/jadetrau_logo_redesign-01.png",
+    "checkout_logo_position": "left",
+    "checkout_logo_size": "medium",
+    "checkout_body_background_image": "",
+    "checkout_body_background_color": "#ffffff",
+    "checkout_input_background_color_mode": "white",
+    "checkout_sidebar_background_image": "",
+    "checkout_sidebar_background_color": "#efefef",
+    "checkout_heading_font": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'",
+    "checkout_body_font": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'",
+    "checkout_accent_color": "#bbbbbb",
+    "checkout_button_color": "#000000",
+    "checkout_error_color": "#e32c2b",
+    "related_products_title": "OTHER PIECES YOU'LL LOVE",
+    "footer_column_4_icon_link_1": "http://www.pinterest.com/jadetrau/",
+    "footer_column_4_icon_link_2": "https://www.instagram.com/jadetrau/",
+    "footer_column_4_icon_link_3": "",
+    "footer_column_4_icon_link_4": "http://www.pinterest.com/jadetrau/",
+    "footer_column_4_icon_link_5": "",
+    "product_ajax_preload_json": "true",
+    "enable_product_compare_features": "true",
+    "enable_product_compare_availability": "true",
+    "enable_product_compare_options": "true",
+    "enable_product_compare_vendor": "true",
+    "enable_product_compare_collection": "true",
+    "enable_product_compare_rating": "true",
+    "enable_multilang": "true",
+    "lange_1": "English",
+    "lange_2": "French",
+    "padding_background_breadcrumb": "5",
+    "white_slider_button_1": "#ffffff",
+    "white_slider_border_button_1": "#ffffff",
+    "white_slider_bg_button_1": "#ffffff",
+    "white_slider_button_2": "#ffffff",
+    "white_slider_border_button_2": "#ffffff",
+    "white_slider_bg_button_2": "#ffffff",
+    "dark_slider_button_1": "#ffffff",
+    "dark_slider_border_button_1": "#000000",
+    "dark_slider_bg_button_1": "#000000",
+    "dark_slider_button_2": "#000000",
+    "dark_slider_border_button_2": "#000000",
+    "dark_slider_bg_button_2": "rgba(0,0,0,0)",
+    "notsamewidth": "false",
+    "product_image_resize": "true",
+    "product_image_crop": "false",
+    "product_image_ratio_width": "1",
+    "product_image_ratio_height": "1.35",
+    "layout_include_weglot_app": "true",
+    "product_qv_variants": "true",
+    "material_title": "Material",
+    "product_style_images_click": "true",
+    "product_show_custom_options": "true",
+    "footer_column_4_icon_1": "cs-font clever-icon-facebook",
+    "footer_column_4_icon_2": "cs-font clever-icon-twitter",
+    "footer_column_4_icon_3": "cs-font clever-icon-pinterest",
+    "footer_column_4_icon_4": "cs-font clever-icon-googleplus",
+    "footer_column_4_icon_5": "cs-font clever-icon-youtube",
+    "display_csseditor": "false",
+    "layout_body": "body_ltr",
+    "layout_fullpage": "false",
+    "layout_fullpage_ancho": "noancho",
+    "layout_boxed": "false",
+    "bg_body_img": "none",
+    "bg_body_position_x": "left",
+    "bg_body_position_y": "top",
+    "bg_body_repeat": "repeat",
+    "bg_body_attachment": "scroll",
+    "notify_product": "true",
+    "notify_product_collection": "",
+    "notify_product_limit": "6",
+    "notify_product_delay": "10",
+    "notify_product_display": "6",
+    "country": "Melbourne, Australia | London, England | New York | Washington",
+    "timeline": "2 hours ago | 15 min ago | 40 min ago",
+    "breadcrumb_text_transform": "uppercase",
+    "enable_font": "google_font",
+    "select_option_hover_product": "option_hover_product_5",
+    "display_ticky_menu": "true",
+    "bg_footer_top_color": "#ffffff",
+    "footer_top_title_color": "#000000",
+    "footer_top_text_color": "#000000",
+    "footer_top_link_color": "#000000",
+    "footer_top_link_hover": "#f56f5e",
+    "bg_footer_bottom_color": "#282828",
+    "footer_bottom_title_color": "#aaaaaa",
+    "footer_bottom_text_color": "#aaaaaa",
+    "footer_bottom_link_color": "#aaaaaa",
+    "footer_bottom_link_hover": "#f56f5e",
+    "verticalmenu_enable": "true",
+    "verticalmenu_background_color": "#fc6a21",
+    "verticalmenu_text_color": "#ffffff",
+    "menu_headers": "",
+    "vermenuicon_enable": "true",
+    "vermenuicon_color": "#000000",
+    "vermenuicon_font_1": "cs-font clever-icon-small-diamond",
+    "vermenuicon_font_2": "cs-font clever-icon-baby-toy-2",
+    "vermenuicon_font_3": "cs-font clever-icon-online-shopping",
+    "vermenuicon_font_4": "cs-font clever-icon-tivi",
+    "vermenuicon_font_5": "cs-font clever-icon-ball",
+    "vermenuicon_font_6": "cs-font clever-icon-support",
+    "vermenuicon_font_7": "cs-font clever-icon-plane-1",
+    "vermenuicon_font_8": "cs-font clever-icon-picture",
+    "vermenuicon_font_9": "cs-font clever-icon-truck",
+    "vermenuicon_font_10": "cs-font clever-icon-horse",
+    "vermenuicon_font_11": "cs-font clever-icon-perfume",
+    "verticalmenu_title": "CATEGORIES",
+    "vermenuitem_enable_1": "true",
+    "vermenuitem_title_1": "Babies & Moms",
+    "vermenuitem_eimage_1": "true",
+    "vermenu_position_image_1": "right_bottom",
+    "vermenuitem_width_1": "950px",
+    "vermenuitem_eblocklinks_1": "true",
+    "vermenuitem_columns_blocklinks_1": "12",
+    "vermenuitem_columns_1": "4",
+    "vermenuitem_evideo_1": "false",
+    "vermenuitem_columns_blockvideo_1": "3",
+    "vermenuitem_cvideo_1": "",
+    "vermenuitem_eproduct_1": "false",
+    "vermenuitem_columns_blockproducts_1": "3",
+    "vermenuitem_tproduct_1": "",
+    "vermenuitem_cproduct_1": "",
+    "vermenuitem_nproduct_1": "3",
+    "vermenuitem_ehtml_1": "false",
+    "vermenuitem_columns_blockhtml_1": "3",
+    "vermenuitem_thtml_1": "",
+    "vermenuitem_chtml_1": "",
+    "vermenuitem_enable_2": "false",
+    "vermenuitem_title_2": "",
+    "vermenuitem_eimage_2": "false",
+    "vermenu_position_image_2": "left_top",
+    "vermenuitem_width_2": "",
+    "vermenuitem_eblocklinks_2": "false",
+    "vermenuitem_columns_blocklinks_2": "9",
+    "vermenuitem_columns_2": "3",
+    "vermenuitem_evideo_2": "false",
+    "vermenuitem_columns_blockvideo_2": "3",
+    "vermenuitem_cvideo_2": "",
+    "vermenuitem_eproduct_2": "false",
+    "vermenuitem_columns_blockproducts_2": "3",
+    "vermenuitem_tproduct_2": "",
+    "vermenuitem_cproduct_2": "",
+    "vermenuitem_nproduct_2": "3",
+    "vermenuitem_ehtml_2": "false",
+    "vermenuitem_columns_blockhtml_2": "3",
+    "vermenuitem_thtml_2": "",
+    "vermenuitem_chtml_2": "",
+    "vermenuitem_enable_3": "false",
+    "vermenuitem_title_3": "",
+    "vermenuitem_eimage_3": "false",
+    "vermenu_position_image_3": "left_top",
+    "vermenuitem_width_3": "",
+    "vermenuitem_eblocklinks_3": "false",
+    "vermenuitem_columns_blocklinks_3": "9",
+    "vermenuitem_columns_3": "4",
+    "vermenuitem_evideo_3": "false",
+    "vermenuitem_columns_blockvideo_3": "3",
+    "vermenuitem_cvideo_3": "",
+    "vermenuitem_eproduct_3": "false",
+    "vermenuitem_columns_blockproducts_3": "3",
+    "vermenuitem_tproduct_3": "",
+    "vermenuitem_cproduct_3": "",
+    "vermenuitem_nproduct_3": "3",
+    "vermenuitem_ehtml_3": "false",
+    "vermenuitem_columns_blockhtml_3": "3",
+    "vermenuitem_thtml_3": "",
+    "vermenuitem_chtml_3": "",
+    "vermenuitem_enable_4": "false",
+    "vermenuitem_title_4": "",
+    "vermenuitem_eimage_4": "false",
+    "vermenu_position_image_4": "left_top",
+    "vermenuitem_width_4": "",
+    "vermenuitem_eblocklinks_4": "false",
+    "vermenuitem_columns_blocklinks_4": "9",
+    "vermenuitem_columns_4": "4",
+    "vermenuitem_evideo_4": "false",
+    "vermenuitem_columns_blockvideo_4": "3",
+    "vermenuitem_cvideo_4": "",
+    "vermenuitem_eproduct_4": "false",
+    "vermenuitem_columns_blockproducts_4": "3",
+    "vermenuitem_tproduct_4": "",
+    "vermenuitem_cproduct_4": "",
+    "vermenuitem_nproduct_4": "3",
+    "vermenuitem_ehtml_4": "false",
+    "vermenuitem_columns_blockhtml_4": "3",
+    "vermenuitem_thtml_4": "",
+    "vermenuitem_chtml_4": "",
+    "vermenuitem_enable_5": "false",
+    "vermenuitem_title_5": "",
+    "vermenuitem_eimage_5": "false",
+    "vermenu_position_image_5": "left_top",
+    "vermenuitem_width_5": "",
+    "vermenuitem_eblocklinks_5": "false",
+    "vermenuitem_columns_blocklinks_5": "9",
+    "vermenuitem_columns_5": "4",
+    "vermenuitem_evideo_5": "false",
+    "vermenuitem_columns_blockvideo_5": "3",
+    "vermenuitem_cvideo_5": "",
+    "vermenuitem_eproduct_5": "false",
+    "vermenuitem_columns_blockproducts_5": "3",
+    "vermenuitem_tproduct_5": "",
+    "vermenuitem_cproduct_5": "",
+    "vermenuitem_nproduct_5": "3",
+    "vermenuitem_ehtml_5": "false",
+    "vermenuitem_columns_blockhtml_5": "3",
+    "vermenuitem_thtml_5": "",
+    "vermenuitem_chtml_5": "",
+    "display_none_footer": "false",
+    "product_show_popup_add_to_cart": "true",
+    "product_stock_countdown_min": "10",
+    "product_show_review_loading": "true",
+    "product_cursor": "",
+    "product_options_type_circle_color": "Color|Colour",
+    "product_options_type_circle_image": "Material",
+    "product_options_type_square_color": "Color 2|Colour 2",
+    "product_options_type_square_image": "Material 2",
+    "product_options_type_select": "Select",
+    "product_options_type_large_text": "Size",
+    "product_hide_options_without_availability": "true",
+    "product_replace_images_hover": "true",
+    "product_enable_tooltips": "true",
+    "product_enable_payment_tooltips": "true",
+    "product_enable_option_tooltips": "true",
+    "product_variant_change_on_hover": "true",
+    "product_collection_image_size": "contain",
+    "product_collection_image_height_procent": "128",
+    "product_collection_show_collections": "true",
+    "product_collection_show_title": "true",
+    "product_collection_show_price": "true",
+    "product_collection_show_sale_price_separator": "true",
+    "product_collection_show_label_in_stock": "false",
+    "product_collection_show_label_out_stock": "false",
+    "product_collection_show_label_sale": "false",
+    "product_collection_show_label_new": "false",
+    "product_collection_show_label_hot": "true",
+    "product_collection_show_button_quick_view": "true",
+    "product_collection_show_countdown": "true",
+    "product_collection_show_images_navigation": "true",
+    "product_collection_show_quantity": "true",
+    "product_collection_show_button_add_to_cart": "true",
+    "product_collection_show_button_add_to_wishlist": "true",
+    "product_collection_show_button_add_to_compare": "true",
+    "product_collection_show_reviews": "true",
+    "product_collection_hide_reviews_counter": "true",
+    "product_collection_hide_reviews_mobile_counter": "true",
+    "product_collection_hide_empty_reviews": "true",
+    "product_collection_show_sku": "true",
+    "product_collection_show_barcode": "true",
+    "product_collection_show_availability": "true",
+    "product_collection_show_type": "false",
+    "product_collection_show_vendor": "false",
+    "product_collection_show_description": "false",
+    "quick_view_layout": "1",
+    "quick_view_show_arrows": "true",
+    "quick_view_show_btn_fullscreen": "true",
+    "quick_view_enable_zoom": "true",
+    "quick_view_show_label_in_stock": "true",
+    "quick_view_show_label_out_stock": "true",
+    "quick_view_show_label_sale": "true",
+    "quick_view_show_label_new": "true",
+    "quick_view_show_label_hot": "true",
+    "quick_view_show_collections": "true",
+    "quick_view_show_title": "true",
+    "quick_view_show_price": "true",
+    "quick_view_show_sale_price_separator": "true",
+    "quick_view_show_sku": "true",
+    "quick_view_show_barcode": "true",
+    "quick_view_show_availability": "true",
+    "quick_view_show_type": "true",
+    "quick_view_show_vendor": "true",
+    "quick_view_show_reviews": "true",
+    "quick_view_hide_reviews_counter": "false",
+    "quick_view_hide_empty_reviews": "true",
+    "quick_view_show_countdown": "true",
+    "quick_view_show_stock_countdown": "true",
+    "quick_view_show_stock_countdown_range": "true",
+    "quick_view_show_text_countdown": "true",
+    "quick_view_show_visitors": "true",
+    "quick_view_show_options": "true",
+    "quick_view_show_quantity": "true",
+    "quick_view_show_size_guide": "true",
+    "quick_view_show_delivery_return": "true",
+    "quick_view_show_button_add_to_cart": "true",
+    "quick_view_show_button_add_to_wishlist": "true",
+    "quick_view_show_button_add_to_compare": "true",
+    "quick_view_show_free_shipping": "true",
+    "quick_view_show_payments": "true",
+    "quick_view_payments_type": "dark",
+    "product_show_power_by_stripe": "true",
+    "product_power_by_stripe_url": "",
+    "product_show_shopify_secure": "true",
+    "product_shopify_secure_url": "",
+    "product_show_aes_256bit": "true",
+    "product_aes_256bit_url": "",
+    "product_show_paypal": "true",
+    "product_paypal_url": "",
+    "product_show_visa": "true",
+    "product_visa_url": "",
+    "product_show_mastercard": "true",
+    "product_mastercard_url": "",
+    "product_show_discover_network": "true",
+    "product_discover_network_url": "",
+    "product_show_american_express": "true",
+    "product_american_express_url": "",
+    "product_show_mcafee_secure": "true",
+    "product_mcafee_secure_url": "",
+    "css_animation_duration": "0.3",
+    "product_hover_animation_duration": "0.3",
+    "product_hover_animation_type": "fade",
+    "promobox_animation_duration": "0.5",
+    "tooltips_animation_type": "scale",
+    "tooltips_animation_inertia": "true",
+    "tooltips_animation_show_duration": "0.2",
+    "tooltips_animation_hide_duration": "0.1",
+    "header_animation_sticky_fade_duration": "0.2",
+    "header_animation_sticky_opacity": "0.9",
+    "menu_desktop_animation_duration": "0.4",
+    "menu_mobile_animation_duration": "0.4",
+    "header_tape_animation_duration": "0.3",
+    "dropdown_animation_duration": "0.3",
+    "accordion_animation_duration": "0.4",
+    "popup_animation_duration": "0.4",
+    "notification_animation_duration": "0.4",
+    "footbar_product_animation_duration": "0.4",
+    "tabs_animation_duration": "0.4",
+    "tabs_animation_scroll_duration": "0.4",
+    "backtotop_animation_scroll_duration": "0.4",
+    "menuitem_enable_1": "true",
+    "menuitem_title_1": "shop | boutique",
+    "enable_hot_1": "false",
+    "menuitem_title_label_1": "Hot",
+    "menuitem_title_label_color_1": "#ffffff",
+    "menuitem_title_label_background_1": "#000000",
+    "header_megamenu_style_1": "megamenu_1",
+    "menuitem_fullwidth_1": "true",
+    "menuitem_width_1": "",
+    "enable_img_1": "false",
+    "menuitem_eblocklinks_1": "true",
+    "menuitem_columns_blocklinks_1": "8",
+    "menuitem_columns_1": "6",
+    "menuitem_eproduct_1": "false",
+    "menuitem_columns_blockproducts_1": "3",
+    "menuitem_tproduct_1": "",
+    "menuitem_cproduct_1": "",
+    "menuitem_nproduct_1": "3",
+    "menuitem_eimage_1": "true",
+    "menuitem_columns_blockhtml_1": "4",
+    "menu_link_image_1": "#",
+    "menuitem_enable_2": "true",
+    "menuitem_title_2": "Products | produits",
+    "enable_hot_2": "false",
+    "menuitem_title_label_2": "New",
+    "menuitem_title_label_color_2": "#ffffff",
+    "menuitem_title_label_background_2": "#666",
+    "header_megamenu_style_2": "megamenu_1",
+    "menuitem_fullwidth_2": "true",
+    "menuitem_width_2": "",
+    "enable_img_2": "false",
+    "menuitem_eblocklinks_2": "true",
+    "menuitem_columns_blocklinks_2": "8",
+    "menuitem_columns_2": "4",
+    "menuitem_eproduct_2": "false",
+    "menuitem_columns_blockproducts_2": "3",
+    "menuitem_tproduct_2": "",
+    "menuitem_cproduct_2": "",
+    "menuitem_nproduct_2": "3",
+    "menuitem_eimage_2": "true",
+    "menuitem_columns_blockhtml_2": "4",
+    "menu_link_image_2": "#",
+    "menuitem_enable_3": "false",
+    "menuitem_title_3": "Home | Accueil",
+    "enable_hot_3": "false",
+    "menuitem_title_label_3": "",
+    "menuitem_title_label_color_3": "#666",
+    "menuitem_title_label_background_3": "#666",
+    "header_megamenu_style_3": "megamenu_1",
+    "menuitem_fullwidth_3": "true",
+    "menuitem_width_3": "",
+    "enable_img_3": "false",
+    "menuitem_eblocklinks_3": "true",
+    "menuitem_columns_blocklinks_3": "12",
+    "menuitem_columns_3": "3",
+    "menuitem_eproduct_3": "false",
+    "menuitem_columns_blockproducts_3": "3",
+    "menuitem_tproduct_3": "",
+    "menuitem_cproduct_3": "",
+    "menuitem_nproduct_3": "3",
+    "menuitem_eimage_3": "false",
+    "menuitem_columns_blockhtml_3": "3",
+    "menu_link_image_3": "#",
+    "menuitem_enable_4": "true",
+    "menuitem_title_4": "blog",
+    "enable_hot_4": "false",
+    "menuitem_title_label_4": "",
+    "menuitem_title_label_color_4": "#666",
+    "menuitem_title_label_background_4": "#666",
+    "header_megamenu_style_4": "megamenu_1",
+    "menuitem_fullwidth_4": "true",
+    "menuitem_width_4": "",
+    "enable_img_4": "true",
+    "menuitem_eblocklinks_4": "true",
+    "menuitem_columns_blocklinks_4": "12",
+    "menuitem_columns_4": "2",
+    "menuitem_eproduct_4": "false",
+    "menuitem_columns_blockproducts_4": "3",
+    "menuitem_eimage_4": "false",
+    "menuitem_columns_blockhtml_4": "3",
+    "menu_link_image_4": "#",
+    "menuitem_enable_5": "false",
+    "menuitem_title_5": "",
+    "enable_hot_5": "false",
+    "menuitem_title_label_5": "",
+    "menuitem_title_label_color_5": "#666",
+    "menuitem_title_label_background_5": "#666",
+    "header_megamenu_style_5": "megamenu_1",
+    "menuitem_fullwidth_5": "false",
+    "menuitem_width_5": "",
+    "enable_img_5": "false",
+    "menuitem_eblocklinks_5": "false",
+    "menuitem_columns_blocklinks_5": "9",
+    "menuitem_columns_5": "3",
+    "menuitem_eproduct_5": "false",
+    "menuitem_columns_blockproducts_5": "3",
+    "menuitem_tproduct_5": "",
+    "menuitem_cproduct_5": "",
+    "menuitem_nproduct_5": "3",
+    "menuitem_eimage_5": "false",
+    "menuitem_columns_blockhtml_5": "3",
+    "menu_link_image_5": "#",
+    "bg_header_bottom_color": "#1c252e",
+    "header_bottom_text_color": "#ffffff",
+    "header_bottom_link_color": "#ffffff",
+    "header_bottom_link_color_hover": "#fc6a21",
+    "content_custom_canvas": "Content Text Custom",
+    "color_megamenu_ticky_icon": "#000",
+    "display_megamenu": "true",
+    "btn3_bg": "transparent",
+    "btn3_border": "#fff",
+    "btn3_text": "#fff",
+    "btn3_bg_hv": "#fff",
+    "btn3_border_hv": "#fff",
+    "btn3_text_hv": "#a499c9",
+    "sections": {
+      "header": {
+        "type": "header",
+        "blocks": {
+          "menu_block_cYDajw": {
+            "type": "menu_block",
+            "settings": {
+              "main_title": "Shop",
+              "spacer_menu": "",
+              "main_title_link": "https://jadetrau.com/collections/shop-all",
+              "menu_1": "category",
+              "menu_title_1": "CATEGORY",
+              "menu_2": "collection",
+              "menu_title_2": "COLLECTION",
+              "menu_3": "curation",
+              "menu_title_3": "GIFTS",
+              "menu_image": "shopify://shop_images/Untitled_design_c76b724d-555c-4916-a279-62205d7ed0cc.png",
+              "menu_image_link": ""
+            }
+          },
+          "menu_block_bxCeJw": {
+            "type": "menu_block",
+            "settings": {
+              "main_title": "BRIDAL",
+              "spacer_menu": "spacer_menu",
+              "main_title_link": "shopify://pages/bridal",
+              "menu_1": "bridal",
+              "menu_title_1": "",
+              "menu_2": "",
+              "menu_title_2": "",
+              "menu_3": "",
+              "menu_title_3": "",
+              "menu_image": "shopify://shop_images/Bridal_93da06c4-f385-4909-b7af-78004740dd49.jpg",
+              "menu_image_link": ""
+            }
+          },
+          "menu_block_q88FJ3": {
+            "type": "menu_block",
+            "settings": {
+              "main_title": "CUSTOM & RESTYLING",
+              "spacer_menu": "spacer_menu",
+              "main_title_link": "https://jadetrau.com/pages/guide-to-custom",
+              "menu_1": "custom-restyling",
+              "menu_title_1": "",
+              "menu_2": "",
+              "menu_title_2": "",
+              "menu_3": "",
+              "menu_title_3": "",
+              "menu_image": "shopify://shop_images/Untitled_design_508603b3-b75e-4410-a3dd-ba3bff562997.png",
+              "menu_image_link": ""
+            }
+          },
+          "menu_block_38QYPP": {
+            "type": "menu_block",
+            "settings": {
+              "main_title": "SERVICES",
+              "spacer_menu": "spacer_menu",
+              "main_title_link": "",
+              "menu_1": "services",
+              "menu_title_1": "",
+              "menu_2": "",
+              "menu_title_2": "",
+              "menu_3": "",
+              "menu_title_3": "",
+              "menu_image": "shopify://shop_images/Services.jpg",
+              "menu_image_link": ""
+            }
+          },
+          "menu_block_MXfbMM": {
+            "type": "menu_block",
+            "settings": {
+              "main_title": "ABOUT",
+              "spacer_menu": "spacer_menu",
+              "main_title_link": "https://jadetrau.com/pages/the-brand",
+              "menu_1": "about-new",
+              "menu_title_1": "",
+              "menu_2": "",
+              "menu_title_2": "",
+              "menu_3": "",
+              "menu_title_3": "",
+              "menu_image": "shopify://shop_images/About_51246f9c-e41b-4468-9e98-441c57ecd774.jpg",
+              "menu_image_link": ""
+            }
+          }
+        },
+        "block_order": [
+          "menu_block_cYDajw",
+          "menu_block_bxCeJw",
+          "menu_block_q88FJ3",
+          "menu_block_38QYPP",
+          "menu_block_MXfbMM"
+        ],
+        "settings": {
+          "logo": "shopify://shop_images/JT_Primary_Horizontal_Logo.png",
+          "logo_height_a": 39,
+          "enable_header_logosvg": true,
+          "header_logo_svg": "<svg version=\"1.1\" id=\"Layer_1\" xmlns=\"http://www.w3.org/2000/svg\" x=\"0px\" y=\"0px\" width=\"100%\" viewbox=\"0 0 1163 226\" enable-background=\"new 0 0 1163 226\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xml:space=\"preserve\">\n\n<path class=\"a\" fill=\"#ffffff\" opacity=\"1.000000\" stroke=\"none\" d=\"\nM841.284302,166.786041 \n\tC846.543274,172.693192 851.563293,178.329483 856.517334,184.023148 \n\tC857.601685,185.269318 858.450989,186.719955 860.059631,188.998917 \n\tC846.886475,188.998917 834.960449,189.076981 823.038635,188.891174 \n\tC821.686279,188.870102 819.944153,187.669708 819.081726,186.500519 \n\tC811.215759,175.837387 803.433960,165.109985 795.789124,154.287247 \n\tC793.287598,150.745773 791.220032,146.892838 789.030945,143.137543 \n\tC787.762756,140.961990 787.759033,139.713608 790.348755,137.692490 \n\tC800.126770,130.061539 810.166809,122.252098 813.950745,109.685242 \n\tC818.508606,94.547943 820.256409,79.049706 810.723145,65.230957 \n\tC807.420532,60.443672 801.301819,56.787292 795.694336,54.614197 \n\tC789.173157,52.086990 781.801086,51.755249 774.146851,50.351177 \n\tC774.146851,96.912796 774.146851,142.761917 774.146851,188.797714 \n\tC764.528442,188.797714 755.458618,188.797714 746.194458,188.797714 \n\tC746.194458,141.533554 746.194458,94.471680 746.194458,47.997852 \n\tC763.252380,47.997852 780.114868,48.044491 796.976868,47.981747 \n\tC808.555664,47.938663 819.372803,50.986134 829.528198,56.245289 \n\tC838.866516,61.081383 843.866638,69.185982 846.049561,79.404816 \n\tC850.490479,100.193314 839.610352,113.552277 824.414551,124.871620 \n\tC821.597961,126.969704 818.434570,128.602188 814.589050,130.967560 \n\tC823.367859,142.780487 832.194824,154.658142 841.284302,166.786041 \nz\"></path>\n<path class=\"a\" fill=\"#ffffff\" opacity=\"1.000000\" stroke=\"none\" d=\"\nM408.784454,65.282898 \n\tC413.680389,71.270828 419.691498,76.357529 422.712891,82.838104 \n\tC431.934845,102.618126 431.505798,123.598152 425.281403,143.927689 \n\tC418.756195,165.239761 403.170898,178.636917 381.952820,184.801102 \n\tC373.630859,187.218765 364.768066,188.458588 356.092255,188.823105 \n\tC340.967285,189.458588 325.796356,189.000000 310.322510,189.000000 \n\tC310.322510,141.787094 310.322510,94.720352 310.322510,47.000000 \n\tC311.718811,47.000000 313.305847,47.000000 314.892883,47.000000 \n\tC328.390594,47.000000 341.923553,46.384083 355.377289,47.153179 \n\tC372.881561,48.153835 390.118439,50.932262 404.724487,61.979881 \n\tC406.019287,62.959244 407.264282,64.004471 408.784454,65.282898 \nM400.000000,118.476212 \n\tC400.270447,106.812935 398.277618,95.587395 394.042847,84.679535 \n\tC384.770813,60.796909 363.617615,48.298969 338.229614,51.505787 \n\tC338.229614,95.887329 338.229614,140.276886 338.229614,185.000000 \n\tC342.413055,185.000000 346.376007,184.976593 350.338623,185.004135 \n\tC365.842621,185.111877 377.111603,177.502258 386.069031,165.550003 \n\tC396.325623,151.864151 399.378693,136.033432 400.000000,118.476212 \nz\"></path>\n<path class=\"a\" fill=\"#ffffff\" opacity=\"1.000000\" stroke=\"none\" d=\"\nM1024.996826,174.966583 \n\tC1018.996948,167.808762 1015.333618,159.574509 1015.206604,150.889328 \n\tC1014.703796,116.501144 1015.000061,82.101280 1015.000061,47.351562 \n\tC1023.481995,47.351562 1032.888794,47.351562 1043.000000,47.351562 \n\tC1043.000000,48.662418 1043.000000,50.242237 1043.000000,51.822060 \n\tC1043.000000,75.812462 1042.932739,99.803146 1043.029663,123.793152 \n\tC1043.075195,135.049927 1043.083740,146.366547 1047.005127,157.156799 \n\tC1052.084717,171.134705 1062.988403,177.580582 1076.341309,178.931686 \n\tC1084.233765,179.730270 1091.816650,178.665390 1098.682007,173.907791 \n\tC1107.058960,168.102631 1111.026611,159.495407 1113.755005,150.371307 \n\tC1119.051880,132.657700 1117.536865,114.291382 1116.671021,96.276344 \n\tC1115.911011,80.459152 1107.357544,67.099503 1098.068604,54.542011 \n\tC1096.642334,52.613792 1095.347046,50.587135 1094.040649,48.573994 \n\tC1093.904541,48.364227 1094.105347,47.935780 1094.191284,47.304955 \n\tC1103.204712,47.304955 1112.261230,47.304955 1121.777466,47.304955 \n\tC1121.843628,48.507862 1121.989258,49.930885 1121.989990,51.353981 \n\tC1122.003662,78.009987 1122.469727,104.677528 1121.815674,131.317474 \n\tC1121.450806,146.180420 1119.116699,160.929871 1110.062622,173.651398 \n\tC1102.380371,184.445618 1091.632202,189.274460 1078.877686,191.083847 \n\tC1068.346436,192.577820 1058.195557,191.617157 1047.908936,189.145248 \n\tC1038.667725,186.924545 1031.471191,181.896362 1024.996826,174.966583 \nz\"></path>\n<path class=\"a\" fill=\"#ffffff\" opacity=\"1.000000\" stroke=\"none\" d=\"\nM540.822144,168.673920 \n\tC542.917236,165.729355 544.769104,163.059006 546.620911,160.388657 \n\tC547.138123,160.661057 547.655334,160.933441 548.172485,161.205841 \n\tC547.361877,170.298035 546.551270,179.390244 545.717407,188.743546 \n\tC516.009338,188.743546 486.265289,188.743546 456.260254,188.743546 \n\tC456.260254,141.657944 456.260254,94.587990 456.260254,47.258781 \n\tC484.022064,47.258781 511.769684,47.258781 540.006165,47.258781 \n\tC541.028015,56.357212 542.054993,65.501457 543.260315,76.234146 \n\tC541.110107,74.525299 539.663757,73.898987 539.044312,72.804619 \n\tC530.493225,57.696968 516.741089,51.890312 500.261688,51.039452 \n\tC495.317810,50.784187 490.349609,51.000000 485.201355,51.000000 \n\tC485.201355,72.130188 485.201355,92.869667 485.201355,114.128777 \n\tC500.262756,113.382828 515.096008,113.017448 527.805054,101.853226 \n\tC527.805054,111.332680 527.805054,119.444008 527.805054,128.692230 \n\tC514.835571,119.657028 500.716644,116.887566 485.352478,118.211586 \n\tC485.352478,140.153137 485.352478,162.226242 485.352478,184.570541 \n\tC505.564819,186.324615 525.407837,186.079086 540.822144,168.673920 \nz\"></path>\n<path class=\"a\" fill=\"#ffffff\" opacity=\"1.000000\" stroke=\"none\" d=\"\nM70.165848,143.578156 \n\tC69.014519,150.352783 67.488785,156.717255 67.144478,163.145004 \n\tC66.793739,169.692993 69.158752,176.052200 73.510139,180.806808 \n\tC82.654007,190.797974 97.718941,188.235443 104.145081,177.518982 \n\tC108.223640,170.717438 109.748932,163.224915 109.830421,155.782181 \n\tC110.207947,121.301300 109.988663,86.813866 109.971565,52.328785 \n\tC109.971413,52.011375 109.813705,51.694046 109.438057,50.277443 \n\tC101.560120,52.867962 93.202209,54.430065 86.091141,58.289486 \n\tC79.030724,62.121414 73.224998,68.265106 66.203926,73.931778 \n\tC67.238335,65.682083 68.121216,58.656570 68.999092,51.630424 \n\tC69.278534,49.393871 69.113052,46.969837 72.540428,46.977169 \n\tC94.173691,47.023434 115.807098,47.000626 138.000000,47.000626 \n\tC138.000000,48.823971 138.000000,50.423355 138.000000,52.022739 \n\tC138.000000,84.008972 138.448318,116.003784 137.836823,147.978317 \n\tC137.451752,168.113724 125.641823,184.738647 104.649765,189.904831 \n\tC89.344994,193.671371 74.379990,192.836487 60.940296,183.424042 \n\tC47.845226,174.252960 41.388985,161.669952 42.013126,144.874634 \n\tC52.153576,142.818375 62.234627,140.774170 72.315674,138.729950 \n\tC72.776436,139.573547 73.237198,140.417130 73.697960,141.260727 \n\tC72.568611,141.905746 71.439262,142.550766 70.165848,143.578156 \nz\"></path>\n<path class=\"a\" fill=\"#ffffff\" opacity=\"1.000000\" stroke=\"none\" d=\"\nM703.653442,57.246727 \n\tC695.570801,54.600723 687.806946,52.171436 679.279480,49.503239 \n\tC679.279480,96.808777 679.279480,142.546875 679.279480,188.642288 \n\tC669.530701,188.642288 660.123474,188.642288 650.167236,188.642288 \n\tC650.167236,143.068069 650.167236,97.209496 650.167236,50.993088 \n\tC640.614746,51.202702 631.662231,52.816029 624.291138,57.614933 \n\tC617.069336,62.316677 611.172546,69.053741 603.918640,75.597115 \n\tC604.466736,69.613762 604.931885,64.367172 605.441528,59.124912 \n\tC605.534851,58.163925 605.927734,57.227161 605.981445,56.267975 \n\tC606.500061,47.000683 606.487854,47.000000 615.895386,47.000000 \n\tC651.037048,47.000000 686.178711,47.000000 721.847778,47.000000 \n\tC722.913391,56.333351 723.968567,65.575325 725.023682,74.817291 \n\tC724.579102,75.099358 724.134521,75.381424 723.689941,75.663490 \n\tC722.414246,74.284775 720.943176,73.039116 719.897217,71.503883 \n\tC715.774170,65.451988 710.522583,60.735126 703.653442,57.246727 \nz\"></path>\n<path class=\"a\" fill=\"#ffffff\" opacity=\"1.000000\" stroke=\"none\" d=\"\nM257.292297,116.718750 \n\tC263.374573,132.465637 269.188324,147.903381 275.037659,163.327667 \n\tC278.217133,171.711685 281.457123,180.072754 284.882294,188.997925 \n\tC274.674225,188.997925 264.810883,189.114883 254.957703,188.851761 \n\tC253.708481,188.818390 251.903519,187.025925 251.382339,185.657562 \n\tC242.492096,162.315735 233.902069,138.859177 224.956055,115.539116 \n\tC217.845627,97.003998 210.449203,78.575783 202.915314,60.208569 \n\tC201.600586,57.003315 198.953171,54.350471 196.964951,51.412926 \n\tC196.136078,50.188313 195.421539,48.886333 194.280273,47.000217 \n\tC206.263840,47.000217 217.254120,46.907600 228.238205,47.126656 \n\tC229.499512,47.151810 231.390030,48.661613 231.870193,49.912453 \n\tC240.362930,72.036652 248.681992,94.227531 257.292297,116.718750 \nz\"></path>\n<path class=\"a\" fill=\"#ffffff\" opacity=\"1.000000\" stroke=\"none\" d=\"\nM920.006897,66.085800 \n\tC916.316345,59.716331 912.662048,53.737320 908.548157,47.006348 \n\tC920.505920,47.006348 931.889526,46.939907 943.268799,47.131771 \n\tC944.184753,47.147217 945.472595,48.784451 945.912231,49.927776 \n\tC958.902161,83.706718 971.834717,117.507797 984.709412,151.330887 \n\tC989.437805,163.752991 993.996643,176.239655 998.745483,188.999771 \n\tC988.935425,188.999771 979.323486,189.128693 969.722534,188.861923 \n\tC968.268921,188.821533 966.096130,187.242111 965.557129,185.865234 \n\tC958.610107,168.119843 951.887085,150.286606 945.132080,132.466232 \n\tC937.243408,111.655258 929.380737,90.834419 921.499634,70.020584 \n\tC921.047485,68.826500 920.530151,67.657120 920.006897,66.085800 \nz\"></path>\n<path class=\"a\" fill=\"#ffffff\" opacity=\"1.000000\" stroke=\"none\" d=\"\nM204.136932,184.015045 \n\tC206.781067,185.195068 209.041016,186.336029 211.300980,187.476990 \n\tC211.137573,187.817017 210.974167,188.157043 210.810760,188.497070 \n\tC192.051971,188.497070 173.293182,188.497070 153.885086,188.497070 \n\tC158.941879,175.196915 163.708206,162.534592 168.571732,149.909729 \n\tC172.312943,140.198181 176.132858,130.516113 180.038055,120.869629 \n\tC180.554092,119.594925 181.782166,118.608475 182.680466,117.488525 \n\tC183.018799,117.745148 183.357147,118.001770 183.695480,118.258392 \n\tC182.782196,123.590919 181.977600,128.944809 180.934570,134.251831 \n\tC178.181076,148.261871 180.714203,161.178024 189.888596,172.143768 \n\tC193.732529,176.738281 199.085724,180.070114 204.136932,184.015045 \nz\"></path>\n<path class=\"a\" fill=\"#ffffff\" opacity=\"1.000000\" stroke=\"none\" d=\"\nM889.998535,131.018875 \n\tC891.353333,127.350258 892.562744,124.031578 894.040771,120.837189 \n\tC894.621948,119.581276 895.803894,118.603340 897.460388,117.779922 \n\tC889.312256,148.350998 892.783386,173.840073 924.892456,188.572418 \n\tC906.172791,188.572418 887.453186,188.572418 867.730408,188.572418 \n\tC875.317932,169.064926 882.639343,150.241730 889.998535,131.018875 \nz\"></path> \n</svg>",
+          "header_layout": "header-layout-01",
+          "enable_header_fullwidth": true,
+          "enable_header_transparency": true,
+          "display_ticky_menu": true,
+          "enable_header_logotickysvg": true,
+          "header_logo_tickysvg": "<svg version=\"1.1\" id=\"Layer_1\" xmlns=\"http://www.w3.org/2000/svg\" x=\"0px\" y=\"0px\" width=\"100%\" viewbox=\"0 0 1163 226\" enable-background=\"new 0 0 1163 226\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xml:space=\"preserve\">\n\n<path class=\"a\" fill=\"#ffffff\" opacity=\"1.000000\" stroke=\"none\" d=\"\nM841.284302,166.786041 \n\tC846.543274,172.693192 851.563293,178.329483 856.517334,184.023148 \n\tC857.601685,185.269318 858.450989,186.719955 860.059631,188.998917 \n\tC846.886475,188.998917 834.960449,189.076981 823.038635,188.891174 \n\tC821.686279,188.870102 819.944153,187.669708 819.081726,186.500519 \n\tC811.215759,175.837387 803.433960,165.109985 795.789124,154.287247 \n\tC793.287598,150.745773 791.220032,146.892838 789.030945,143.137543 \n\tC787.762756,140.961990 787.759033,139.713608 790.348755,137.692490 \n\tC800.126770,130.061539 810.166809,122.252098 813.950745,109.685242 \n\tC818.508606,94.547943 820.256409,79.049706 810.723145,65.230957 \n\tC807.420532,60.443672 801.301819,56.787292 795.694336,54.614197 \n\tC789.173157,52.086990 781.801086,51.755249 774.146851,50.351177 \n\tC774.146851,96.912796 774.146851,142.761917 774.146851,188.797714 \n\tC764.528442,188.797714 755.458618,188.797714 746.194458,188.797714 \n\tC746.194458,141.533554 746.194458,94.471680 746.194458,47.997852 \n\tC763.252380,47.997852 780.114868,48.044491 796.976868,47.981747 \n\tC808.555664,47.938663 819.372803,50.986134 829.528198,56.245289 \n\tC838.866516,61.081383 843.866638,69.185982 846.049561,79.404816 \n\tC850.490479,100.193314 839.610352,113.552277 824.414551,124.871620 \n\tC821.597961,126.969704 818.434570,128.602188 814.589050,130.967560 \n\tC823.367859,142.780487 832.194824,154.658142 841.284302,166.786041 \nz\"></path>\n<path class=\"a\" fill=\"#ffffff\" opacity=\"1.000000\" stroke=\"none\" d=\"\nM408.784454,65.282898 \n\tC413.680389,71.270828 419.691498,76.357529 422.712891,82.838104 \n\tC431.934845,102.618126 431.505798,123.598152 425.281403,143.927689 \n\tC418.756195,165.239761 403.170898,178.636917 381.952820,184.801102 \n\tC373.630859,187.218765 364.768066,188.458588 356.092255,188.823105 \n\tC340.967285,189.458588 325.796356,189.000000 310.322510,189.000000 \n\tC310.322510,141.787094 310.322510,94.720352 310.322510,47.000000 \n\tC311.718811,47.000000 313.305847,47.000000 314.892883,47.000000 \n\tC328.390594,47.000000 341.923553,46.384083 355.377289,47.153179 \n\tC372.881561,48.153835 390.118439,50.932262 404.724487,61.979881 \n\tC406.019287,62.959244 407.264282,64.004471 408.784454,65.282898 \nM400.000000,118.476212 \n\tC400.270447,106.812935 398.277618,95.587395 394.042847,84.679535 \n\tC384.770813,60.796909 363.617615,48.298969 338.229614,51.505787 \n\tC338.229614,95.887329 338.229614,140.276886 338.229614,185.000000 \n\tC342.413055,185.000000 346.376007,184.976593 350.338623,185.004135 \n\tC365.842621,185.111877 377.111603,177.502258 386.069031,165.550003 \n\tC396.325623,151.864151 399.378693,136.033432 400.000000,118.476212 \nz\"></path>\n<path class=\"a\" fill=\"#ffffff\" opacity=\"1.000000\" stroke=\"none\" d=\"\nM1024.996826,174.966583 \n\tC1018.996948,167.808762 1015.333618,159.574509 1015.206604,150.889328 \n\tC1014.703796,116.501144 1015.000061,82.101280 1015.000061,47.351562 \n\tC1023.481995,47.351562 1032.888794,47.351562 1043.000000,47.351562 \n\tC1043.000000,48.662418 1043.000000,50.242237 1043.000000,51.822060 \n\tC1043.000000,75.812462 1042.932739,99.803146 1043.029663,123.793152 \n\tC1043.075195,135.049927 1043.083740,146.366547 1047.005127,157.156799 \n\tC1052.084717,171.134705 1062.988403,177.580582 1076.341309,178.931686 \n\tC1084.233765,179.730270 1091.816650,178.665390 1098.682007,173.907791 \n\tC1107.058960,168.102631 1111.026611,159.495407 1113.755005,150.371307 \n\tC1119.051880,132.657700 1117.536865,114.291382 1116.671021,96.276344 \n\tC1115.911011,80.459152 1107.357544,67.099503 1098.068604,54.542011 \n\tC1096.642334,52.613792 1095.347046,50.587135 1094.040649,48.573994 \n\tC1093.904541,48.364227 1094.105347,47.935780 1094.191284,47.304955 \n\tC1103.204712,47.304955 1112.261230,47.304955 1121.777466,47.304955 \n\tC1121.843628,48.507862 1121.989258,49.930885 1121.989990,51.353981 \n\tC1122.003662,78.009987 1122.469727,104.677528 1121.815674,131.317474 \n\tC1121.450806,146.180420 1119.116699,160.929871 1110.062622,173.651398 \n\tC1102.380371,184.445618 1091.632202,189.274460 1078.877686,191.083847 \n\tC1068.346436,192.577820 1058.195557,191.617157 1047.908936,189.145248 \n\tC1038.667725,186.924545 1031.471191,181.896362 1024.996826,174.966583 \nz\"></path>\n<path class=\"a\" fill=\"#ffffff\" opacity=\"1.000000\" stroke=\"none\" d=\"\nM540.822144,168.673920 \n\tC542.917236,165.729355 544.769104,163.059006 546.620911,160.388657 \n\tC547.138123,160.661057 547.655334,160.933441 548.172485,161.205841 \n\tC547.361877,170.298035 546.551270,179.390244 545.717407,188.743546 \n\tC516.009338,188.743546 486.265289,188.743546 456.260254,188.743546 \n\tC456.260254,141.657944 456.260254,94.587990 456.260254,47.258781 \n\tC484.022064,47.258781 511.769684,47.258781 540.006165,47.258781 \n\tC541.028015,56.357212 542.054993,65.501457 543.260315,76.234146 \n\tC541.110107,74.525299 539.663757,73.898987 539.044312,72.804619 \n\tC530.493225,57.696968 516.741089,51.890312 500.261688,51.039452 \n\tC495.317810,50.784187 490.349609,51.000000 485.201355,51.000000 \n\tC485.201355,72.130188 485.201355,92.869667 485.201355,114.128777 \n\tC500.262756,113.382828 515.096008,113.017448 527.805054,101.853226 \n\tC527.805054,111.332680 527.805054,119.444008 527.805054,128.692230 \n\tC514.835571,119.657028 500.716644,116.887566 485.352478,118.211586 \n\tC485.352478,140.153137 485.352478,162.226242 485.352478,184.570541 \n\tC505.564819,186.324615 525.407837,186.079086 540.822144,168.673920 \nz\"></path>\n<path class=\"a\" fill=\"#ffffff\" opacity=\"1.000000\" stroke=\"none\" d=\"\nM70.165848,143.578156 \n\tC69.014519,150.352783 67.488785,156.717255 67.144478,163.145004 \n\tC66.793739,169.692993 69.158752,176.052200 73.510139,180.806808 \n\tC82.654007,190.797974 97.718941,188.235443 104.145081,177.518982 \n\tC108.223640,170.717438 109.748932,163.224915 109.830421,155.782181 \n\tC110.207947,121.301300 109.988663,86.813866 109.971565,52.328785 \n\tC109.971413,52.011375 109.813705,51.694046 109.438057,50.277443 \n\tC101.560120,52.867962 93.202209,54.430065 86.091141,58.289486 \n\tC79.030724,62.121414 73.224998,68.265106 66.203926,73.931778 \n\tC67.238335,65.682083 68.121216,58.656570 68.999092,51.630424 \n\tC69.278534,49.393871 69.113052,46.969837 72.540428,46.977169 \n\tC94.173691,47.023434 115.807098,47.000626 138.000000,47.000626 \n\tC138.000000,48.823971 138.000000,50.423355 138.000000,52.022739 \n\tC138.000000,84.008972 138.448318,116.003784 137.836823,147.978317 \n\tC137.451752,168.113724 125.641823,184.738647 104.649765,189.904831 \n\tC89.344994,193.671371 74.379990,192.836487 60.940296,183.424042 \n\tC47.845226,174.252960 41.388985,161.669952 42.013126,144.874634 \n\tC52.153576,142.818375 62.234627,140.774170 72.315674,138.729950 \n\tC72.776436,139.573547 73.237198,140.417130 73.697960,141.260727 \n\tC72.568611,141.905746 71.439262,142.550766 70.165848,143.578156 \nz\"></path>\n<path class=\"a\" fill=\"#ffffff\" opacity=\"1.000000\" stroke=\"none\" d=\"\nM703.653442,57.246727 \n\tC695.570801,54.600723 687.806946,52.171436 679.279480,49.503239 \n\tC679.279480,96.808777 679.279480,142.546875 679.279480,188.642288 \n\tC669.530701,188.642288 660.123474,188.642288 650.167236,188.642288 \n\tC650.167236,143.068069 650.167236,97.209496 650.167236,50.993088 \n\tC640.614746,51.202702 631.662231,52.816029 624.291138,57.614933 \n\tC617.069336,62.316677 611.172546,69.053741 603.918640,75.597115 \n\tC604.466736,69.613762 604.931885,64.367172 605.441528,59.124912 \n\tC605.534851,58.163925 605.927734,57.227161 605.981445,56.267975 \n\tC606.500061,47.000683 606.487854,47.000000 615.895386,47.000000 \n\tC651.037048,47.000000 686.178711,47.000000 721.847778,47.000000 \n\tC722.913391,56.333351 723.968567,65.575325 725.023682,74.817291 \n\tC724.579102,75.099358 724.134521,75.381424 723.689941,75.663490 \n\tC722.414246,74.284775 720.943176,73.039116 719.897217,71.503883 \n\tC715.774170,65.451988 710.522583,60.735126 703.653442,57.246727 \nz\"></path>\n<path class=\"a\" fill=\"#ffffff\" opacity=\"1.000000\" stroke=\"none\" d=\"\nM257.292297,116.718750 \n\tC263.374573,132.465637 269.188324,147.903381 275.037659,163.327667 \n\tC278.217133,171.711685 281.457123,180.072754 284.882294,188.997925 \n\tC274.674225,188.997925 264.810883,189.114883 254.957703,188.851761 \n\tC253.708481,188.818390 251.903519,187.025925 251.382339,185.657562 \n\tC242.492096,162.315735 233.902069,138.859177 224.956055,115.539116 \n\tC217.845627,97.003998 210.449203,78.575783 202.915314,60.208569 \n\tC201.600586,57.003315 198.953171,54.350471 196.964951,51.412926 \n\tC196.136078,50.188313 195.421539,48.886333 194.280273,47.000217 \n\tC206.263840,47.000217 217.254120,46.907600 228.238205,47.126656 \n\tC229.499512,47.151810 231.390030,48.661613 231.870193,49.912453 \n\tC240.362930,72.036652 248.681992,94.227531 257.292297,116.718750 \nz\"></path>\n<path class=\"a\" fill=\"#ffffff\" opacity=\"1.000000\" stroke=\"none\" d=\"\nM920.006897,66.085800 \n\tC916.316345,59.716331 912.662048,53.737320 908.548157,47.006348 \n\tC920.505920,47.006348 931.889526,46.939907 943.268799,47.131771 \n\tC944.184753,47.147217 945.472595,48.784451 945.912231,49.927776 \n\tC958.902161,83.706718 971.834717,117.507797 984.709412,151.330887 \n\tC989.437805,163.752991 993.996643,176.239655 998.745483,188.999771 \n\tC988.935425,188.999771 979.323486,189.128693 969.722534,188.861923 \n\tC968.268921,188.821533 966.096130,187.242111 965.557129,185.865234 \n\tC958.610107,168.119843 951.887085,150.286606 945.132080,132.466232 \n\tC937.243408,111.655258 929.380737,90.834419 921.499634,70.020584 \n\tC921.047485,68.826500 920.530151,67.657120 920.006897,66.085800 \nz\"></path>\n<path class=\"a\" fill=\"#ffffff\" opacity=\"1.000000\" stroke=\"none\" d=\"\nM204.136932,184.015045 \n\tC206.781067,185.195068 209.041016,186.336029 211.300980,187.476990 \n\tC211.137573,187.817017 210.974167,188.157043 210.810760,188.497070 \n\tC192.051971,188.497070 173.293182,188.497070 153.885086,188.497070 \n\tC158.941879,175.196915 163.708206,162.534592 168.571732,149.909729 \n\tC172.312943,140.198181 176.132858,130.516113 180.038055,120.869629 \n\tC180.554092,119.594925 181.782166,118.608475 182.680466,117.488525 \n\tC183.018799,117.745148 183.357147,118.001770 183.695480,118.258392 \n\tC182.782196,123.590919 181.977600,128.944809 180.934570,134.251831 \n\tC178.181076,148.261871 180.714203,161.178024 189.888596,172.143768 \n\tC193.732529,176.738281 199.085724,180.070114 204.136932,184.015045 \nz\"></path>\n<path class=\"a\" fill=\"#ffffff\" opacity=\"1.000000\" stroke=\"none\" d=\"\nM889.998535,131.018875 \n\tC891.353333,127.350258 892.562744,124.031578 894.040771,120.837189 \n\tC894.621948,119.581276 895.803894,118.603340 897.460388,117.779922 \n\tC889.312256,148.350998 892.783386,173.840073 924.892456,188.572418 \n\tC906.172791,188.572418 887.453186,188.572418 867.730408,188.572418 \n\tC875.317932,169.064926 882.639343,150.241730 889.998535,131.018875 \nz\"></path> \n</svg>",
+          "logo_sticky": "shopify://shop_images/JT_Primary_Horizontal_Logo.png",
+          "logo_sticky_height_a": 40,
+          "enable_header_promobox": false,
+          "header_promobox": "<font size=\"2\">FREE DOMESTIC SHIPPING ON ORDERS $5000+</font>",
+          "header_promobox_link": "/pages/shipping",
+          "header_topbar_left": "",
+          "custom_content": "",
+          "menu": "mobile-menu",
+          "show_header_search": true,
+          "show_header_account": false,
+          "show_header_wishlist": true,
+          "show_header_compare": false,
+          "show_header_currency": false,
+          "show_button_language": false,
+          "language_app": "weglot",
+          "language_link_list": "",
+          "show_header_cart": true,
+          "header_icon_carttype": "cart_type_1",
+          "header_icon_cart": "clever-icon-cart-1"
+        }
+      },
+      "footer": {
+        "type": "footer",
+        "blocks": {
+          "1594403396415": {
+            "type": "menu",
+            "settings": {
+              "footer_heading": "Get In Touch",
+              "footercol1": "get-in-touch"
+            }
+          },
+          "1594403369450": {
+            "type": "menu",
+            "settings": {
+              "footer_heading": "About",
+              "footercol1": "about"
+            }
+          },
+          "1594403380907": {
+            "type": "menu",
+            "settings": {
+              "footer_heading": "Services",
+              "footercol1": "services"
+            }
+          },
+          "1556267134781": {
+            "type": "menu",
+            "settings": {
+              "footer_heading": "Guides",
+              "footercol1": "customer-services"
+            }
+          },
+          "menu_q8hBff": {
+            "type": "menu",
+            "settings": {
+              "footer_heading": "",
+              "footercol1": "social-media"
+            }
+          },
+          "1558406339624": {
+            "type": "copyright",
+            "settings": {
+              "footer_copyright": "©2023 Jade Trau. All Rights Reserved"
+            }
+          },
+          "411f8d6e-9217-460b-af36-fdc270f4a697": {
+            "type": "newsletter",
+            "disabled": true,
+            "settings": {
+              "home_newsletter_title": "LET'S BE FRIENDS",
+              "home_newsletter_subtitle": "",
+              "home_newsletter_subtitle_2": "",
+              "mailing_list_form_action": "#"
+            }
+          }
+        },
+        "block_order": [
+          "1594403396415",
+          "1594403369450",
+          "1594403380907",
+          "1556267134781",
+          "menu_q8hBff",
+          "1558406339624",
+          "411f8d6e-9217-460b-af36-fdc270f4a697"
+        ],
+        "settings": {
+          "layout_footer": "0px 0px 0px 0px",
+          "footer_layout": false,
+          "enable_block_home_icon_full": false,
+          "show_top_border": false,
+          "show_button_back_to_top": false,
+          "footer_heading": "sign up for our newsletter",
+          "footer_phone": "212 - 719 - 3333",
+          "footer_email": "store@jadetrau.com"
+        }
+      },
+      "collection-template": {
+        "type": "collection-template",
+        "blocks": {
+          "1595270935226": {
+            "type": "block_filter_size",
+            "disabled": true,
+            "settings": {
+              "show_tooltips": false,
+              "open_tabs": true,
+              "style_filter": "default",
+              "title": "Collection",
+              "shop_by_tags_2_list_tags": "alchemy, celestial, forget-me-not, penelope, harlow, tatum, victoria, bridal"
+            }
+          },
+          "1595270982624": {
+            "type": "block_filter_size",
+            "settings": {
+              "show_tooltips": false,
+              "open_tabs": true,
+              "style_filter": "default",
+              "title": "Shapes",
+              "shop_by_tags_2_list_tags": "round, emerald, marquise, oval, pear, baguette, cushion, heart"
+            }
+          },
+          "1595271247826": {
+            "type": "block_filter_size",
+            "settings": {
+              "show_tooltips": false,
+              "open_tabs": true,
+              "style_filter": "default",
+              "title": "Category",
+              "shop_by_tags_2_list_tags": "charms, earrings, bracelets, necklaces, rings"
+            }
+          },
+          "657a5161-b7dd-4907-b460-f193eae4d4ab": {
+            "type": "block_product",
+            "disabled": true,
+            "settings": {
+              "tabs_title_block": "Product Grid",
+              "tabnew_collection": "",
+              "products_limit": 3
+            }
+          }
+        },
+        "block_order": [
+          "1595270935226",
+          "1595270982624",
+          "1595271247826",
+          "657a5161-b7dd-4907-b460-f193eae4d4ab"
+        ],
+        "settings": {}
+      },
+      "product-template": {
+        "type": "product-template",
+        "blocks": {
+          "f5d2f1a0-e4f6-482a-9e25-51ed55b1b704": {
+            "type": "custom_tabs",
+            "disabled": true,
+            "settings": {
+              "for_group": "Heading",
+              "tabs_content": "Content"
+            }
+          }
+        },
+        "block_order": [
+          "f5d2f1a0-e4f6-482a-9e25-51ed55b1b704"
+        ],
+        "settings": {
+          "product_layouts": "product-v3-custom",
+          "enable_product_image_zoom": true,
+          "show_quantity_selector": false,
+          "show_vendor": false,
+          "show_type": false,
+          "show_barcode": false,
+          "show_sku": false,
+          "show_categories": false,
+          "show_tag": false,
+          "display_prev_next_product": false,
+          "display_availability": false,
+          "display_sale": false,
+          "enable_wishlist": true,
+          "enable_payment_button": false,
+          "display_spend_shipping": false,
+          "product_bagde_image": false,
+          "product_flash_sold_enable": false,
+          "show_visitors": false,
+          "show_text_countdown": false,
+          "height_button": 40,
+          "arv_time": "",
+          "arv_time_link": "",
+          "product_conditions": false,
+          "product_conditions_title": "I agree with terms and conditions",
+          "enable_sizeguide": false,
+          "image": "shopify://shop_images/07f1afbd-622a-4d52-b23b-7892fd1f3143_1.png",
+          "engraving_guide_text": "Engraving is a permanent imprint design crafted by hand or machine / laser onto the surface of your jewelry, making your piece even more special, unique and memorable. Adding a meaningful story behind your gift is the perfect way to celebrate all moments and creating a personal heirloom piece that can be passed down for generations.",
+          "enable_delivery": true,
+          "delivery_lable": "<a href=\"\" class=\"open-MTE2NDU2\"> ASK A STYLIST</a>",
+          "delivery_content": "<h2>SHIPPING</h2>\n<ul>\n    <li>All of our pieces are custom made and will take up to 21 - business days for production.</li>\n    <li>Select styles are available in stock and ready to ship out within 1 to 3 business days. Contact us to inquire about our in-stock collection.</li>\n    <li>Purchases are delivered in an branded black box tied with a ribbon and a certificate of authenticity.</li>\n<li>All domestic orders are insured and shipped out via FedEx Overnight. An adult signature is required for all deliveries.</li>\n<li>All international orders are insured and shipped out with a trusted carrier within our network.</li>\n<li>International purchaser may be subject to import taxes, custom duties and/or fees imposed by the destination country. These charges will be collected once your shipment arrives. We will not be responsible for any international shipping fees.</li>\n    <li><a href>See our delivery FAQs for more details on shipping methods, costs and delivery times</a></li>\n</ul>\n<br>\n<ul>\n<h2>RETURN</h2>\n<li>Returns are acceptable only in the merchandise original condition.</li>\n<li>You will be responsible for a 15% restocking fee and $40 return shipping fee.</li>\n<li>Return credit is applicable towards the original payment method or a Jade Trau credit towards a future purchase.</li>\n<li>We cannot take return on items that have been worn or altered.</li>\n<li>We cannot take return on engagement rings, engraved styles, and any other custom order.</li>\n <li><a href>See our return FAQs for more details on our policy.</a></li>\n</ul>",
+          "enable_ask_product": true,
+          "contact_lable": "drop a hint",
+          "popup_deart": "Dear__________,",
+          "popup_text": "I’ve got my eye on something special over at Jade Trau, <br>\nthe ENVOY LINE BRACELET. Hint Hint. I thought you’d like to know.",
+          "bangle_img": "shopify://shop_images/Rectangle_99.png",
+          "btn_link": "#",
+          "btn_text": "Take a look!",
+          "enable_product_icon_isocal": false,
+          "icon_isocal_1": true,
+          "icon_isocal_2": true,
+          "icon_isocal_3": true,
+          "display_product_detail_description": false,
+          "display_product_reviews": false
+        }
+      },
+      "blog-template": {
+        "type": "blog-template",
+        "blocks": {
+          "1554274294447": {
+            "type": "widget_article",
+            "disabled": true,
+            "settings": {
+              "title": "Latest Post"
+            }
+          },
+          "1554274301881": {
+            "type": "widget_tags",
+            "settings": {
+              "title": "Tags"
+            }
+          }
+        },
+        "block_order": [
+          "1554274294447",
+          "1554274301881"
+        ],
+        "settings": {
+          "layout": "no_column",
+          "layout_blog": "grid",
+          "enable_author": false,
+          "enable_tags": false,
+          "enable_uppercase": false,
+          "enable_time": false
+        }
+      },
+      "article-template": {
+        "type": "article-template",
+        "blocks": {
+          "1554275312295": {
+            "type": "block_custom",
+            "disabled": true,
+            "settings": {
+              "title": "About Me",
+              "grid": 100,
+              "blog_aboutme_content": "Moleez is unique and modern looking Shopify Theme. It is the most Flexible Shopify Theme with powerful shop functionality.\n\nAll these amazing features are blended together in Moleez – your powerful, stylish and attractive responsive Shopify Theme.\n\nMake your business with our theme. We are sure that it will satisfy all your needs!"
+            }
+          },
+          "1554275359371": {
+            "type": "block_custom",
+            "settings": {
+              "title": "",
+              "grid": 1,
+              "blog_aboutme_content": ""
+            }
+          },
+          "1554275410634": {
+            "type": "widget_article",
+            "settings": {
+              "title": "Latest Post"
+            }
+          },
+          "1554275406908": {
+            "type": "widget_tags",
+            "settings": {
+              "title": "Tags"
+            }
+          }
+        },
+        "block_order": [
+          "1554275312295",
+          "1554275359371",
+          "1554275410634",
+          "1554275406908"
+        ],
+        "settings": {
+          "layout": "no_column",
+          "enable_author": false,
+          "enable_tags": false,
+          "enable_uppercase": false,
+          "enable_time": false,
+          "enable_sharing": true
+        }
+      },
+      "about-template": {
+        "type": "about-template",
+        "settings": {
+          "title_about": "Our story so far.",
+          "enable_about_banner": true,
+          "bg_about_banner": "",
+          "sub_title_about_texts_1": "<p> A great About Us page helps builds trust between you and your customers. The more content you provide about you and your business, the more confident people will be when purchasing from your store.</p>\n<p>Your About Us page might include:</p>\n<ul>\n<li>Who you are</li>\n<li>Why you sell the items you sell</li>\n<li>Where you are located</li>\n<li>How long you have been in business</li>\n<li>How long you have been running your online shop</li>\n<li>Who are the people on your team</li>\n<li>Contact information</li>\n<li>Social links (Twitter, Facebook)</li>\n</ul>\n<p>To edit the content on this page, go to the Pages section of your Shopify admin.</p>",
+          "enable_about_address": true,
+          "bg_image_address_1": ""
+        }
+      },
+      "contact-template": {
+        "type": "contact-template",
+        "blocks": {
+          "1554193845082": {
+            "type": "title",
+            "settings": {
+              "title": "We'd love to hear from you."
+            }
+          },
+          "1554193848046": {
+            "type": "map",
+            "settings": {
+              "google_map_code": "<iframe style=\"border:0\" src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14898.40075406182!2d105.80466186709666!3d21.008657867340695!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3135ab6024b0c0cf%3A0xbf4151471f21d150!2zMTY5IE5ndXnhu4VuIE5n4buNYyBWxaksIFRydW5nIEhvw6AsIEPhuqd1IEdp4bqleSwgSMOgIE7hu5lpLCBWaeG7h3QgTmFt!5e0!3m2!1svi!2s!4v1431913415325\" width=\"100%\" height=\"400\" frameborder=\"0\"></iframe>"
+            }
+          },
+          "1554193851438": {
+            "type": "block_text",
+            "settings": {
+              "contact_info_1": "<div class=\"col-md-4 col-xs\">\n    <i class=\"cs-font clever-icon-phone-6\"></i>\n    <div class=\"content\">\n      <h5>Entrer en contact</h5>\n      <p>Téléphone: 703.172.3412</p>\n      <p>Télécopieur: 703.172.2341</p>\n    </div>\n  </div>\n  <div class=\"col-md-4 col-xs\">\n    <i class=\"cs-font clever-icon-place-localizer\"></i>\n    <div class=\"content\">\n      <h5>Visitez notre site</h5>\n      <p>Tarup 5210, Odense kommune, Danmark</p>\n      <p>Du lundi au vendredi: 10h à 19h</p>\n    </div>\n  </div>\n  <div class=\"col-md-4 col-xs\">\n    <i class=\"cs-font clever-icon-clock-3\"></i>\n    <div class=\"content\">\n      <h5>Travailler avec nous?</h5>\n      <p>Etsy moustache seifies Brooklyn <br>SWAG artisan typographie.</p>\n    </div>\n  </div>"
+            }
+          },
+          "1554193854114": {
+            "type": "contact_title",
+            "settings": {
+              "contact_title_1": "Get In Touch"
+            }
+          }
+        },
+        "block_order": [
+          "1554193845082",
+          "1554193848046",
+          "1554193851438",
+          "1554193854114"
+        ],
+        "settings": {}
+      },
+      "product-related": {
+        "type": "product-related",
+        "settings": {
+          "display_related_products": true,
+          "related_products_title": "CURATE YOUR STACK",
+          "number_of_related_products": "6",
+          "related_products_type": "collection",
+          "dicover_more_txt": "Discover More",
+          "dicover_more_link": "/collections/shop-all"
+        }
+      },
+      "recently-viewed-products": {
+        "type": "recently-viewed-products",
+        "settings": {
+          "display_recently_viewed_products": false,
+          "recently_viewed_products_title": "Recently Viewed Products",
+          "number_of_recently_viewed_products": "3"
+        }
+      },
+      "popups": {
+        "type": "popups",
+        "settings": {
+          "notify_product": false,
+          "notify_product_collection": "",
+          "notify_product_limit": "4",
+          "notify_product_text_line_1": "Someone purched a",
+          "notify_product_text_line_2": "{time} mins ago from {place}",
+          "notification_products_range_min": 2,
+          "notification_products_range_max": 20,
+          "country": "Melbourne, Australia | London, England | New York | Washington",
+          "notify_delay": 5,
+          "notify_product_delay": 5,
+          "notify_product_initialDelay": 1,
+          "notify_product_display": 17,
+          "notification_cookies_enable": false,
+          "notification_cookies_text": "This is a standard cookie notice which you can easily adapt or disable as you like in the admin. We use cookies to ensure that we give you the best experience on our website.",
+          "notification_cookies_button_information": "Privacy Policy",
+          "notification_cookies_button_close": "ACCEPT",
+          "notification_cookies_delay": 2,
+          "notification_cookies_show_once": true,
+          "notification_cookies_cookies_life": "1"
+        }
+      },
+      "collection-template1": {
+        "type": "collection-template1",
+        "custom_css": [],
+        "settings": {
+          "enable_full": false,
+          "display_image_cat": false,
+          "colection_title": false,
+          "colection_decription": true,
+          "colection_softby": true,
+          "colection_view": false,
+          "collection_ajaxinate": true,
+          "collection_grid_slider": true
+        }
+      },
+      "page-faqs": {
+        "type": "page-faqs",
+        "blocks": {
+          "1554180521444": {
+            "type": "faq",
+            "settings": {
+              "subtitlefaq": "Will your template be fully compatible with Shopify?",
+              "contentfaq": "Yes it is."
+            }
+          },
+          "1554180530658": {
+            "type": "faq",
+            "settings": {
+              "subtitlefaq": "I cannot upload the theme to my Shopify store / Shopify ?",
+              "contentfaq": "1/ Download the package from themeforest.net (the file is in zip format) 2/ Extract the file you've just downloaded. 3/ Find this file from the extracted data: ione_theme_package_1_0_X.zip, then you just need to upload this file to your Shopify store."
+            }
+          },
+          "1554180550586": {
+            "type": "faq",
+            "settings": {
+              "subtitlefaq": "What I have to do when I need your support?",
+              "contentfaq": "To save your time and reach our support quickly, please follow below steps: 1/ Create a staff account for us (with Themes permission and Settings permission) http://docs.shopify.com/manual/settings/account/staff-members 2/ Capture screenshot or video for the issue you get. 3/ Specify which template and version you are using. 4/ Describe clearly how to reproduce the issue. 5/ Send all information (staff account, screenshot, video, template name and version, description of the issues, link) to hello@cleversoft.co"
+            }
+          },
+          "1554180579279": {
+            "type": "faq",
+            "settings": {
+              "subtitlefaq": "Would assistance be available to upload the template if needed?",
+              "contentfaq": "Yes, we will assist you to install the template if needed"
+            }
+          },
+          "1554180594586": {
+            "type": "faq",
+            "settings": {
+              "subtitlefaq": "Do you guys offer customisation services for your themes?",
+              "contentfaq": "Yes, we do. Please send your customisation requests to hello@cleversoft.co, we will give you our quote. Thank you."
+            }
+          },
+          "1554180615142": {
+            "type": "faq",
+            "settings": {
+              "subtitlefaq": "Can I turn on/off Lazy Loading Image / Item Animation / Fade Up on the page?",
+              "contentfaq": "Yes. You can turn on/off the animation in the Setting page."
+            }
+          },
+          "1554180629841": {
+            "type": "faq",
+            "settings": {
+              "subtitlefaq": "Can I turn on/off some blocks on the page?",
+              "contentfaq": "Yes. You can turn on/off almost any blocks on the page (featured products, slideshow, banners, related products, recent products,...)."
+            }
+          },
+          "1554180639632": {
+            "type": "faq",
+            "settings": {
+              "subtitlefaq": "I want to have the dropdown cart?",
+              "contentfaq": "Yes, we have a setting for you to switch between these two options: Display on Hover and Display on Click."
+            }
+          },
+          "1554180647507": {
+            "type": "faq",
+            "settings": {
+              "subtitlefaq": "What is included in the theme package?",
+              "contentfaq": "The theme package includes theme source, Photoshop design files, sample data and manual guide."
+            }
+          },
+          "1554180657329": {
+            "type": "faq",
+            "settings": {
+              "subtitlefaq": "I notice that the images used in the theme are all portrait.",
+              "contentfaq": "That is not a problem. You just need to modify the width/height ratio in theme settings."
+            }
+          },
+          "1554180667121": {
+            "type": "faq",
+            "settings": {
+              "subtitlefaq": "Does the theme support image resizing and cropping?",
+              "contentfaq": "Yes. Normally, the theme will resize images to a default size (based on your width/height ratio setting). We also have Crop setting if you don’t want to scale the image."
+            }
+          },
+          "1554180680506": {
+            "type": "faq",
+            "settings": {
+              "subtitlefaq": "Can I add borders around our product images?",
+              "contentfaq": "Yes, you can. You can also set image border colours."
+            }
+          },
+          "1554180689345": {
+            "type": "faq",
+            "settings": {
+              "subtitlefaq": "Can I have multi level menu?",
+              "contentfaq": "Yes, you can. Just simply follow the instructions in our Manual Guide, you will be able to easily create a multi-level menu."
+            }
+          },
+          "1554180698274": {
+            "type": "faq",
+            "settings": {
+              "subtitlefaq": "Do you guys provide customer support during weekends / holidays?",
+              "contentfaq": "Normally we don't provide support during weekends, except for urgent cases. In these cases, you only need to mark “Urgent” in your email, we will get back to you ASAP."
+            }
+          },
+          "1554180709377": {
+            "type": "faq",
+            "settings": {
+              "subtitlefaq": "Does the theme support Variant Image?",
+              "contentfaq": "Yes, it does. Please check it out here to see how it works: https://cleversoft-ciao.myshopify.com/collections/fashion/products/printed-floral-shirts"
+            }
+          }
+        },
+        "block_order": [
+          "1554180521444",
+          "1554180530658",
+          "1554180550586",
+          "1554180579279",
+          "1554180594586",
+          "1554180615142",
+          "1554180629841",
+          "1554180639632",
+          "1554180647507",
+          "1554180657329",
+          "1554180667121",
+          "1554180680506",
+          "1554180689345",
+          "1554180698274",
+          "1554180709377"
+        ],
+        "settings": {
+          "home_faqs_margin": "0px 0px 0px 0px",
+          "titlefaq": "Faqs",
+          "subtitlefaq_page": ""
+        }
+      },
+      "page-comingsoon": {
+        "type": "page-comingsoon",
+        "settings": {
+          "logo_password": "",
+          "block_home_image": "",
+          "home_block_title_7": "Coming Soon",
+          "home_block_sub_title_7": "Our website is under construction, we are working very hard to give you the best experience with this one.<br>You will love Ciao as much as we do. It will morph perfectly on your needs!",
+          "home_block_countdown_7": "2020/12/31 10:30:00"
+        }
+      },
+      "1556008263381": {
+        "type": "home-grid-builder",
+        "blocks": {
+          "1594322655414": {
+            "type": "group_slider",
+            "settings": {
+              "for_group": "",
+              "grid": 12,
+              "grid_responsive": "",
+              "margin_top": 0,
+              "reponsive_mt": "",
+              "margin_bottom": 0,
+              "reponsive_bt": "",
+              "gridheight": "1000px, 600px,500px,300px,",
+              "autoplay": true,
+              "autoplay_speed": 7,
+              "pause_on_hover": true,
+              "navigation_type": "navigation_light",
+              "show_navigation": true,
+              "arrows_type": "arrows_simple",
+              "button_size": "button_size_small",
+              "show_bullets": false,
+              "style_dots": "default"
+            }
+          },
+          "442ba203-6935-45ac-bc16-fe42b0e16795": {
+            "type": "group_slider_item",
+            "disabled": true,
+            "settings": {
+              "for_item": "",
+              "image": "shopify://shop_images/PreAccess.jpg",
+              "video_mp4_url": "",
+              "video_external_url": "",
+              "video_autoplay": true,
+              "video_controls": false,
+              "alignment": "center",
+              "offset_h": 0,
+              "offset_reverse_h": false,
+              "subheading2_title_alignment": "middle",
+              "offset_v": 0,
+              "offset_reverse_v": true,
+              "style_color_text": "white",
+              "heading": "",
+              "custom_class_1": "",
+              "subheading": "BLACK FRIDAY<br>EXTENDED",
+              "custom_class_2": "",
+              "subheading_1": "If you missed Black Friday, don't worry<br>we extended 10% off sitewide for you,<br>auto apply at checkout. Exp 11/29",
+              "custom_class_3": "",
+              "button_label": "SHOP 10% OFF",
+              "link": "shopify://collections/shop-all",
+              "color_button_type": "color_button_type_1",
+              "button_label_1": "",
+              "link_1": "",
+              "color_button_type_1": "color_button_type_1",
+              "text_align": "center",
+              "effect_text": "none",
+              "parallax_effect": true
+            }
+          },
+          "31efc84c-3756-4b17-8014-7ae892b35f95": {
+            "type": "group_slider_item",
+            "settings": {
+              "for_item": "",
+              "image": "shopify://shop_images/Untitled-5_0002_02_4ec4535b-5e8e-47f1-b5de-3a57c109c41c.jpg",
+              "video_mp4_url": "",
+              "video_external_url": "",
+              "video_autoplay": true,
+              "video_controls": false,
+              "alignment": "left",
+              "offset_h": 150,
+              "offset_reverse_h": false,
+              "subheading2_title_alignment": "middle",
+              "offset_v": 10,
+              "offset_reverse_v": true,
+              "style_color_text": "white",
+              "heading": "",
+              "custom_class_1": "",
+              "subheading": "THE VDAY<br>GIFT EDIT",
+              "custom_class_2": "",
+              "subheading_1": "",
+              "custom_class_3": "",
+              "button_label": "DISCOVER MORE",
+              "link": "shopify://collections/the-valentines-day-edit",
+              "color_button_type": "color_button_type_1",
+              "button_label_1": "",
+              "link_1": "",
+              "color_button_type_1": "color_button_type_1",
+              "text_align": "left",
+              "effect_text": "none",
+              "parallax_effect": true
+            }
+          },
+          "1594853417568": {
+            "type": "group_slider_item",
+            "settings": {
+              "for_item": "",
+              "image": "shopify://shop_images/Untitled-5_0000_04.jpg",
+              "video_mp4_url": "",
+              "video_external_url": "",
+              "video_autoplay": true,
+              "video_controls": false,
+              "alignment": "right",
+              "offset_h": 50,
+              "offset_reverse_h": true,
+              "subheading2_title_alignment": "middle",
+              "offset_v": 10,
+              "offset_reverse_v": true,
+              "style_color_text": "white",
+              "heading": "",
+              "custom_class_1": "",
+              "subheading": "LOVE IS<br>IN THE AIR",
+              "custom_class_2": "",
+              "subheading_1": "",
+              "custom_class_3": "",
+              "button_label": "",
+              "link": "",
+              "color_button_type": "color_button_type_1",
+              "button_label_1": "DISCOVER MORE",
+              "link_1": "shopify://collections/bridal",
+              "color_button_type_1": "color_button_type_1",
+              "text_align": "right",
+              "effect_text": "fade_in_left",
+              "parallax_effect": true
+            }
+          },
+          "1594322671466": {
+            "type": "group_slider_item",
+            "settings": {
+              "for_item": "",
+              "image": "shopify://shop_images/Untitled-5_0003_Background.jpg",
+              "video_mp4_url": "",
+              "video_external_url": "",
+              "video_autoplay": true,
+              "video_controls": false,
+              "alignment": "left",
+              "offset_h": 140,
+              "offset_reverse_h": false,
+              "subheading2_title_alignment": "middle",
+              "offset_v": 0,
+              "offset_reverse_v": true,
+              "style_color_text": "white",
+              "heading": "",
+              "custom_class_1": "",
+              "subheading": "GET<br>PERSONAL",
+              "custom_class_2": "",
+              "subheading_1": "",
+              "custom_class_3": "",
+              "button_label": "SHOP NOW",
+              "link": "shopify://collections/personalized-gifts",
+              "color_button_type": "color_button_type_1",
+              "button_label_1": "",
+              "link_1": "",
+              "color_button_type_1": "color_button_type_1",
+              "text_align": "left",
+              "effect_text": "fade_in_left",
+              "parallax_effect": true
+            }
+          },
+          "6b5c6abb-cdfd-455d-a123-05155245db76": {
+            "type": "group_slider_item",
+            "settings": {
+              "for_item": "",
+              "image": "shopify://shop_images/07_e47e66b3-22db-4434-978e-46e13eb580de.jpg",
+              "video_mp4_url": "",
+              "video_external_url": "",
+              "video_autoplay": true,
+              "video_controls": false,
+              "alignment": "left",
+              "offset_h": 150,
+              "offset_reverse_h": false,
+              "subheading2_title_alignment": "middle",
+              "offset_v": 10,
+              "offset_reverse_v": true,
+              "style_color_text": "white",
+              "heading": "",
+              "custom_class_1": "",
+              "subheading": "TREAT<br>YOURSELF",
+              "custom_class_2": "",
+              "subheading_1": "",
+              "custom_class_3": "",
+              "button_label": "GIFTS FOR ME",
+              "link": "shopify://collections/self-gifting-gifts",
+              "color_button_type": "color_button_type_1",
+              "button_label_1": "",
+              "link_1": "",
+              "color_button_type_1": "color_button_type_1",
+              "text_align": "left",
+              "effect_text": "none",
+              "parallax_effect": true
+            }
+          },
+          "1601054722536": {
+            "type": "group_slider_item",
+            "disabled": true,
+            "settings": {
+              "for_item": "",
+              "image": "shopify://shop_images/JADETRAU_0001_CASUAL_STYLES.jpg",
+              "video_mp4_url": "",
+              "video_external_url": "",
+              "video_autoplay": true,
+              "video_controls": false,
+              "alignment": "left",
+              "offset_h": 140,
+              "offset_reverse_h": false,
+              "subheading2_title_alignment": "middle",
+              "offset_v": 0,
+              "offset_reverse_v": false,
+              "style_color_text": "white",
+              "heading": "",
+              "custom_class_1": "",
+              "subheading": "READY TO<br>SHIP",
+              "custom_class_2": "",
+              "subheading_1": "",
+              "custom_class_3": "",
+              "button_label": "SHOP IN STOCK STYLES",
+              "link": "shopify://collections/ready-to-ship-all",
+              "color_button_type": "color_button_type_1",
+              "button_label_1": "",
+              "link_1": "",
+              "color_button_type_1": "color_button_type_3",
+              "text_align": "left",
+              "effect_text": "fade_in_left",
+              "parallax_effect": true
+            }
+          }
+        },
+        "block_order": [
+          "1594322655414",
+          "442ba203-6935-45ac-bc16-fe42b0e16795",
+          "31efc84c-3756-4b17-8014-7ae892b35f95",
+          "1594853417568",
+          "1594322671466",
+          "6b5c6abb-cdfd-455d-a123-05155245db76",
+          "1601054722536"
+        ],
+        "settings": {
+          "enable_block_home_icon_full": true,
+          "margin_top": 0,
+          "reponsive_mt": "",
+          "margin_bottom": 0,
+          "reponsive_bt": "",
+          "vertical_align": "center",
+          "min_height": 0,
+          "background_color": "",
+          "parallax_effect": false
+        }
+      },
+      "1594325796943": {
+        "type": "home-grid-builder",
+        "blocks": {
+          "1594325836235": {
+            "type": "promobox",
+            "settings": {
+              "for_item": "",
+              "home_padding_item": "0px 0px 0px 0px",
+              "grid": 7,
+              "grid_responsive": "",
+              "margin_top": 0,
+              "reponsive_mt": "",
+              "margin_bottom": 0,
+              "reponsive_bt": "",
+              "type": "5",
+              "image": "shopify://shop_images/SignatureClassics.jpg",
+              "disable_lazyload": false,
+              "video_mp4_url": "",
+              "video_external_url": "",
+              "video_autoplay": false,
+              "video_controls": false,
+              "url": "",
+              "text_line_1": "",
+              "custom_class_1": "",
+              "text_line_2": "",
+              "custom_class_2": "",
+              "text_line_3": "",
+              "custom_class_3": "",
+              "button_text": "",
+              "menu": "",
+              "custom_html": "",
+              "color_text_line_1": "",
+              "color_text_line_2": "",
+              "color_text_line_3": "",
+              "color_button_link": "",
+              "bg_button_link": "",
+              "color_button_type": "3"
+            }
+          },
+          "1594326269284": {
+            "type": "text",
+            "settings": {
+              "for_item": "",
+              "home_padding_item": "0px 0px 50px 0px",
+              "horizontal_align": "right",
+              "vertical_align": "center",
+              "grid": 4,
+              "grid_responsive": "",
+              "text": "<h3 style=\"color:#E0D1D1\">Discover <br>Signature <br>Classics...</h3><br><p>Reimagined, timeless fine jewelry designed and crafted in the heart of New York City. Each piece is handmade in 18-karat gold, platinum, and ethically-sourced, genuine diamonds ensuring that your Jade Trau piece will shine on for generations to come.  </p><br><p><a href=\"/collections/classic-signatures\" style=\"color:#fff;text-decoration:underline;\">DISCOVER MORE</a></p>",
+              "color": "#ffffff",
+              "button_label": "",
+              "button_link": "shopify://collections/classic-signatures",
+              "color_button_type": "color_button_type_1"
+            }
+          }
+        },
+        "block_order": [
+          "1594325836235",
+          "1594326269284"
+        ],
+        "disabled": true,
+        "settings": {
+          "enable_block_home_icon_full": false,
+          "margin_top": 90,
+          "reponsive_mt": "",
+          "margin_bottom": 10,
+          "reponsive_bt": "",
+          "vertical_align": "top",
+          "min_height": 300,
+          "background_color": "",
+          "parallax_effect": false
+        }
+      },
+      "1594335851656": {
+        "type": "home-grid-builder",
+        "blocks": {
+          "7630ad35-1c15-41b5-a6ed-403d1098f47e": {
+            "type": "promobox",
+            "settings": {
+              "for_item": "",
+              "home_padding_item": "0px 0px 0px 0px",
+              "grid": 12,
+              "grid_responsive": "",
+              "margin_top": 0,
+              "reponsive_mt": "",
+              "margin_bottom": 0,
+              "reponsive_bt": "",
+              "type": "6",
+              "image": "shopify://shop_images/CasualLayers_-_Jade_Trau.png",
+              "disable_lazyload": false,
+              "video_mp4_url": "",
+              "video_external_url": "",
+              "video_autoplay": false,
+              "video_controls": false,
+              "url": "shopify://collections/necklaces",
+              "text_line_1": "",
+              "custom_class_1": "",
+              "text_line_2": "",
+              "custom_class_2": "",
+              "text_line_3": "",
+              "custom_class_3": "",
+              "button_text": "NECKLACES",
+              "menu": "necklaces",
+              "custom_html": "",
+              "color_text_line_1": "",
+              "color_text_line_2": "",
+              "color_text_line_3": "",
+              "color_button_link": "#484848",
+              "bg_button_link": "#ffffff",
+              "color_button_type": "2"
+            }
+          }
+        },
+        "block_order": [
+          "7630ad35-1c15-41b5-a6ed-403d1098f47e"
+        ],
+        "settings": {
+          "enable_block_home_icon_full": true,
+          "margin_top": 100,
+          "reponsive_mt": "",
+          "margin_bottom": 0,
+          "reponsive_bt": "",
+          "vertical_align": "center",
+          "min_height": 600,
+          "background_color": "",
+          "parallax_effect": false
+        }
+      },
+      "1594341945448": {
+        "type": "home-grid-builder",
+        "blocks": {
+          "1594341992366": {
+            "type": "heading",
+            "settings": {
+              "for_item": "",
+              "grid": 6,
+              "grid_responsive": "",
+              "margin_top": 10,
+              "reponsive_mt": "",
+              "margin_bottom": 10,
+              "reponsive_bt": "",
+              "title": "LET'S BE FRIENDS",
+              "custom_class_1": "",
+              "color": "#ffffff",
+              "font_size": 50,
+              "html_tag": "h3",
+              "text_transform": "none",
+              "alignment": "left"
+            }
+          },
+          "29c424d6-16dc-4b6b-94ae-d04fea101bc3": {
+            "type": "text",
+            "settings": {
+              "for_item": "",
+              "home_padding_item": "0px 0px 0px 0px",
+              "horizontal_align": "left",
+              "vertical_align": "top",
+              "grid": 4,
+              "grid_responsive": "",
+              "text": "<div class=\"klaviyo-form-UhHwVf\"></div>",
+              "color": "#ffffff",
+              "button_label": "",
+              "button_link": "",
+              "color_button_type": "color_button_type_1"
+            }
+          }
+        },
+        "block_order": [
+          "1594341992366",
+          "29c424d6-16dc-4b6b-94ae-d04fea101bc3"
+        ],
+        "settings": {
+          "enable_block_home_icon_full": false,
+          "margin_top": 60,
+          "reponsive_mt": "",
+          "margin_bottom": 60,
+          "reponsive_bt": "",
+          "vertical_align": "center",
+          "min_height": 200,
+          "background_color": "#b0a5a5",
+          "parallax_effect": false
+        }
+      },
+      "1594342426563": {
+        "type": "home-product-carousel",
+        "blocks": {
+          "1594342426563-0": {
+            "type": "tabs",
+            "settings": {
+              "hide_title": true,
+              "title": "The Stylist Editt",
+              "tabnew_collection": "stylist-edit"
+            }
+          }
+        },
+        "block_order": [
+          "1594342426563-0"
+        ],
+        "settings": {
+          "enable_full_width_load": false,
+          "show_top_separator": false,
+          "grid": 3,
+          "max_count": 12,
+          "grid_responsive": "",
+          "margin_top": 84,
+          "reponsive_mt": "",
+          "margin_bottom": 0,
+          "reponsive_bt": "",
+          "autoplay": true,
+          "speed": 10,
+          "arrows": false,
+          "bullets": true,
+          "home_product_title_1": "<h2>THE STYLIST EDIT</h2>",
+          "subtitle": ""
+        }
+      },
+      "1594395599471": {
+        "type": "home-grid-builder",
+        "blocks": {
+          "1594395656212": {
+            "type": "text",
+            "settings": {
+              "for_item": "",
+              "home_padding_item": "0px 0px 100px 30px",
+              "horizontal_align": "left",
+              "vertical_align": "top",
+              "grid": 4,
+              "grid_responsive": "",
+              "text": "<h6 style=\"padding-top:60px;\">PRESS</h6><p> </p>\n<h1 style=\"color:#E0D1D1\">“This Jewelry Fixer Will Turn Your grandma's Diamond Necklace into an Eye-Catching Piece!\" </h1>\n<p> </p> <img src=\"https://cdn.shopify.com/s/files/1/0418/3723/2292/files/rr-logo.png?v=1594341238\" alt=\"Rob Report\">",
+              "color": "#ffffff",
+              "button_label": "",
+              "button_link": "shopify://pages/custom",
+              "color_button_type": "color_button_type_1"
+            }
+          },
+          "1594395806923": {
+            "type": "promobox",
+            "settings": {
+              "for_item": "",
+              "home_padding_item": "0px 0px 0px 0px",
+              "grid": 6,
+              "grid_responsive": "",
+              "margin_top": 100,
+              "reponsive_mt": "",
+              "margin_bottom": 10,
+              "reponsive_bt": "",
+              "type": "4",
+              "image": "shopify://shop_images/Restyling.jpg",
+              "disable_lazyload": false,
+              "video_mp4_url": "",
+              "video_external_url": "",
+              "video_autoplay": false,
+              "video_controls": false,
+              "url": "shopify://pages/custom",
+              "text_line_1": "",
+              "custom_class_1": "",
+              "text_line_2": "",
+              "custom_class_2": "",
+              "text_line_3": "",
+              "custom_class_3": "",
+              "button_text": "",
+              "menu": "",
+              "custom_html": "",
+              "color_text_line_1": "",
+              "color_text_line_2": "",
+              "color_text_line_3": "",
+              "color_button_link": "",
+              "bg_button_link": "",
+              "color_button_type": "3"
+            }
+          },
+          "1600497869675": {
+            "type": "text",
+            "disabled": true,
+            "settings": {
+              "for_item": "",
+              "home_padding_item": "0px 0px 0px 0px",
+              "horizontal_align": "left",
+              "vertical_align": "top",
+              "grid": 4,
+              "grid_responsive": "",
+              "text": "<p>– JADE</p><h6><a href=\"/pages/restyling\" style=\"color:#fff;text-decoration:underline;\">Let us give your<br>jewelry a makeover! </a></h6>",
+              "color": "#ffffff",
+              "button_label": "",
+              "button_link": "",
+              "color_button_type": "color_button_type_1"
+            }
+          }
+        },
+        "block_order": [
+          "1594395656212",
+          "1594395806923",
+          "1600497869675"
+        ],
+        "disabled": true,
+        "settings": {
+          "enable_block_home_icon_full": false,
+          "margin_top": 60,
+          "reponsive_mt": "",
+          "margin_bottom": 60,
+          "reponsive_bt": "",
+          "vertical_align": "top",
+          "min_height": 0,
+          "background_color": "",
+          "parallax_effect": false
+        }
+      },
+      "1594397476242": {
+        "type": "home-grid-builder",
+        "blocks": {
+          "1594397495092": {
+            "type": "promobox",
+            "settings": {
+              "for_item": "",
+              "home_padding_item": "0px 0px 0px 0px",
+              "grid": 6,
+              "grid_responsive": "",
+              "margin_top": 100,
+              "reponsive_mt": "",
+              "margin_bottom": 10,
+              "reponsive_bt": "",
+              "type": "4",
+              "image": "shopify://shop_images/Untitled-3_ba77acad-ffd6-46f5-b6a0-dfba8e61042f.png",
+              "disable_lazyload": false,
+              "video_mp4_url": "",
+              "video_external_url": "",
+              "video_autoplay": false,
+              "video_controls": false,
+              "url": "shopify://pages/our-history",
+              "text_line_1": "",
+              "custom_class_1": "",
+              "text_line_2": "",
+              "custom_class_2": "",
+              "text_line_3": "",
+              "custom_class_3": "",
+              "button_text": "",
+              "menu": "",
+              "custom_html": "",
+              "color_text_line_1": "",
+              "color_text_line_2": "",
+              "color_text_line_3": "",
+              "color_button_link": "",
+              "bg_button_link": "",
+              "color_button_type": "3"
+            }
+          },
+          "1594397631475": {
+            "type": "text",
+            "settings": {
+              "for_item": "",
+              "home_padding_item": "110px 0px 0px 0px",
+              "horizontal_align": "right",
+              "vertical_align": "top",
+              "grid": 6,
+              "grid_responsive": "",
+              "text": "<h1 style=\"color:#E0D1D1\">After a decade<br>of dealing with the<br>art  of diamonds,<br>\n</h1><p>Jade has implemented her years of experience in the <br>industry to create a brand that combines the intricate<br> craftsmanship of diamond buying with the casual<br>coolness of everyday, wearable designs. </p><br><hp><a href=\"/pages/our-history\" style=\"color:#fff;text-decoration:underline;\">EXPLORE MORE </a></hp>",
+              "color": "#ffffff",
+              "button_label": "",
+              "button_link": "",
+              "color_button_type": "color_button_type_1"
+            }
+          }
+        },
+        "block_order": [
+          "1594397495092",
+          "1594397631475"
+        ],
+        "disabled": true,
+        "settings": {
+          "enable_block_home_icon_full": false,
+          "margin_top": 10,
+          "reponsive_mt": "",
+          "margin_bottom": 10,
+          "reponsive_bt": "",
+          "vertical_align": "top",
+          "min_height": 0,
+          "background_color": "",
+          "parallax_effect": false
+        }
+      },
+      "1595261952821": {
+        "type": "home-grid-builder",
+        "blocks": {
+          "1595261984217": {
+            "type": "group_incol",
+            "settings": {
+              "for_group": "1",
+              "grid": 4
+            }
+          },
+          "1595263621674": {
+            "type": "text",
+            "settings": {
+              "for_item": "1",
+              "home_padding_item": "0px 0px 0px 0px",
+              "horizontal_align": "left",
+              "vertical_align": "top",
+              "grid": 12,
+              "grid_responsive": "",
+              "text": "<h1>Schedule A<br><a href=\"/pages/virtual-appointments\" style=\"color:#fff;text-decoration:underline;\">Private Shopping Experience</a><br>\n</h1>\n<br> Our Southampton flagship store and New York  City showroom is open for private shopping and virtual concierge services. Reserve an appointment to preview our signature collection, book an engagement ring consultation, or get styling advice.",
+              "color": "#ffffff",
+              "button_label": "",
+              "button_link": "",
+              "color_button_type": "color_button_type_1"
+            }
+          },
+          "1595263012471": {
+            "type": "spacer",
+            "settings": {
+              "for_item": "1",
+              "grid": 12,
+              "grid_responsive": "",
+              "margin_top": 40,
+              "reponsive_mt": ""
+            }
+          },
+          "1595263756282": {
+            "type": "spacer",
+            "settings": {
+              "for_item": "3",
+              "grid": 12,
+              "grid_responsive": "",
+              "margin_top": 100,
+              "reponsive_mt": ""
+            }
+          },
+          "1595263028154": {
+            "type": "promobox",
+            "settings": {
+              "for_item": "1",
+              "home_padding_item": "0px 10px 0px 10px",
+              "grid": 12,
+              "grid_responsive": "",
+              "margin_top": 10,
+              "reponsive_mt": "",
+              "margin_bottom": 10,
+              "reponsive_bt": "",
+              "type": "4",
+              "image": "shopify://shop_images/JadeTrau-Loop.jpg",
+              "disable_lazyload": false,
+              "video_mp4_url": "",
+              "video_external_url": "",
+              "video_autoplay": false,
+              "video_controls": false,
+              "url": "shopify://pages/appointment",
+              "text_line_1": "",
+              "custom_class_1": "",
+              "text_line_2": "",
+              "custom_class_2": "",
+              "text_line_3": "",
+              "custom_class_3": "",
+              "button_text": "",
+              "menu": "",
+              "custom_html": "",
+              "color_text_line_1": "",
+              "color_text_line_2": "",
+              "color_text_line_3": "",
+              "color_button_link": "",
+              "bg_button_link": "",
+              "color_button_type": "3"
+            }
+          },
+          "1595263066153": {
+            "type": "group_incol",
+            "settings": {
+              "for_group": "2",
+              "grid": 4
+            }
+          },
+          "1595263691777": {
+            "type": "spacer",
+            "settings": {
+              "for_item": "2",
+              "grid": 4,
+              "grid_responsive": "",
+              "margin_top": 100,
+              "reponsive_mt": ""
+            }
+          },
+          "1595263074618": {
+            "type": "promobox",
+            "settings": {
+              "for_item": "2",
+              "home_padding_item": "0px 10px 0px 10px",
+              "grid": 12,
+              "grid_responsive": "",
+              "margin_top": 10,
+              "reponsive_mt": "",
+              "margin_bottom": 10,
+              "reponsive_bt": "",
+              "type": "4",
+              "image": "shopify://shop_images/TatumBand.jpg",
+              "disable_lazyload": false,
+              "video_mp4_url": "",
+              "video_external_url": "",
+              "video_autoplay": false,
+              "video_controls": false,
+              "url": "shopify://pages/appointment",
+              "text_line_1": "",
+              "custom_class_1": "",
+              "text_line_2": "",
+              "custom_class_2": "",
+              "text_line_3": "",
+              "custom_class_3": "",
+              "button_text": "",
+              "menu": "",
+              "custom_html": "",
+              "color_text_line_1": "",
+              "color_text_line_2": "",
+              "color_text_line_3": "",
+              "color_button_link": "",
+              "bg_button_link": "",
+              "color_button_type": "3"
+            }
+          },
+          "1595263100113": {
+            "type": "promobox",
+            "settings": {
+              "for_item": "2",
+              "home_padding_item": "0px 10px 0px 10px",
+              "grid": 12,
+              "grid_responsive": "",
+              "margin_top": 10,
+              "reponsive_mt": "",
+              "margin_bottom": 10,
+              "reponsive_bt": "",
+              "type": "4",
+              "image": "shopify://shop_images/Untitled-2_7f5dfbc5-77d2-4531-a831-30dd6f04dc29.jpg",
+              "disable_lazyload": false,
+              "video_mp4_url": "",
+              "video_external_url": "",
+              "video_autoplay": false,
+              "video_controls": false,
+              "url": "shopify://pages/appointment",
+              "text_line_1": "",
+              "custom_class_1": "",
+              "text_line_2": "",
+              "custom_class_2": "",
+              "text_line_3": "",
+              "custom_class_3": "",
+              "button_text": "",
+              "menu": "",
+              "custom_html": "",
+              "color_text_line_1": "",
+              "color_text_line_2": "",
+              "color_text_line_3": "",
+              "color_button_link": "",
+              "bg_button_link": "",
+              "color_button_type": "3"
+            }
+          },
+          "1595263115668": {
+            "type": "group_incol",
+            "settings": {
+              "for_group": "3",
+              "grid": 4
+            }
+          },
+          "1595263124510": {
+            "type": "spacer",
+            "settings": {
+              "for_item": "3",
+              "grid": 12,
+              "grid_responsive": "",
+              "margin_top": 100,
+              "reponsive_mt": ""
+            }
+          },
+          "1595263387867": {
+            "type": "spacer",
+            "settings": {
+              "for_item": "3",
+              "grid": 12,
+              "grid_responsive": "",
+              "margin_top": 100,
+              "reponsive_mt": ""
+            }
+          },
+          "1595263783183": {
+            "type": "spacer",
+            "settings": {
+              "for_item": "3",
+              "grid": 4,
+              "grid_responsive": "",
+              "margin_top": 10,
+              "reponsive_mt": ""
+            }
+          },
+          "1600496580486": {
+            "type": "promobox",
+            "settings": {
+              "for_item": "",
+              "home_padding_item": "0px 0px 0px 0px",
+              "grid": 4,
+              "grid_responsive": "",
+              "margin_top": 10,
+              "reponsive_mt": "",
+              "margin_bottom": 10,
+              "reponsive_bt": "",
+              "type": "4",
+              "image": "shopify://shop_images/virtual_3_2048x_2048x_d60c3f1a-a47d-4140-954c-402184ba3ca0.jpg",
+              "disable_lazyload": false,
+              "video_mp4_url": "",
+              "video_external_url": "",
+              "video_autoplay": true,
+              "video_controls": false,
+              "url": "shopify://pages/appointment",
+              "text_line_1": "",
+              "custom_class_1": "",
+              "text_line_2": "",
+              "custom_class_2": "",
+              "text_line_3": "",
+              "custom_class_3": "",
+              "button_text": "",
+              "menu": "",
+              "custom_html": "",
+              "color_text_line_1": "",
+              "color_text_line_2": "",
+              "color_text_line_3": "",
+              "color_button_link": "",
+              "bg_button_link": "",
+              "color_button_type": "3"
+            }
+          },
+          "1595263133108": {
+            "type": "promobox",
+            "settings": {
+              "for_item": "3",
+              "home_padding_item": "0px 10px 0px 10px",
+              "grid": 12,
+              "grid_responsive": "",
+              "margin_top": 10,
+              "reponsive_mt": "",
+              "margin_bottom": 10,
+              "reponsive_bt": "",
+              "type": "4",
+              "image": "shopify://shop_images/Untitled-4_aaf80080-47a8-481a-9045-739b42410285.jpg",
+              "disable_lazyload": false,
+              "video_mp4_url": "",
+              "video_external_url": "",
+              "video_autoplay": false,
+              "video_controls": false,
+              "url": "shopify://pages/appointment",
+              "text_line_1": "",
+              "custom_class_1": "",
+              "text_line_2": "",
+              "custom_class_2": "",
+              "text_line_3": "",
+              "custom_class_3": "",
+              "button_text": "",
+              "menu": "",
+              "custom_html": "",
+              "color_text_line_1": "",
+              "color_text_line_2": "",
+              "color_text_line_3": "",
+              "color_button_link": "",
+              "bg_button_link": "",
+              "color_button_type": "3"
+            }
+          }
+        },
+        "block_order": [
+          "1595261984217",
+          "1595263621674",
+          "1595263012471",
+          "1595263756282",
+          "1595263028154",
+          "1595263066153",
+          "1595263691777",
+          "1595263074618",
+          "1595263100113",
+          "1595263115668",
+          "1595263124510",
+          "1595263387867",
+          "1595263783183",
+          "1600496580486",
+          "1595263133108"
+        ],
+        "disabled": true,
+        "settings": {
+          "enable_block_home_icon_full": false,
+          "margin_top": 10,
+          "reponsive_mt": "",
+          "margin_bottom": 10,
+          "reponsive_bt": "",
+          "vertical_align": "top",
+          "min_height": 300,
+          "background_color": "",
+          "parallax_effect": false
+        }
+      },
+      "home-newsletter": {
+        "type": "home-newsletter",
+        "settings": {
+          "margin_top": 0,
+          "reponsive_mt": "",
+          "margin_bottom": 0,
+          "reponsive_bt": "",
+          "layout_use": "layout_1",
+          "home_newsletter_title": "STAY UPDATED",
+          "home_newsletter_subtitle": "Receive Exclusive Offers, Event Invites, Gifts & More!",
+          "mailing_list_form_action": ""
+        }
+      },
+      "1602572397604": {
+        "type": "home-product-carousel",
+        "blocks": {
+          "1602572397604-0": {
+            "type": "tabs",
+            "settings": {
+              "hide_title": false,
+              "title": "This Just In",
+              "tabnew_collection": "stylist-edit"
+            }
+          }
+        },
+        "block_order": [
+          "1602572397604-0"
+        ],
+        "disabled": true,
+        "settings": {
+          "enable_full_width_load": false,
+          "show_top_separator": true,
+          "grid": 4,
+          "max_count": 10,
+          "grid_responsive": "",
+          "margin_top": 10,
+          "reponsive_mt": "",
+          "margin_bottom": 10,
+          "reponsive_bt": "",
+          "autoplay": true,
+          "speed": 5,
+          "arrows": true,
+          "bullets": true,
+          "home_product_title_1": "This is the heading",
+          "subtitle": "Latest Product & New Collection"
+        }
+      },
+      "16106926206a61c5b4": {
+        "type": "instafeed",
+        "settings": {
+          "heading_font": "helvetica_n4",
+          "heading_size": 29,
+          "feed_width": 95,
+          "html_area": ""
+        }
+      },
+      "page_contact": {
+        "type": "page_contact",
+        "blocks": {
+          "3295b188-4a52-4bbc-89a0-247ab1f26aed": {
+            "type": "repeat",
+            "settings": {
+              "social_link": "https://www.instagram.com/jadetrau/",
+              "social_img": "shopify://shop_images/instagram.png"
+            }
+          },
+          "c3219aae-4fc7-456b-a7b8-788fe03c340d": {
+            "type": "repeat",
+            "settings": {
+              "social_link": "https://www.facebook.com/JadeTrauNY",
+              "social_img": "shopify://shop_images/facebook-circular.png"
+            }
+          },
+          "feb1348c-3aa9-46da-b284-ed2f3e1f296c": {
+            "type": "repeat",
+            "settings": {
+              "social_link": "https://www.pinterest.com/jadetrau/",
+              "social_img": "shopify://shop_images/pinterest.png"
+            }
+          }
+        },
+        "block_order": [
+          "3295b188-4a52-4bbc-89a0-247ab1f26aed",
+          "c3219aae-4fc7-456b-a7b8-788fe03c340d",
+          "feb1348c-3aa9-46da-b284-ed2f3e1f296c"
+        ],
+        "settings": {
+          "telephone_no": "212.719.3333",
+          "email_id": "info@jadetrau.com",
+          "timing": "Monday to Friday from <span>10.00 AM to 6.00 PM</span>",
+          "inquiries_title": "ORDER INQUIRIES",
+          "inquiries_desc": "Let's collab! If you're press, media, or brand looking to partner with us please contact us. We would like to work with you.",
+          "inquiries_mail": "E      <a href=\"mailto:service@jadetrau.com\" style=\"text-decoration:none;\">service@jadetrau.com</a>.",
+          "press_title": "PRESS INQUIRIES",
+          "press_desc": "If you are part of the press and would like more information about our brand, designs, and custom styles please contact us.",
+          "press_mail": "PH  212.719.3333\n<br>\nE   <a href=\"mailto:pr@jadetrau.com\" style=\"text-decoration:none;\">pr@jadetrau.com</a>.",
+          "newsletter_desc": "Subscribe to our newsletter to be the first to know about our updates, announcements, and exciting news."
+        }
+      },
+      "page_history": {
+        "type": "page_history",
+        "blocks": {
+          "9b68e3f7-7adc-4878-b2d0-c615c94411f0": {
+            "type": "repeat",
+            "settings": {
+              "title": "LATE 1800S",
+              "image": "shopify://shop_images/image_8_3.png",
+              "content": "Jade’s great-great grandfather started a cutting diamond trade in Antwerp, Belgium.\n<br><br>\nFrom polished to rough diamonds, the Trau directly source from the largest suppliers of diamonds, De Beers, and has been mastering the craftsmanship of cutting and polishing diamonds for the industry.",
+              "img": "shopify://shop_images/image_9_1.png"
+            }
+          },
+          "33793878-7c97-4783-b219-5b9f8b24f614": {
+            "type": "repeat",
+            "settings": {
+              "title": "EARLY 1900S",
+              "image": "shopify://shop_images/image_8_3.png",
+              "content": "Jade’s great-great grandfather started a cutting diamond trade in Antwerp, Belgium.\n<br><br>\nFrom polished to rough diamonds, the Trau directly source from the largest suppliers of diamonds, De Beers, and has been mastering the craftsmanship of cutting and polishing diamonds for the industry.",
+              "img": "shopify://shop_images/image_9_1.png"
+            }
+          },
+          "6a7211e8-7bd3-447d-ac6f-7025253a5bd8": {
+            "type": "repeat",
+            "settings": {
+              "title": "1998",
+              "image": "shopify://shop_images/image_8_3.png",
+              "img2": "shopify://shop_images/image_14.png",
+              "content": "Jade’s great-great grandfather started a cutting diamond trade in Antwerp, Belgium.\n<br><br>\nFrom polished to rough diamonds, the Trau directly source from the largest suppliers of diamonds, De Beers, and has been mastering the craftsmanship of cutting and polishing diamonds for the industry.",
+              "img": "shopify://shop_images/image_9_1.png"
+            }
+          }
+        },
+        "block_order": [
+          "9b68e3f7-7adc-4878-b2d0-c615c94411f0",
+          "33793878-7c97-4783-b219-5b9f8b24f614",
+          "6a7211e8-7bd3-447d-ac6f-7025253a5bd8"
+        ],
+        "settings": {
+          "image": "shopify://shop_images/Rectangle_2.png",
+          "title": "HISTORY",
+          "text": "After a decade of dealing with stones, the diamond world was ready for a shake-up, jade has implemented 20 years of her experience in the  industry to design a covetable brand of ready-to-wear, refined diamond jewelry.",
+          "content": "A New York City native, Jade Trau is the true embodiment of the designer's history in the diamond industry. Each piece in the collection is crafted around the diamond first before the design, creating a modern sentimental jewelry that will last for generations. Inspired by the synergy between her past and the present, drawing upon her family heritage as a fifth-generation diamantaire, Jade truly understand the anatomy of a diamond which is reflected throughout her collection.\n<br><br>\nNow, Jade's artistry is forging the path for diamond jewelry designs from her popularized custom restyling house to creating a new kind of classics, Jade is pushing the boundaries of the jewelry industry with a collection that is wearable and embraces an effortlessly cool style that you just want to add more to -- because no one ever stops after one Jade Trau piece. Get playful with it and add more to your story!",
+          "heading": "HOW OUR STORY BEGAN"
+        }
+      },
+      "pdp_materials": {
+        "type": "pdp_materials",
+        "settings": {
+          "image": "shopify://shop_images/OurMaterials_498d5f5f-a54c-497b-9d22-18b20915ce0e.jpg",
+          "title": "OUR MATERIALS",
+          "content": "<span>Gold</span><br>\nWe exclusively use real, solid 18-karat gold in our collections. Jade Trau is conscious of the environmental impact of metal sourcing and makes a conscious effort to use recycled gold for the majority of our pieces.\n<br>\n<br><br>\n<span>DIAMONDS</span><br>\nAll of our diamonds are carefully and ethically sourced to ensure that you receive the highest quality stone while feeling good about where it came from. We exclusively use 100% genuine, natural diamonds graded F/G in color and VS2 clarity; our philosophy is to honor the integrity and story of each diamond we work with and pay homage to the billions of years it takes for them to form under the earth's surface. \n<br><br>\nLearn more about <a href=\"https://jadetrau.com/pages/our-materials\">our materials.</a>"
+        }
+      },
+      "page_event": {
+        "type": "page_event",
+        "blocks": {
+          "a75227d8-333b-4fee-8585-fe00e9aa8d72": {
+            "type": "gallery",
+            "settings": {
+              "image1": "shopify://shop_images/Piercing-04.jpg",
+              "gallery_title": ""
+            }
+          },
+          "cd536a5e-a117-471c-ac8d-b9bf80d958cc": {
+            "type": "gallery",
+            "settings": {
+              "image1": "shopify://shop_images/Piercing-01.jpg",
+              "gallery_title": ""
+            }
+          },
+          "2fba2466-96fa-436e-9ebd-0750d6351ea2": {
+            "type": "gallery",
+            "settings": {
+              "image1": "shopify://shop_images/Piercing-03.jpg",
+              "gallery_title": ""
+            }
+          },
+          "e8a9412d-8af0-4c15-b10c-ff40404ed6d2": {
+            "type": "gallery",
+            "settings": {
+              "image1": "shopify://shop_images/Piercing-06.jpg",
+              "gallery_title": ""
+            }
+          },
+          "d6126e28-0cb0-4b95-8c1c-7224faf4bb08": {
+            "type": "gallery",
+            "settings": {
+              "image1": "shopify://shop_images/Piercing-05.jpg",
+              "gallery_title": ""
+            }
+          },
+          "d8a0cd72-9226-4a2b-928c-9852d6b5b6e1": {
+            "type": "gallery",
+            "settings": {
+              "image1": "shopify://shop_images/Piercing-02.jpg",
+              "gallery_title": ""
+            }
+          },
+          "e3ede717-d95c-4d44-8699-5e06e52971bb": {
+            "type": "blog",
+            "disabled": true,
+            "settings": {
+              "image2": "shopify://shop_images/Lux_Couture_92.jpg",
+              "black_border": "Lux Couture Trunkshow",
+              "blog_link": "",
+              "date": "Thurs, October 21",
+              "time": "10:00AM - 5:00PM",
+              "job": "9 Lincoln St, Newton Highlands, MA 02461",
+              "decs": "Jade Trau x Massachusetts - First Stop: Lux Couture. View the entire Jade Trau collection in store and chat with the designer herself.",
+              "add_calender": "Add To Calander",
+              "add_calender_link": "",
+              "add_book": "Add To Calendar",
+              "add_book_link": "https://calendar.google.com/event?action=TEMPLATE&tmeid=NGozYTNxdWM1ZTI1bDFtc2YwOHJlZWQxZ3EgY19rN250ZDhkb2NsbzNxbG9hZGRlNTUzdGNnNEBn&tmsrc=c_k7ntd8doclo3qloadde553tcg4%40group.calendar.google.com"
+            }
+          },
+          "c743ff92-6674-49a1-939d-d388a8b8def2": {
+            "type": "blog",
+            "disabled": true,
+            "settings": {
+              "image2": "shopify://shop_images/PiercingEvent_8e3322ad-5fe6-435f-a7c1-a0431d77c8cf.jpg",
+              "black_border": "M Flynn x Piercing Party",
+              "blog_link": "#",
+              "date": "October 22 - 23",
+              "time": "2:00PM - 7:00PM",
+              "job": "40 Waltham St, Boston, MA 02118",
+              "decs": "Join us in Boston for our piercing party at M. Flynn with NYC's professional piercer, Soulthundre. Receive a complimentary piercing for every stud purchase. \n<br><br>\nWalk-Ins Welcome When Available.",
+              "add_calender": "",
+              "add_calender_link": "#",
+              "add_book": "Make A Reservation",
+              "add_book_link": "https://calendly.com/jade-trau/m-flynn-jade-trau-piercing-party?month=2021-10"
+            }
+          },
+          "08da5a05-ccc2-4efa-8a59-d4193d07ec7b": {
+            "type": "blog",
+            "disabled": true,
+            "settings": {
+              "image2": "shopify://shop_images/MFlynn_199e5328-587e-4049-9086-a4dcf1e45503.jpg",
+              "black_border": "M. Flynn Trunkshow",
+              "blog_link": "",
+              "date": "October 22 - 23",
+              "time": "11:00 AM - 6:00 PM",
+              "job": "40 Waltham St, Boston, MA 02118",
+              "decs": "Jade Trau x Boston - Second Stop: M Flynn. View the entire Jade Trau collection in store and chat with the designer herself.",
+              "add_calender": "",
+              "add_calender_link": "",
+              "add_book": "Add To Calander",
+              "add_book_link": "https://calendar.google.com/event?action=TEMPLATE&tmeid=N3M3M2k2b3RvZWlvZmVwYmVqdWtmNWNvc2ggY19rN250ZDhkb2NsbzNxbG9hZGRlNTUzdGNnNEBn&tmsrc=c_k7ntd8doclo3qloadde553tcg4%40group.calendar.google.com"
+            }
+          },
+          "24396ed4-fa2d-4080-85d5-ef4bfa51321b": {
+            "type": "blog",
+            "disabled": true,
+            "settings": {
+              "image2": "shopify://shop_images/FallSavings.jpg",
+              "black_border": "Southampton Fall Event",
+              "blog_link": "",
+              "date": "Sat, October 30",
+              "time": "11:00 AM - 6:00 PM",
+              "job": "46 Jobs Lane Southampton, NY 11968",
+              "decs": "Welcome the new season with us and enjoy Jade Trau's special Fall savings event exclusively offered only at our Southampton store. Score the pieces you've always wanted during our newest shopping event!",
+              "add_calender": "",
+              "add_calender_link": "",
+              "add_book": "Add To Calendar",
+              "add_book_link": "https://calendar.google.com/event?action=TEMPLATE&tmeid=MzgzaGtraXQ1cjNyOHBnaXViZW4wbzI0N2ggY19rN250ZDhkb2NsbzNxbG9hZGRlNTUzdGNnNEBn&tmsrc=c_k7ntd8doclo3qloadde553tcg4%40group.calendar.google.com"
+            }
+          },
+          "dbb70bcf-d520-44cb-bc3c-993b61d36543": {
+            "type": "blog",
+            "settings": {
+              "image2": "shopify://shop_images/PiercingEvent_8e3322ad-5fe6-435f-a7c1-a0431d77c8cf.jpg",
+              "black_border": "Jade Trau NYC Piercing Event",
+              "blog_link": "",
+              "date": "Wed, November 17",
+              "time": "12:00 PM - 8:00 PM",
+              "job": "59 East 54th Street New York, NY 10022",
+              "decs": "Join us in holiday piercing event in our NYC studio. Receive a complimentary piercing for every stud purchase.\n<br><br>\nWalk-Ins Welcome When Available.",
+              "add_calender": "Make A Reservation",
+              "add_calender_link": "https://calendly.com/jade-trau/nov-2021-piercing-event?month=2021-11&date=2021-11-17",
+              "add_book": "Make A Reservation",
+              "add_book_link": "https://calendly.com/jade-trau/nov-2021-piercing-event?month=2021-11&date=2021-11-17"
+            }
+          },
+          "2ed07a13-ea55-4840-9b34-b3439ae47ae9": {
+            "type": "blog",
+            "settings": {
+              "image2": "shopify://shop_images/PiercingEvent_8e3322ad-5fe6-435f-a7c1-a0431d77c8cf.jpg",
+              "black_border": "Reinhold x Piercing Party",
+              "blog_link": "",
+              "date": "Fri, November 5",
+              "time": "1:00PM - 7:00PM",
+              "job": "Plaza Las Américas San Juan, PR 00918",
+              "decs": "Join us in Puerto Rico for our piercing party at Reinhold with NYC's professional piercer, Soulthundre. Receive a complimentary piercing for every stud purchase. \n<br><br>\nWalk-Ins Welcome When Available.",
+              "add_calender": "",
+              "add_calender_link": "",
+              "add_book": "Make A Reservation",
+              "add_book_link": "https://calendly.com/jade-trau/11-05-reindhold-jade-trau-piercing-event?month=2021-11"
+            }
+          },
+          "f13af3cb-a376-4726-a3af-fcf68757f221": {
+            "type": "blog",
+            "settings": {
+              "image2": "shopify://shop_images/Reinhold.jpg",
+              "black_border": "Reinhold Trunkshow",
+              "blog_link": "",
+              "date": "November 5 - 6",
+              "time": "9:00 AM - 9:00 PM",
+              "job": "Plaza Las Américas San Juan, PR 00918",
+              "decs": "Jade Trau x Puerto Rico - Third Stop: Reinhold. View the entire Jade Trau collection in store and chat with the designer herself.",
+              "add_calender": "",
+              "add_calender_link": "",
+              "add_book": "Add To Calander",
+              "add_book_link": "https://calendar.google.com/event?action=TEMPLATE&tmeid=NjNvNmQwODZwdDZyY2I1ZTJkaGszcGtqMTMgY19rN250ZDhkb2NsbzNxbG9hZGRlNTUzdGNnNEBn&tmsrc=c_k7ntd8doclo3qloadde553tcg4%40group.calendar.google.com"
+            }
+          },
+          "0ef13893-0b9a-45b8-b0e5-82b7ae24fadc": {
+            "type": "blog",
+            "settings": {
+              "image2": "shopify://shop_images/No3.jpg",
+              "black_border": "No. 3 Fine Jewelry Trunkshow",
+              "blog_link": "",
+              "date": "Fri, November 12",
+              "time": "12:00 PM - 7:00 PM",
+              "job": "2354 Polk St, San Francisco, CA 94109",
+              "decs": "Jade Trau x San Francisco - Fourth Stop: No. 3 Fine Jewelry. View and try on the entire Jade Trau collection in store ... including the newest pieces.",
+              "add_calender": "",
+              "add_calender_link": "",
+              "add_book": "Add To Calendar",
+              "add_book_link": "https://calendar.google.com/event?action=TEMPLATE&tmeid=MjE3Zm5ldGJmaGltYTlzZ2RkbDU4cTdxcDggY19rN250ZDhkb2NsbzNxbG9hZGRlNTUzdGNnNEBn&tmsrc=c_k7ntd8doclo3qloadde553tcg4%40group.calendar.google.com"
+            }
+          },
+          "59837219-2f7b-40a2-8f01-298133d0de13": {
+            "type": "blog",
+            "settings": {
+              "image2": "shopify://shop_images/ElizaPage.jpg",
+              "black_border": "Eliza Page Trunkshow",
+              "blog_link": "",
+              "date": "Sat, November 13",
+              "time": "11:00 AM - 5:00 PM",
+              "job": "229 W 2nd St, Austin, TX 78701",
+              "decs": "Jade Trau x Texas - Fourth Stop: Eliza Page. View and try on the entire Jade Trau collection in store ... including the newest pieces.",
+              "add_calender": "",
+              "add_calender_link": "",
+              "add_book": "Add To Calendar",
+              "add_book_link": "https://calendar.google.com/event?action=TEMPLATE&tmeid=NWlhc2VpazA3Y3BjcTdva3F2dnMzc2UzZjIgY19rN250ZDhkb2NsbzNxbG9hZGRlNTUzdGNnNEBn&tmsrc=c_k7ntd8doclo3qloadde553tcg4%40group.calendar.google.com"
+            }
+          },
+          "a9aa6886-14d4-44b6-842c-675f6f26ce53": {
+            "type": "blog",
+            "settings": {
+              "image2": "shopify://shop_images/WH.jpg",
+              "black_border": "Walter & Hogsett Trunkshow",
+              "blog_link": "",
+              "date": "November 19 - 20",
+              "time": "9:30 AM - 5:30 PM",
+              "job": "2425 Canyon Blvd Boulder, CO 80302",
+              "decs": "Jade Trau x Colorado - Fifth Stop: Walter & Hogsett. View the entire Jade Trau collection in store + chat with the designer herself.",
+              "add_calender": "",
+              "add_calender_link": "",
+              "add_book": "Add To Calendar",
+              "add_book_link": "https://calendar.google.com/event?action=TEMPLATE&tmeid=N3JrZWtqYnFkdXM3cmM1cHV2NW5majhmZjkgY19rN250ZDhkb2NsbzNxbG9hZGRlNTUzdGNnNEBn&tmsrc=c_k7ntd8doclo3qloadde553tcg4%40group.calendar.google.com"
+            }
+          },
+          "ddd96b0d-614c-4abe-bea9-d3eb128969db": {
+            "type": "blog",
+            "settings": {
+              "image2": "shopify://shop_images/PiercingEvent_8e3322ad-5fe6-435f-a7c1-a0431d77c8cf.jpg",
+              "black_border": "Frank Adams x Piercing Party",
+              "blog_link": "",
+              "date": "Thurs, December 2",
+              "time": "1:00PM - 7:00PM",
+              "job": "1475 Western Ave, Albany, NY 12203",
+              "decs": "Join us in Albany for our piercing party at Frank Adams with NYC's professional piercer, Soulthundre. Receive a complimentary piercing for every stud purchase. \n<br><br>\nWalk-Ins Welcome When Available.",
+              "add_calender": "",
+              "add_calender_link": "",
+              "add_book": "Make A Reservation",
+              "add_book_link": "https://calendly.com/jade-trau/12-02-frank-adams-jade-trau-piercing-party?month=2021-12"
+            }
+          },
+          "1a524492-2fc1-4c5f-b319-7a4efb427ac2": {
+            "type": "blog",
+            "settings": {
+              "image2": "shopify://shop_images/FrankAdams.jpg",
+              "black_border": "Frank Adams Trunkshow",
+              "blog_link": "",
+              "date": "December 2 - 3",
+              "time": "10:00 AM - 6:00 PM",
+              "job": "1475 Western Ave, Albany, NY 12203",
+              "decs": "Jade Trau x Capital of New York - Sixth Stop: Frank Adams. View the entire Jade Trau collection in store and chat with the designer herself.",
+              "add_calender": "",
+              "add_calender_link": "",
+              "add_book": "Add To Calendar",
+              "add_book_link": "https://calendar.google.com/event?action=TEMPLATE&tmeid=M2tpODJlMjhqcmxodTk0bGNrMTdvOWZxNGwgY19rN250ZDhkb2NsbzNxbG9hZGRlNTUzdGNnNEBn&tmsrc=c_k7ntd8doclo3qloadde553tcg4%40group.calendar.google.com"
+            }
+          },
+          "5c65a0d2-8a8d-4d25-b71e-853f957a9311": {
+            "type": "blog",
+            "settings": {
+              "image2": "shopify://shop_images/BrowningandSons.jpg",
+              "black_border": "Browning & Sons Trunkshow",
+              "blog_link": "",
+              "date": "December 9 - 10",
+              "time": "10:00 AM - 5:00 PM",
+              "job": "46 S Washington St, Hinsdale, IL 60521",
+              "decs": "Jade Trau x Chicago - Seventh Stop: Browning & Sons. View and try on the entire Jade Trau collection in store (including the newest pieces).",
+              "add_calender": "",
+              "add_calender_link": "",
+              "add_book": "Add To Calendar",
+              "add_book_link": "https://calendar.google.com/event?action=TEMPLATE&tmeid=MWplYzRmZnRhY280cWNwZzMxcWRsczBzamMgY19rN250ZDhkb2NsbzNxbG9hZGRlNTUzdGNnNEBn&tmsrc=c_k7ntd8doclo3qloadde553tcg4%40group.calendar.google.com"
+            }
+          },
+          "d78c984a-62cf-4ed3-86ec-cb8ad804c995": {
+            "type": "blog",
+            "settings": {
+              "image2": "shopify://shop_images/BS.jpg",
+              "black_border": "ETC Trunkshow",
+              "blog_link": "",
+              "date": "December 9 - 10",
+              "time": "10:00 AM - 5:00 PM",
+              "job": "2726 Cahaba Rd, Mountain Brook, AL 35223",
+              "decs": "Jade Trau x Birmingham - Last Stop: ETC Fine Jewelry. View the entire Jade Trau collection in store and chat with the designer herself.",
+              "add_calender": "",
+              "add_calender_link": "",
+              "add_book": "Add To Calendar",
+              "add_book_link": "https://calendar.google.com/event?action=TEMPLATE&tmeid=N2Jkamw3aDVqaWZpMmQ5MTJoM20yajRuMmogY19rN250ZDhkb2NsbzNxbG9hZGRlNTUzdGNnNEBn&tmsrc=c_k7ntd8doclo3qloadde553tcg4%40group.calendar.google.com"
+            }
+          }
+        },
+        "block_order": [
+          "a75227d8-333b-4fee-8585-fe00e9aa8d72",
+          "cd536a5e-a117-471c-ac8d-b9bf80d958cc",
+          "2fba2466-96fa-436e-9ebd-0750d6351ea2",
+          "e8a9412d-8af0-4c15-b10c-ff40404ed6d2",
+          "d6126e28-0cb0-4b95-8c1c-7224faf4bb08",
+          "d8a0cd72-9226-4a2b-928c-9852d6b5b6e1",
+          "e3ede717-d95c-4d44-8699-5e06e52971bb",
+          "c743ff92-6674-49a1-939d-d388a8b8def2",
+          "08da5a05-ccc2-4efa-8a59-d4193d07ec7b",
+          "24396ed4-fa2d-4080-85d5-ef4bfa51321b",
+          "dbb70bcf-d520-44cb-bc3c-993b61d36543",
+          "2ed07a13-ea55-4840-9b34-b3439ae47ae9",
+          "f13af3cb-a376-4726-a3af-fcf68757f221",
+          "0ef13893-0b9a-45b8-b0e5-82b7ae24fadc",
+          "59837219-2f7b-40a2-8f01-298133d0de13",
+          "a9aa6886-14d4-44b6-842c-675f6f26ce53",
+          "ddd96b0d-614c-4abe-bea9-d3eb128969db",
+          "1a524492-2fc1-4c5f-b319-7a4efb427ac2",
+          "5c65a0d2-8a8d-4d25-b71e-853f957a9311",
+          "d78c984a-62cf-4ed3-86ec-cb8ad804c995"
+        ],
+        "settings": {
+          "image": "shopify://shop_images/Sh_-_Window_Mockup.jpg",
+          "title": "STAY TUNED FOR EVENTS",
+          "tag_line": "Jade Trau is going worldwide! From meeting the designer to piercing events, we're always offering unique experiences for our guests. Explore our current and upcoming events and plan your next visit.\n<br>\n<br>",
+          "btn": "SHOP WITH US",
+          "link": "shopify://pages/appointment",
+          "gallery_event": "THE Gallery",
+          "load_more": "Load More",
+          "gallery_event1": "Upcoming Event",
+          "title_slot": "BOOK A SLOT",
+          "tag_pop": "Thank you for booking an appointment with us. <br> Our stylist will contact you to confirm your reservation,<br> but feel free to come early to hang out with us!"
+        }
+      },
+      "162629559617bd81fb": {
+        "type": "home-spacer",
+        "disabled": true,
+        "settings": {
+          "margin_top": 100,
+          "reponsive_mt": ""
+        }
+      },
+      "1628693904dd04d98a": {
+        "type": "home-heading",
+        "settings": {
+          "enable_home_section_full": false,
+          "title": "<h2>GET INSPIRED @JADETRAU</h2>",
+          "custom_class_1": "",
+          "color": "#ffffff",
+          "type": "default",
+          "icon": "",
+          "anchor_link": "",
+          "link": "https://www.instagram.com/jadetrau/",
+          "margin_top": 75,
+          "reponsive_mt": "",
+          "margin_bottom": 1,
+          "reponsive_bt": "",
+          "font_size": 40,
+          "html_tag": "h5",
+          "text_transform": "none",
+          "alignment": "center"
+        }
+      },
+      "16286939125080419a": {
+        "type": "home-spacer",
+        "settings": {
+          "margin_top": 100,
+          "reponsive_mt": ""
+        }
+      },
+      "collection-template-earing": {
+        "type": "collection-template-earing",
+        "blocks": {
+          "8da83792-5333-46c6-a76e-c067b33bd021": {
+            "type": "block_filter_size",
+            "settings": {
+              "show_tooltips": false,
+              "open_tabs": true,
+              "style_filter": "default",
+              "title": "Shapes",
+              "shop_by_tags_2_list_tags": "round, emerald, marquise, oval, baguette"
+            }
+          },
+          "fc7ed822-45ca-4909-98f2-1b40207dae0e": {
+            "type": "block_filter_size",
+            "settings": {
+              "show_tooltips": false,
+              "open_tabs": true,
+              "style_filter": "default",
+              "title": "Subcategory",
+              "shop_by_tags_2_list_tags": "Drop earrings, cuffs, Drop-earrings,Studs,single-earrings,Hoops & Huggies"
+            }
+          }
+        },
+        "block_order": [
+          "8da83792-5333-46c6-a76e-c067b33bd021",
+          "fc7ed822-45ca-4909-98f2-1b40207dae0e"
+        ],
+        "settings": {}
+      },
+      "1632931886271e104d": {
+        "type": "carousel-banner",
+        "blocks": {
+          "1632931886271e104d-0": {
+            "type": "block",
+            "settings": {
+              "home_block_padding": "0px 0px 0px 0px",
+              "home4_collection_title_1": "SIGNATURE CLASSICS",
+              "home4_collection_subtitle_1": "",
+              "home4_collection_textlink_1": "",
+              "home4_collection_1": "shopify://collections/classic-signatures",
+              "bg_home4_collection_1": "shopify://shop_images/JADETRAU_-_SIGNATURE_CLASSICS.jpg"
+            }
+          },
+          "1632931886271e104d-1": {
+            "type": "block",
+            "settings": {
+              "home_block_padding": "0px 0px 0px 0px",
+              "home4_collection_title_1": "STREET STYLES",
+              "home4_collection_subtitle_1": "",
+              "home4_collection_textlink_1": "",
+              "home4_collection_1": "shopify://collections/street-style",
+              "bg_home4_collection_1": "shopify://shop_images/JADETRAU_0001_CASUAL_STYLES.jpg"
+            }
+          },
+          "1632931886271e104d-2": {
+            "type": "block",
+            "settings": {
+              "home_block_padding": "0px 0px 0px 0px",
+              "home4_collection_title_1": "FALL WEDDING",
+              "home4_collection_subtitle_1": "",
+              "home4_collection_textlink_1": "",
+              "home4_collection_1": "shopify://collections/bridal",
+              "bg_home4_collection_1": "shopify://shop_images/JADETRAU_0003_FALL_WEDDING.jpg"
+            }
+          },
+          "a097502f-7814-485f-b9f9-ae34ea77558e": {
+            "type": "block",
+            "settings": {
+              "home_block_padding": "0px 0px 0px 0px",
+              "home4_collection_title_1": "NIGHT OUT",
+              "home4_collection_subtitle_1": "",
+              "home4_collection_textlink_1": "",
+              "home4_collection_1": "shopify://collections/luxe-night",
+              "bg_home4_collection_1": "shopify://shop_images/JADETRAU_-_NIGHTOUT_1b678507-6b09-492b-9d44-5640fe994b64.jpg"
+            }
+          },
+          "dfcc4876-d1bf-4014-ad7f-275e0fafd050": {
+            "type": "block",
+            "settings": {
+              "home_block_padding": "0px 0px 0px 0px",
+              "home4_collection_title_1": "GOLD CHAINS",
+              "home4_collection_subtitle_1": "",
+              "home4_collection_textlink_1": "",
+              "home4_collection_1": "shopify://collections/gold-chain-neclaces",
+              "bg_home4_collection_1": "shopify://shop_images/Untitled-1.jpg"
+            }
+          }
+        },
+        "block_order": [
+          "1632931886271e104d-0",
+          "1632931886271e104d-1",
+          "1632931886271e104d-2",
+          "a097502f-7814-485f-b9f9-ae34ea77558e",
+          "dfcc4876-d1bf-4014-ad7f-275e0fafd050"
+        ],
+        "disabled": true,
+        "settings": {
+          "enable_block_fullwidth": false,
+          "margin_top": 15,
+          "reponsive_mt": "",
+          "margin_bottom": 100,
+          "reponsive_bt": ""
+        }
+      },
+      "163293193675f3a351": {
+        "type": "home-brands-carousel",
+        "blocks": {
+          "163293193675f3a351-0": {
+            "type": "banner",
+            "settings": {
+              "brand_thumb1": "shopify://shop_images/JADETRAU_-_SIGNATURE_CLASSICS.jpg",
+              "content": "",
+              "button": "SIGNATURE CLASSICS",
+              "link": ""
+            }
+          },
+          "163293193675f3a351-2": {
+            "type": "banner",
+            "settings": {
+              "brand_thumb1": "shopify://shop_images/JADETRAU_0001_CASUAL_STYLES.jpg",
+              "content": "",
+              "button": "EVERYDAY STYLES",
+              "link": ""
+            }
+          },
+          "163293193675f3a351-1": {
+            "type": "banner",
+            "settings": {
+              "brand_thumb1": "shopify://shop_images/JADETRAU_-_NIGHTOUT_1b678507-6b09-492b-9d44-5640fe994b64.jpg",
+              "content": "",
+              "button": "NIGHT OUT",
+              "link": ""
+            }
+          },
+          "163293193675f3a351-3": {
+            "type": "banner",
+            "settings": {
+              "brand_thumb1": "shopify://shop_images/JADETRAU_0003_FALL_WEDDING.jpg",
+              "content": "",
+              "button": "FALL WEDDING",
+              "link": ""
+            }
+          },
+          "163293193675f3a351-4": {
+            "type": "banner",
+            "settings": {
+              "brand_thumb1": "shopify://shop_images/Untitled-1.jpg",
+              "content": "",
+              "button": "GOLD CHAINS",
+              "link": ""
+            }
+          }
+        },
+        "block_order": [
+          "163293193675f3a351-0",
+          "163293193675f3a351-2",
+          "163293193675f3a351-1",
+          "163293193675f3a351-3",
+          "163293193675f3a351-4"
+        ],
+        "disabled": true,
+        "settings": {
+          "show_instagram_boxed": false,
+          "margin_top": 10,
+          "reponsive_mt": "",
+          "margin_bottom": 100,
+          "reponsive_bt": "",
+          "grid": 2,
+          "autoplay": true,
+          "arrows": false,
+          "bullets": true,
+          "brand_title": "<h4>trending</h4>",
+          "type": "3"
+        }
+      },
+      "1632931947425d0862": {
+        "type": "home-grid-builder",
+        "blocks": {
+          "b568356b-0f82-4dd0-96d0-a59c9bb08cf6": {
+            "type": "promobox",
+            "settings": {
+              "for_item": "",
+              "home_padding_item": "0px 0px 0px 0px",
+              "grid": 12,
+              "grid_responsive": "0",
+              "margin_top": 0,
+              "reponsive_mt": "0",
+              "margin_bottom": 0,
+              "reponsive_bt": "0",
+              "type": "1",
+              "image": "shopify://shop_images/Bracelet_Stacks_71997766-5aab-4d7c-b2dc-4479a8570d6f.jpg",
+              "disable_lazyload": false,
+              "video_mp4_url": "",
+              "video_external_url": "",
+              "video_autoplay": true,
+              "video_controls": false,
+              "url": "shopify://collections/bracelets",
+              "text_line_1": "Text line 1",
+              "custom_class_1": "",
+              "text_line_2": "",
+              "custom_class_2": "",
+              "text_line_3": "",
+              "custom_class_3": "",
+              "button_text": "BRACELETS",
+              "menu": "bracelets",
+              "custom_html": "",
+              "color_text_line_1": "",
+              "color_text_line_2": "",
+              "color_text_line_3": "",
+              "color_button_link": "#484848",
+              "bg_button_link": "#ffffff",
+              "color_button_type": "2"
+            }
+          }
+        },
+        "block_order": [
+          "b568356b-0f82-4dd0-96d0-a59c9bb08cf6"
+        ],
+        "settings": {
+          "enable_block_home_icon_full": true,
+          "margin_top": 0,
+          "reponsive_mt": "0",
+          "margin_bottom": 0,
+          "reponsive_bt": "0",
+          "vertical_align": "top",
+          "min_height": 600,
+          "background_color": "",
+          "parallax_effect": false
+        }
+      },
+      "1632932486abf265a2": {
+        "type": "home-heading",
+        "disabled": true,
+        "settings": {
+          "enable_home_section_full": false,
+          "title": "<h2>TRENDING</h2>",
+          "custom_class_1": "",
+          "color": "#ffffff",
+          "type": "default",
+          "icon": "",
+          "anchor_link": "",
+          "link": "",
+          "margin_top": 10,
+          "reponsive_mt": "",
+          "margin_bottom": 21,
+          "reponsive_bt": "",
+          "font_size": 40,
+          "html_tag": "h3",
+          "text_transform": "none",
+          "alignment": "center"
+        }
+      },
+      "16329335166718d0d7": {
+        "type": "home-spacer",
+        "disabled": true,
+        "settings": {
+          "margin_top": 51,
+          "reponsive_mt": ""
+        }
+      },
+      "pdp_materials-setting": {
+        "type": "pdp_materials-setting",
+        "settings": {
+          "image": "shopify://shop_images/OurDiamonds.jpg",
+          "title": "DIAMOND EDUCATION",
+          "content": "<span>CUT</span><br>\nThe Cut refers to the way in which each angle and facet of the diamond is cut and can vary vastly between diamonds.<br><br>\n<span>CARAT</span><br>\nThe Cut refers to the way in which each angle and facet of the diamond is cut and can vary vastly between diamonds.<br><br>\n<span>CLARITY</span><br>\nThe Cut refers to the way in which each angle and facet of the diamond is cut and can vary vastly between diamonds.<br><br>\n<span>COLOUR</span><br>\nThe Cut refers to the way in which each angle and facet of the diamond is cut and can vary vastly between diamonds.<br><br>\nLearn more about  <a href=\"https://jadetrau.com/pages/our-materials\">Diamonds.</a>"
+        }
+      },
+      "product-template2": {
+        "type": "product-template2",
+        "settings": {
+          "product_layouts": "product-v5",
+          "enable_product_image_zoom": true,
+          "show_quantity_selector": true,
+          "show_vendor": false,
+          "show_type": false,
+          "show_barcode": false,
+          "show_sku": false,
+          "show_categories": false,
+          "show_tag": false,
+          "display_prev_next_product": false,
+          "display_availability": false,
+          "display_sale": false,
+          "enable_wishlist": false,
+          "enable_payment_button": false,
+          "display_spend_shipping": false,
+          "product_bagde_image": false,
+          "product_flash_sold_enable": false,
+          "show_visitors": false,
+          "show_text_countdown": false,
+          "height_button": 40,
+          "product_conditions": false,
+          "product_conditions_title": "terms and conditions",
+          "enable_sizeguide": false,
+          "enable_delivery": true,
+          "delivery_lable": "Delivery & Return",
+          "delivery_content": "Delivery & Return",
+          "enable_ask_product": true,
+          "contact_lable": "Ask about this product",
+          "popup_deart": "",
+          "popup_text": "",
+          "btn_link": "",
+          "btn_text": "",
+          "enable_product_icon_isocal": true,
+          "icon_isocal_1": true,
+          "icon_isocal_2": true,
+          "icon_isocal_3": true,
+          "display_product_detail_description": false,
+          "display_product_reviews": false
+        }
+      },
+      "16420063286e96de27": {
+        "type": "home-grid-builder",
+        "blocks": {
+          "09f653c3-7027-4fd8-8c7c-2d12927754f9": {
+            "type": "text",
+            "settings": {
+              "for_item": "",
+              "home_padding_item": "100px 100px 100px 100px",
+              "horizontal_align": "center",
+              "vertical_align": "center",
+              "grid": 12,
+              "grid_responsive": "2px 2px 2px 2px",
+              "text": "<h2>A NEW TYPE OF FINE JEWELRY MADE IN NEW YORK CITY AND HANDCRAFTED NATURAL DIAMOND, 18K GOLD & PLATINUM.</h2>",
+              "color": "#ffffff",
+              "button_label": "",
+              "button_link": "shopify://pages/our-materials",
+              "color_button_type": "color_button_type_1"
+            }
+          }
+        },
+        "block_order": [
+          "09f653c3-7027-4fd8-8c7c-2d12927754f9"
+        ],
+        "settings": {
+          "enable_block_home_icon_full": true,
+          "margin_top": 0,
+          "reponsive_mt": "",
+          "margin_bottom": 100,
+          "reponsive_bt": "",
+          "vertical_align": "center",
+          "min_height": 0,
+          "background_color": "#bbb2b2",
+          "parallax_effect": false
+        }
+      },
+      "custom": {
+        "type": "custom",
+        "settings": {
+          "product_layouts": "product-v15",
+          "enable_product_image_zoom": false,
+          "show_quantity_selector": false,
+          "show_vendor": false,
+          "show_type": false,
+          "show_barcode": false,
+          "show_sku": false,
+          "show_categories": false,
+          "show_tag": false,
+          "display_prev_next_product": false,
+          "display_availability": false,
+          "display_sale": false,
+          "enable_wishlist": false,
+          "enable_payment_button": true,
+          "display_spend_shipping": false,
+          "product_bagde_image": false,
+          "product_flash_sold_enable": false,
+          "show_visitors": false,
+          "show_text_countdown": false,
+          "height_button": 40,
+          "product_conditions": false,
+          "product_conditions_title": "terms and conditions",
+          "enable_sizeguide": false,
+          "enable_delivery": false,
+          "delivery_lable": "Delivery & Return",
+          "delivery_content": "Delivery & Return",
+          "enable_ask_product": true,
+          "contact_lable": "Ask about this product",
+          "popup_deart": "",
+          "popup_text": "",
+          "btn_link": "",
+          "btn_text": "",
+          "enable_product_icon_isocal": false,
+          "icon_isocal_1": true,
+          "icon_isocal_2": true,
+          "icon_isocal_3": true,
+          "display_product_detail_description": false,
+          "display_product_reviews": false
+        }
+      },
+      "pdp-about-section": {
+        "type": "pdp-about-section",
+        "settings": {
+          "pdp_title_about": "<p>All of our jewelry is hand crafted in our New York City workshop and personally gift wrapped using our signature Jade Trau packaging.</p><p>Please allow up to 20 business days for your pieces to be completed. Select styles are available in stock for express delivery (2 - 3 business days for domestic orders). You can discover what we have in stock <a href=\"https://jadetrau.com/collections/ready-to-ship-all\"><span style=\"text-decoration:underline\">here</span></a>. </p><p>Local pickup is available from any of our New York locations <a href=\"https://jadetrau.com/pages/visit-us\"><span style=\"text-decoration:underline\">here</span></a>.</p><p>International orders may be subject to import taxes, custom duties and/or fees imposed by the destination country, collected when the shipment arrives. </p><p>When your item(s) is ready to ship, our team will contact you via email or text to confirm the delivery window. An adult signature is required for all deliveries. </p><p>Visit our <a href=\"https://jadetrau.com/pages/shipping-returns\"><span style=\"text-decoration:underline\">Shipping & Return Page</span></a> to learn more</p>"
+        }
+      },
+      "collection-sidebar-newgrid": {
+        "type": "collection-sidebar-newgrid",
+        "settings": {}
+      },
+      "shogun-custom-63efb891327b0600cb63293c": {
+        "type": "shogun-custom-63efb891327b0600cb63293c",
+        "settings": {}
+      },
+      "secondary-footer": {
+        "type": "secondary-footer",
+        "blocks": {
+          "custom_card_XaWe9E": {
+            "type": "custom_card",
+            "settings": {
+              "title": "IN-STOCK AVAILABILITY",
+              "description": "Discover what's in-stock <a href=\"https://jadetrau.com/collections/shop-all?qty=1\">here</a> and ready to ship within two days. If you’re unsure, please text/call us at <a href=\"tel:+12127193333\">+1 212 719 3333</a> or email: <a href=\"mailto:concierge@jadetrau.com\">concierge@jadetrau.com</a>"
+            }
+          },
+          "custom_card_7BhCaq": {
+            "type": "custom_card",
+            "settings": {
+              "title": "INSURED SHIPPING",
+              "description": "We offer fully insured domestic &amp; international shipping. All domestic orders are shipped express, with signature required. Learn more <a href=\"https://jadetrau.com/pages/shipping-returns\">here</a>."
+            }
+          },
+          "custom_card_QA4k9K": {
+            "type": "custom_card",
+            "settings": {
+              "title": "VISIT US",
+              "description": "We're better IRL. Visit our NYC Showroom at 485 Madison Avenue, New York, NY 10022. We’re open Monday – Friday, <a href=\"https://jadetrau.com/pages/make-an-appointment\">book an appointment here</a> or walk in."
+            }
+          }
+        },
+        "block_order": [
+          "custom_card_XaWe9E",
+          "custom_card_7BhCaq",
+          "custom_card_QA4k9K"
+        ],
+        "settings": {
+          "footer_layout": false,
+          "bgcolor": "#f4f3f0"
+        }
+      }
+    },
+    "content_for_index": [
+      "1556008263381",
+      "1594325796943",
+      "1595261952821",
+      "1632932486abf265a2",
+      "1632931886271e104d",
+      "16329335166718d0d7",
+      "163293193675f3a351",
+      "16420063286e96de27",
+      "1594335851656",
+      "1594342426563",
+      "1632931947425d0862",
+      "1628693904dd04d98a",
+      "16106926206a61c5b4",
+      "1594395599471",
+      "1594397476242",
+      "162629559617bd81fb",
+      "16286939125080419a",
+      "1594341945448",
+      "1602572397604"
+    ],
+    "blocks": {
+      "855628211100114053": {
+        "type": "shopify://apps/klaviyo-email-marketing-sms/blocks/klaviyo-onsite-embed/2632fe16-c075-4321-a88b-50b567f42507",
+        "disabled": false,
+        "settings": {}
+      },
+      "13070091535480640111": {
+        "type": "shopify://apps/attrac-announcement-bar-banner/blocks/app-embed/b783956d-47a9-4434-91ad-4ec960bd74b0",
+        "disabled": false,
+        "settings": {}
+      },
+      "8962992520437913685": {
+        "type": "shopify://apps/yotpo-loyalty-rewards/blocks/loader-app-embed-block/2f9660df-5018-4e02-9868-ee1fb88d6ccd",
+        "disabled": false,
+        "settings": {
+          "inject_modules_loader": true,
+          "inject_sdk_loader": true
+        }
+      },
+      "6279071938380501511": {
+        "type": "shopify://apps/powerful-contact-form-builder/blocks/app-embed/e4bcb1eb-35b2-42e6-bc37-bfe0e1542c9d",
+        "disabled": false,
+        "settings": {}
+      },
+      "7770194999415187106": {
+        "type": "shopify://apps/xo-gallery/blocks/xo-gallery-seo/e61dfbaa-1a75-4e4e-bffc-324f17325251",
+        "disabled": false,
+        "settings": {}
+      },
+      "14684659138027382045": {
+        "type": "shopify://apps/xo-gallery/blocks/xo-gallery-scripts/e61dfbaa-1a75-4e4e-bffc-324f17325251",
+        "disabled": false,
+        "settings": {}
+      },
+      "16278478101612877664": {
+        "type": "shopify://apps/pagefly-page-builder/blocks/app-embed/83e179f7-59a0-4589-8c66-c0dddf959200",
+        "disabled": false,
+        "settings": {}
+      },
+      "17587734367913825621": {
+        "type": "shopify://apps/lantern/blocks/popup/619ce3d2-0211-4d3a-9bb0-e881b10b00ad",
+        "disabled": false,
+        "settings": {
+          "ppf-popup-width": "80%",
+          "ppf-popup-height": "80%",
+          "ppf-popup-width-mobile": "100%",
+          "ppf-popup-height-mobile": "100%",
+          "auto-trigger-on-exit-intent": false,
+          "auto-trigger-on-scroll": false,
+          "auto-trigger-scroll-value": 250,
+          "auto-trigger-after-x-seconds": false,
+          "auto-trigger-time-value": 10,
+          "show-popup-how-many-times": "once",
+          "auto-trigger-quiz": ""
+        }
+      },
+      "15683396631634586217": {
+        "type": "shopify://apps/inbox/blocks/chat/841fc607-4181-4ad1-842d-e24d7f8bad6b",
+        "disabled": true,
+        "settings": {
+          "button_color": "#000000",
+          "button_icon": "chat_bubble",
+          "button_text": "chat_with_us",
+          "button_horizontal_position": "bottom_right",
+          "button_vertical_position": "lowest",
+          "greeting_message": "👋 Hi, message us with any questions. We're happy to help!"
+        }
+      },
+      "15885745614559378752": {
+        "type": "shopify://apps/accessibly/blocks/app-embed/4b59303e-1141-4c8a-945f-bf4adb516864",
+        "disabled": false,
+        "settings": {
+          "themeColor": "#000000",
+          "iconColor": "#ffffff",
+          "showLogo": true,
+          "topBottomPosition": 30,
+          "rightLeftPosition": 30,
+          "iconSize": "custom",
+          "iconCustomSize": 25,
+          "position": "bottom-right"
+        }
+      },
+      "17615788653424229104": {
+        "type": "shopify://apps/wishlist-plus/blocks/wishlist-app-embed/80c3b1fc-3a8f-407e-8367-ffdeebb8b612",
+        "disabled": false,
+        "settings": {
+          "storefront_layout_enabled": false,
+          "storefront_layout_primary_bg_color": "#000000",
+          "storefront_layout_primary_text_color": "#ffffff",
+          "storefront_layout_secondary_bg_color": "#F4F8FE",
+          "storefront_layout_secondary_text_color": "#333333",
+          "storefront_layout_ui_border_radius": 6,
+          "storefront_layout_notification_position": "left",
+          "storefront_layout_action_popup_position": "left",
+          "storefront_layout_drawer_position": "left",
+          "storefront_layout_as_section_page": ""
+        }
+      },
+      "10605408327587305396": {
+        "type": "shopify://apps/eg-auto-add-to-cart/blocks/app-embed/0f7d4f74-1e89-4820-aec4-6564d7e535d2",
+        "disabled": false,
+        "settings": {
+          "version": "v3"
+        }
+      },
+      "17676059084223943535": {
+        "type": "shopify://apps/triplewhale/blocks/triple_pixel_snippet/483d496b-3f1a-4609-aea7-8eee3b6b7a2a",
+        "disabled": false,
+        "settings": {}
+      },
+      "2567389343055140935": {
+        "type": "shopify://apps/microsoft-clarity/blocks/clarity_js/31c3d126-8116-4b4a-8ba1-baeda7c4aeea",
+        "disabled": false,
+        "settings": {}
+      },
+      "2200952712151285029": {
+        "type": "shopify://apps/microsoft-clarity/blocks/brandAgents_js/31c3d126-8116-4b4a-8ba1-baeda7c4aeea",
+        "disabled": false,
+        "settings": {}
+      },
+      "3999180998444345382": {
+        "type": "shopify://apps/convert-experiences/blocks/convert-tracking/2eacdd19-b384-4180-b32c-b323a6d9e27e",
+        "disabled": false,
+        "settings": {}
+      }
+    }
+  },
+  "presets": {
+    "Default": {}
+  },
+  "platform_customizations": {
+    "custom_css": [
+      "body#new-arrivals .display-toolbar .name-colection,body#new-arrivals .display-toolbar .product-title,body#new-arrivals .display-toolbar .product-title h1,body#new-arrivals .display-toolbar p {color: #fff !important;}"
+    ]
+  }
+}

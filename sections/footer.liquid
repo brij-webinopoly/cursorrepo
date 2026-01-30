@@ -1,0 +1,374 @@
+<script src="//use.fontawesome.com/2cc081eaf7.js"></script>
+ 
+{% unless section.settings.footer_layout%}
+<footer class="footer-container {{section.settings.footer_layout}} {% if section.settings.show_top_border %} border-top {% endif %}" style="margin: {{ section.settings.layout_footer }};">
+
+  <div class="footer-center">
+    <div class="{% if section.settings.enable_block_home_icon_full  %} full-width{% else %} container{%endif %}"> 
+      <div class="row">
+       
+        {% for block in section.blocks %}
+        {%- case block.type -%}
+          {% comment %}
+        {% when 'iconsocial' %}
+        {% capture iconsocial %}
+        <div class="footer-isocal">
+          {% if  block.settings.footer_column_3_title != blank %}
+          <h3 class="module-title">{{ block.settings.footer_column_3_title }}</h3>
+          {% endif %}
+          <div class="footer-icon-share">
+            {% if block.settings.footer_column_4_icon_link_1  %}
+            <a href="{{ settings.footer_column_4_icon_link_1 }}">
+  <i class="fab fa-facebook-f"></i>
+            </a>
+            {% endif %}
+            {% if block.settings.footer_column_4_icon_link_2  %}
+            <a href="{{ settings.footer_column_4_icon_link_2 }}">
+              <i class="fab fa-instagram"></i>
+            </a>
+            {% endif %}
+            {% if block.settings.footer_column_4_icon_link_3  %}
+            <a href="{{ settings.footer_column_4_icon_link_3 }}">
+              <i class="fab fa-twitter"></i>
+            </a>
+            {% endif %}
+            {% if block.settings.footer_column_4_icon_link_4  %}
+            <a href="{{ settings.footer_column_4_icon_link_4 }}">
+              <i class="fab fa-pinterest"></i>
+            </a>
+            {% endif %}
+            {% if block.settings.footer_column_4_icon_link_5  %}
+            <a href="{{ settings.footer_column_4_icon_link_5 }}">
+               <i class="fab fa-youtube"></i>
+            </a>
+            {% endif %}
+
+            {% if block.settings.footer_column_4_icon_link_6  %}
+            <a href="{{ settings.footer_column_4_icon_link_6 }}">
+              <i class="cs-font clever-icon-googleplus"></i>
+            </a>
+            {% endif %}
+
+            {% if block.settings.footer_column_4_icon_link_8  %}
+            <a href="{{settings.footer_column_4_icon_link_8 }}">
+              <i class="cs-font clever-icon-skype"></i>
+            </a>
+            {% endif %}
+          </div>
+        </div>
+        {% endcapture %}
+          {% endcomment %}
+
+        {% when 'newsletter' %}
+        {% capture newsletter %}
+        <div class="footer-newsletter">
+          <div class="newsletter">
+            {% if block.settings.home_newsletter_title != blank %}
+            <h3 class="module-title">
+              {{ block.settings.home_newsletter_title }}
+            </h3>
+            {% endif %}
+            <p class="sub-title">{{ block.settings.home_newsletter_subtitle }}</p>
+            <div class="content">
+              <form action="{{ block.settings.mailing_list_form_action }}" method="post" name="mc-embedded-subscribe-form" target="_blank" class="input-group">
+                <div class="input-group newsletter_form_content">
+                  <input  class="input__field input-group-field" type="email" value="" placeholder="{{ 'footer.footer_newsletter_content' | t }}" name="EMAIL" aria-label="Email Address">
+                  <span class="input-group-btn">
+                    <input type="submit" class="btn" value="subscribe" name="subscribe">
+                  </span>
+                </div>
+              </form>
+              <div class="subtitle2_newsletter">{{ block.settings.home_newsletter_subtitle_2 }}</div>
+            </div>
+          </div>
+        </div>
+        {% endcapture %}
+        {% when 'menu' %}
+        {% capture menu %}
+        <div class="footer-link">
+          <ul class="content">
+            {%- assign footercol1 = block.settings.footercol1 -%}
+            {{footercol1}}
+            {% for link in linklists[footercol1].links %}
+            <li><a href="{{ link.url }}">{{ link.title }}</a></li>
+            {% endfor %}
+          </ul>
+        </div>
+        {% endcapture %}
+        {% when 'copyright' %}
+        {% capture copyright %}
+        <div class="footer-copyright">
+          <address>
+            {{ block.settings.footer_copyright }}
+          </address>
+        </div>
+        {% endcapture %}
+        {% when 'custom_html' %}
+        {% capture custom_html %}
+        <div class="footer-customhtml">
+          {{ block.settings.custom_html }}
+        </div>
+        {% endcapture %}
+        {% when 'logo' %}
+        {% capture logo %}
+        <div class="footer-copyright">
+          {%- assign img_url = block.settings.logo | img_url: '1x1' | replace: '_1x1.', '_{width}x.' -%}
+          <img src="{{ block.settings.logo | img_url: '2048x'  }}" alt="{{ image.alt | escape }}">
+        </div>
+        {% endcapture %}
+        {%- endcase -%}
+        {% endfor %}
+
+        {% for block in section.blocks %}
+        {%- case block.type -%}
+        {% when 'menu' %}
+        <div class="col-md-2 col-12 ">
+          <div class="footer-link">
+            {% if block.settings.footer_heading  !=blank %}
+            <h3 class="module-title">{{block.settings.footer_heading }}</h3>
+            {% endif %}
+            <ul class="content">
+              {%- assign footercol1 = block.settings.footercol1 -%}
+              {% for link in linklists[footercol1].links %}
+              <li><a href="{{ link.url }}">{{ link.title }}</a></li>
+              {% endfor %}
+            </ul>
+          </div>
+        </div>
+        {%- endcase -%}
+        {% endfor %}
+        <div class="col-md-2 col-12 footer-mobile-logo">
+          <div class="footer-link">
+            <svg xmlns="http://www.w3.org/2000/svg" width="39" height="30" viewBox="0 0 39 30" fill="none">
+              <path d="M35.251 22.4715C34.9707 27.3402 27.6696 27.3005 27.4837 22.3946L27.492 18.7457C27.653 16.5739 28.9406 15.4707 29.8036 13.7072C28.9794 11.9915 27.4643 10.297 27.5337 7.48608V3.40493C33.4028 3.76293 34.4656 3.9406 36.8882 5.28242C37.4904 3.17688 38.3395 1.05012 38.9917 0H2.51138L0.757578 5.66163C3.82951 4.04137 7.19283 3.70194 11.4303 3.43675L11.4636 7.48343C11.5329 10.2944 10.0178 11.9889 9.19361 13.7046C10.0566 15.468 11.347 16.5712 11.5052 18.743L11.5135 22.3919C11.3248 27.2978 4.02654 27.3376 3.74626 22.4688L0 24.5373C1.69553 30.1989 9.47944 31.912 13.5726 27.4649C15.0461 29.0507 17.2328 29.9973 19.4556 30C21.6756 30 23.9539 29.0533 25.4274 27.4649C29.5178 31.912 37.3045 30.1989 39 24.5373L35.2537 22.4688L35.251 22.4715ZM23.36 22.3919C23.36 23.9645 22.3694 25.3089 20.9291 25.8552C20.499 26.017 19.944 26.1098 19.4556 26.1151C18.9672 26.1098 18.501 26.0196 18.0709 25.8552C16.6279 25.3089 15.64 23.9645 15.64 22.3919L15.6233 18.7457C15.7843 16.5739 17.0719 15.4707 17.9349 13.7072C17.1107 11.9915 15.5956 10.297 15.6649 7.48608L15.6233 3.36781H23.2907L23.3323 7.48608C23.4017 10.297 21.8865 11.9915 21.0623 13.7072C21.9254 15.4707 23.2157 16.5739 23.3739 18.7457L23.3573 22.3919H23.36Z" fill="#111111"/>
+            </svg>  
+          </div>
+        </div>
+
+        <div class="clearfix"></div>    
+      </div>
+    </div>
+    
+  </div>
+ <div class="footer-bottom-copyrights">
+  <div class="{% if section.settings.enable_block_home_icon_full  %} full-width{% else %} container{%endif %}">               
+    <div class="row">
+      <div class="col-12 footer-copyrights">
+        {% for block in section.blocks %}
+        {%- case block.type -%}
+        {% when 'copyright' %}
+        <div class="footer-copyright">
+          
+            {{ block.settings.footer_copyright }}
+         
+        </div>
+        {%- endcase -%}
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+  </div>
+</footer>
+
+{% endunless %}
+{% if section.settings.show_button_back_to_top %}
+<div id="back-top" style="display: none;"><a class="" href="#top"><i class="cs-font clever-icon-up"></i></a></div>
+{% endif %}
+ 
+
+{% schema %}
+{
+  "name": "Footer",
+  "settings": [
+ 
+    {
+      "type": "text",
+      "id": "layout_footer",
+      "label": "Margin",
+      "default": "0px 0px 0px 0px"
+    },
+	{
+      "type": "checkbox",
+      "id": "footer_layout",
+      "label": "Hidden Footer"
+    },
+	{
+      "type": "checkbox",
+      "id": "enable_block_home_icon_full",
+      "label": "Enable Full Width"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_top_border",
+      "label": "Show  Border Top",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "show_button_back_to_top",
+      "label": "Show 'Back to top' button",
+      "default": true
+    },
+    {
+          "type": "text",
+          "id": "footer_heading",
+          "label": "Heading",
+          "default": "Heading"
+    },
+    {
+          "type": "text",
+          "id": "footer_phone",
+          "label": "Phone Number" 
+    } ,
+    {
+          "type": "text",
+          "id": "footer_email",
+          "label": "Email" 
+    } 
+  ],
+  "max_blocks": 9,
+  "blocks": [
+   {
+      "type": "logo",
+      "name": "Image",
+      "settings": [
+        {
+          "type": "text",
+          "id": "margin_logo",
+          "label": "Margin",
+          "default": "0px 0px 0px 0px"
+        },
+        {
+          "type": "image_picker",
+          "id": "logo",
+          "label": "image"
+        }
+      ]
+    },
+    {
+      "type": "menu",
+      "name": "Menu",
+      "settings": [
+        
+        {
+          "type": "text",
+          "id": "footer_heading",
+          "label": "Heading",
+          "default": "Heading"
+        },
+        {
+          "type": "link_list",
+          "id": "footercol1",
+          "label": "Link List"
+        }
+
+      ]
+    },
+    {
+      "type": "custom_html",
+      "name": "Custom Html",
+      "settings": [
+       
+        {
+          "type": "html",
+          "id": "custom_html",
+          "label": "Custom Html",
+          "default": "Custom Html"
+        }
+
+      ]
+    },
+    {
+      "type": "newsletter",
+      "name": "Newsletter",
+      "settings": [
+        
+        {
+          "type": "text",
+          "id": "home_newsletter_title",
+          "label": "Heading",
+          "default": "Newsletter"
+        },
+          {
+            "type": "text",
+            "id": "home_newsletter_subtitle",
+            "label": "Subheading",
+            "default": "Subscribe now to get daily updates "
+          },
+          {
+            "type": "text",
+            "id": "home_newsletter_subtitle_2",
+            "label": "Bottom Heading",
+            "default": "Don’t worry we don’t spam"
+          },
+        {
+          "type": "text",
+          "id": "mailing_list_form_action",
+          "label": "MailChimp form action URL",
+          "info": "[Where do I find my MailChimp form action URL?](http:\/\/docs.shopify.com\/support\/configuration\/store-customization\/where-do-i-get-my-mailchimp-form-action)"
+        }
+      ]
+    },
+    {
+      "type": "iconsocial",
+      "name": "Social Media",
+      "settings": [
+{
+        "type": "text",
+        "id": "footer_column_3_title",
+        "label": "Social Title"
+      },
+	{
+        "type": "checkbox",
+        "id": "footer_column_4_icon_link_1",
+        "label": "Facebook"
+      },
+{
+        "type": "checkbox",
+        "id": "footer_column_4_icon_link_2",
+        "label": "Instagram"
+      },
+{
+        "type": "checkbox",
+        "id": "footer_column_4_icon_link_3",
+        "label": "Twitter"
+      },
+{
+        "type": "checkbox",
+        "id": "footer_column_4_icon_link_4",
+        "label": "Pinterest"
+      },
+{
+        "type": "checkbox",
+        "id": "footer_column_4_icon_link_5",
+        "label": "Youtube"
+      },
+{
+        "type": "checkbox",
+        "id": "footer_column_4_icon_link_6",
+        "label": "Google+"
+      },
+{
+        "type": "checkbox",
+        "id": "footer_column_4_icon_link_8",
+        "label": "Skype"
+      }
+      ]
+    },
+    {
+      "type": "copyright",
+      "name": "Copyright",
+      "settings": [
+       
+        {
+          "type": "textarea",
+          "id": "footer_copyright",
+          "label": "Copyright",
+          "default": "Copyright"
+        }
+
+      ]
+    }
+  ]
+}
+{% endschema %}

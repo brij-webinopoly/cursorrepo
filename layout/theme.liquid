@@ -1,0 +1,906 @@
+{% include 'shogun-content-handler' %}
+<!doctype html>
+<html {% if settings.body_rtl %}dir="rtl"{% endif %}>
+  <!--[if lt IE 7]><html class="no-js lt-ie9 lt-ie8 lt-ie7" lang="en"> <![endif]-->
+  <!--[if IE 7]><html class="no-js lt-ie9 lt-ie8" lang="en"> <![endif]-->
+  <!--[if IE 8]><html class="no-js lt-ie9" lang="en"> <![endif]-->
+  <!--[if IE 9 ]><html class="ie9 no-js"> <![endif]-->
+  <!--[if (gt IE 9)|!(IE)]><!--> <html class="no-js"> <!--<![endif]-->
+  <head>
+    <link rel="stylesheet" href="https://obscure-escarpment-2240.herokuapp.com/stylesheets/bcpo-front.css">
+    <script>var bcpo_product={{ product | json }}; {% if product.metafields.bcpo.bcpo_data %}var bcpo_data={{ product.metafields.bcpo.bcpo_data }};{% endif %} {% if shop.metafields.bcpo.bcpo_settings %}var bcpo_settings={{ shop.metafields.bcpo.bcpo_settings }};{% endif %}var inventory_quantity = [];{% for v in product.variants %}inventory_quantity.push({{v.inventory_quantity}});{% endfor %}if(bcpo_product) { for (var i = 0; i < bcpo_product.variants.length; i += 1) { bcpo_product.variants[i].inventory_quantity = inventory_quantity[i]; }}window.bcpo = window.bcpo || {}; bcpo.cart = {{cart | json}}; bcpo.ogFormData = FormData;</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-619829409"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-619829409');
+</script>
+    <!-- Basic page needs ================================================== -->
+    <meta charset="utf-8">
+    <meta name="google-site-verification" content="oqIybKp_5B5nZW8fsYsqJIIXERBm88hy0rdLgqhGd1E" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-D9EFMX9ZRZ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-D9EFMX9ZRZ');
+</script>
+    <!-- Title and description ================================================== -->
+    <title>
+      {{ page_title }}{% if current_tags %} &ndash; tagged "{{ current_tags | join: ', ' }}"{% endif %}{% if current_page != 1 %} &ndash; Page {{ current_page }}{% endif %}{% unless page_title contains shop.name %} &ndash; {{ shop.name }}{% endunless %}
+    </title>
+
+    
+
+    {% if page_description %}
+    <meta name="description" content="{{ page_description | escape }}">
+    {% endif %}
+
+    <!-- Helpers ================================================== -->
+    <link rel="canonical" href="{{ canonical_url }}">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    {% include 'meta-social' %}
+    <!-- Favicon -->
+    {% if settings.favicon != blank %}
+    <link rel="shortcut icon" href="{{ settings.favicon | img_url: '32x32' }}" type="image/png">
+    {% endif %}
+    {% include 'font-family' %}
+
+    {{ 'lazysizes.js' | asset_url | script_tag }}
+    <!-- Styles -->
+    {% if settings.body_rtl %}
+    <script src="//code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+    <script src="//cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
+    <script src="//cdn.rtlcss.com/bootstrap/v4.2.1/js/bootstrap.min.js" integrity="sha384-a9xOd0rz8w0J8zqj1qJic7GPFfyMfoiuDjC9rqXlVOcGO/dmRqzMn34gZYDTel8k" crossorigin="anonymous"></script>
+    <script src="//cdn.rtlcss.com/bootstrap/v4.2.1/js/bootstrap.min.js" integrity="sha384-a9xOd0rz8w0J8zqj1qJic7GPFfyMfoiuDjC9rqXlVOcGO/dmRqzMn34gZYDTel8k" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="//cdn.rtlcss.com/bootstrap/v4.2.1/css/bootstrap.min.css" integrity="sha384-vus3nQHTD+5mpDiZ4rkEPlnkcyTP+49BhJ4wJeJunw06ZAp+wzzeBPUXr42fi8If" crossorigin="anonymous">
+    <link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    {{ 'styles-rtl.css' | asset_url | stylesheet_tag:preload:true }}
+    {% else %}
+    <link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+    <script src="//code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
+    <script src="//cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
+    <script src="//maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
+    {% endif %}
+    {% if settings.layout_fullpage %}
+    {{ 'fullpage.css' | asset_url | stylesheet_tag:preload:true }}
+    {% endif %}
+    <!-- Theme base and media queries -->
+    {{ 'theme_exention.css' | asset_url | stylesheet_tag:preload:true }}
+    {{ 'fonts.css' | asset_url | stylesheet_tag:preload:true }} 
+    {{ 'styles.css' | asset_url | stylesheet_tag:preload:true }} 
+    <link rel="stylesheet" href="https://use.typekit.net/ojd6eom.css">
+    {{ 'owl.theme.css' | asset_url | stylesheet_tag:preload:true }}
+    {{ 'theme_core.scss.css' | asset_url | stylesheet_tag:preload:true }}
+    {{ 'responsive.css' | asset_url | stylesheet_tag:preload:true }}
+    {% if settings.display_csseditor %}
+    {{ 'bannereditor.css' | asset_url | stylesheet_tag:preload:true }}
+    {% endif %}
+    <!-- Scripts -->
+    {% include 'head_scripts' %}
+    <script src="{{ 'skrollr.js' | asset_url }}" defer></script>
+    <script src="{{ "tricky3.infinite-scroll.v2.min.js" | asset_url }}" defer></script>
+    <!-- 360 Product -->
+    <script src="{{ 'threesixty.min.js' | asset_url }}" defer></script>
+    <!-- Header hook for plugins ================================================== -->
+
+    <script async type="text/javascript" src="//static.klaviyo.com/onsite/js/klaviyo.js?company_id=L5rTxn"></script> 
+
+    {% include 'meteor-menu', load: 'head' %}
+    {{ content_for_header }}
+    {%- capture CFH -%}{{ content_for_header }}{%- endcapture -%}
+    {%- if CFH contains 'design_mode' -%}
+    {%- assign isAdmin = true -%}
+    {%- else -%}
+    {%- assign isAdmin = false -%}
+    {%- endif -%}
+    <!--[if lt IE 9]>
+    {{ '//html5shiv.googlecode.com/svn/trunk/html5.js' | script_tag }}
+    <![endif]-->
+
+    {% comment %}
+    If you store has customers disabled, you can remove the following JS file
+    {% endcomment %}
+  {% if product.tags contains 'Personal_gift' %} 
+    <style>
+.modal{
+ position: fixed !important;
+    z-index: 1000000 !important;
+    padding-top: 100px !important;
+    left: 0 !important;
+    top: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    overflow: auto !important;
+  background-color: rgba(0,0,0,0.4) !important;
+  max-width:100% !important;
+}
+
+      
+    </style>
+    {% endif %}
+    {% if template != 'index' and page.metafields.custom.transparent_header != true %}
+      <style>
+        li.level-top.menu-dropdown.megamenu-dropdow.bridal span,  li.level-top.menu-dropdown.bridal span{
+        color:black !Important;    
+    }
+      </style>
+    {% endif %}
+     {% if template contains 'index' %}
+        <style>
+         
+          @media only screen and (max-width: 751px) {
+              /*         #header-mobile {
+                    margin-top:30px;
+                  } */
+              i.cs-font.clever-icon-cart-1 {
+                  color: white !important;
+              }
+          }
+          a.navigable span {
+              height: 39px !important;
+              color: white;
+          }
+          body {
+              background-color: #efefef !important;
+              /* font-family: sofia-pro !important; */
+              /*font-family: 'Johnston ITC Pro Medium' !important; */
+          }
+          
+          .header-layout-01 .header .header-cart-container.menu i {
+              color: white !important;
+          } 
+        </style>
+     {% endif %}
+     {% if template contains 'customers' %}
+        <style>
+            .container.main_container {
+                padding-bottom: 30px;
+            }
+            .header .header-inner .menu-main-home .site-nav > li.level-top:hover > a {
+                color: #3f3e40 !important;
+            }
+            .dropdown-subs .dropdown-menu-inner a.menu-title {
+                color: #3f3e40 !important;
+            }
+            .login-page .content-login {
+                background: none !important;
+            }
+            main.main-content {
+                background: #efefef !important;
+            }
+            
+            /* .logo-sticky svg {
+                width: 220px !important;
+            } */
+            .header .header-inner .menu-main-home .site-nav > li.level-top:hover > a {
+                color: #3f3e40 !important;
+            }
+            .header-inner .site-nav {
+                border-bottom: 1px solid #3f3e40 !important;
+            }
+            .header.header-center.full-width {
+                background: #efefef !important;
+                padding-top: 15px;
+            }
+            .a {
+                fill: #3f3e40 !important;
+            }
+            a.lion_a.navigable {
+                color: #3f3e40 !important;
+            }
+            img.blackico {
+                display: block !important;
+            }
+            img.whiteico {
+                display: none !important;
+            }
+
+          </style>
+       {% endif %}
+       {% if template contains 'search' %}
+          <style>
+           .product-content h3 a:hover {
+                color: #3f3e40 !important;
+            }
+            main.main-content {
+                background: #efefef !important;
+            }
+            .search-page .page-header h2 {
+                color: #3f3e40 !important;
+            }
+            /* .logo-sticky svg {
+                width: 220px !important;
+            } */
+            .header .header-inner .menu-main-home .site-nav > li.level-top:hover > a {
+                color: #3f3e40 !important;
+            }
+            .header-inner .site-nav {
+                border-bottom: 1px solid #3f3e40 !important;
+            }
+            .header.header-center.full-width {
+                background: #fff !important;
+                padding-top: 15px;
+            }
+            .a {
+                fill: #3f3e40 !important;
+            }
+            a.lion_a.navigable {
+                color: #3f3e40 !important;
+            }
+            img.blackico {
+                display: block !important;
+            }
+            img.whiteico {
+                display: none !important;
+            }
+
+          </style>
+      {% endif %}
+ {% if template contains 'collection' %}
+    <style>
+    .header-absolute.header-layout-01 {
+        background-color: #fff;
+    }
+    .header-absolute .header {
+        background-color: #fff !important;
+    }
+    .col-md-2.col-12.header_twoLi a {
+        color: rgb(121 119 124) !important;
+    }
+    .whiteico {
+        display: none;
+    }
+    img.blackico {
+        display: revert !important;
+        max-width: 88% !important;
+    }
+    
+    @media only screen and (max-width: 751px) {
+/*         #header-mobile {
+            position: relative !important;
+            background: #efefef !important;
+        } */
+        .mob_wr #search-top .clever-icon-search-4 {
+            color: #3f3e40 !important;
+        }
+        button.navbar-togggle i {
+            color: #3f3e40 !important;
+        }
+        i.cs-font.clever-icon-cart-1 {
+            color: #3f3e40 !important;
+        }
+    }
+    .a {
+        fill: #3f3e40 !important;
+    }
+    .header-layout-01 .header .header-cart-container.menu i {
+        color: #3f3e40 !important;
+    }
+    a.navigable span {
+        color: #3f3e40;
+    }
+    .header-inner .site-nav {
+        border-bottom: 1px solid #3f3e40 !important;
+    }
+    li.level-top.menu-dropdown.megamenu-dropdow.shop span {
+        color: black !important;
+    }
+    li.level-top.menu-dropdown.megamenu-dropdow.discover span {
+        color: black !important;
+    }
+    li.level-top.menu-dropdown.megamenu-dropdow.about span {
+        color: black !important;
+    }
+    li.level-top.menu-dropdown.megamenu-dropdow.custom span {
+        color: black !important;
+    }
+    
+    </style>
+{% endif %}
+
+
+       
+{% if template.name == 'product' %}
+  
+<style>
+      .header-absolute.header-layout-01 {
+    background-color: #fff !important;
+}
+.header-absolute .header {
+    background-color: #fff !Important;
+       }
+  
+     .col-md-2.col-12.header_twoLi a {
+    color: rgb(121 119 124) !important;
+  }
+       .whiteico {
+    display: none;
+}
+      img.blackico {
+    display: revert !important;
+    max-width:88% !Important;
+}
+  a.navigable span{
+    color: rgb(0 0 0) !important;
+}
+a.navigable span:hover {
+    color: rgb(0 0 0) !important;
+}
+
+  .a {
+    fill: #000000 !important;
+}
+  .header-inner .site-nav {
+    border-bottom: 1px solid rgb(0 0 0) !important;
+    line-height: 2em;
+    width: 100%;
+    padding: 12px;
+    padding-top: 0px !important;
+}
+      li.level-top.menu-dropdown.megamenu-dropdow.shop span {
+    color:black !Important;    
+  }
+  li.level-top.menu-dropdown.megamenu-dropdow.discover span {
+    color:black !Important;    
+  }
+  li.level-top.menu-dropdown.megamenu-dropdow.about span {
+    color:black !Important;    
+  }
+  li.level-top.menu-dropdown.megamenu-dropdow.custom span {
+    color:black !Important;    
+  }
+  
+ 
+</style>
+
+{% endif %}
+{% if template.name == 'page' and page.handle != 'homepage-offline1' %}
+  <style>
+    @media only screen and (max-width: 751px) {
+/*         #header-mobile {
+            margin-top: 30px;
+        }
+        .here .mob_wr #search-top .clever-icon-search-4 {
+            color: white !important;
+        }
+    
+        .header-cart .top-cart a.cartToggle i {
+            color: white !important;
+        } */
+        .a {
+            fill: #3f3e40 !important;
+        }
+    }
+    /* .logo-sticky svg {
+        width: 220px !important;
+    } */
+   
+    .header-inner .site-nav {
+        border-bottom: 1px solid #fff !important;
+        line-height: 2em;
+        width: 100%;
+        padding: 12px;
+        padding-top: 0px !important;
+    }
+    {% if page.metafields.custom.transparent_header == false %}
+
+      .header-inner .site-nav {
+        border-bottom: 1px solid rgb(0 0 0) !important;
+      }
+       .header-absolute.header-layout-01 {
+        background-color: #fff !important;
+    }
+    .header-absolute .header {
+        background-color: #fff !important;
+    }
+    
+    .col-md-2.col-12.header_twoLi a {
+        color: rgb(121 119 124) !important;
+    }
+    .whiteico {
+        display: none;
+    }
+    img.blackico {
+        display: revert !important;
+        max-width: 88% !important;
+    }
+    a.navigable span {
+        color: rgb(0 0 0) !important;
+    }
+    a.navigable span:hover {
+        color: rgb(0 0 0) !important;
+    }
+    @media only screen and (min-width: 752px) {
+        .a {
+            fill: #000000 !important;
+        }
+    }
+    li.level-top.menu-dropdown.megamenu-dropdow.shop span {
+        color: black !important;
+    }
+    li.level-top.menu-dropdown.megamenu-dropdow.discover span {
+        color: black !important;
+    }
+    li.level-top.menu-dropdown.megamenu-dropdow.about span {
+        color: black !important;
+    }
+    li.level-top.menu-dropdown.megamenu-dropdow.custom span {
+        color: black !important;
+    }
+    {% endif %}
+    
+  </style> 
+{% endif %}
+
+{% if template.name == 'cart' %}
+<style>
+  .header-absolute.header-layout-01 {
+      background-color: #fff !important;
+  }
+  .header-absolute .header {
+      background-color: #fff !important;
+  }
+  
+  .col-md-2.col-12.header_twoLi a {
+      color: rgb(121 119 124) !important;
+  }
+  .whiteico {
+      display: none;
+  }
+  img.blackico {
+      display: revert !important;
+      max-width: 88% !important;
+  }
+  a.navigable span {
+      color: rgb(0 0 0) !important;
+  }
+  a.navigable span:hover {
+      color: rgb(0 0 0) !important;
+  }
+  
+  .a {
+      fill: #000000 !important;
+  }
+  .header-inner .site-nav {
+      border-bottom: 1px solid rgb(0 0 0) !important;
+      line-height: 2em;
+      width: 100%;
+      padding: 12px;
+      padding-top: 0px !important;
+  }
+  
+  li.level-top.menu-dropdown.megamenu-dropdow.shop span {
+      color: black !important;
+  }
+  li.level-top.menu-dropdown.megamenu-dropdow.discover span {
+      color: black !important;
+  }
+  li.level-top.menu-dropdown.megamenu-dropdow.about span {
+      color: black !important;
+  }
+  li.level-top.menu-dropdown.megamenu-dropdow.custom span {
+      color: black !important;
+  }
+
+</style>
+
+{% endif %}
+
+
+
+    {% if template contains 'customers' %}
+    {{ 'shopify_common.js' | shopify_asset_url | script_tag }}
+    {{ 'customer_area.js'  | shopify_asset_url | script_tag }}
+    {% endif %}
+
+    {% include 'weglot_hreftags' %}
+    {% include 'weglot_switcher' %}
+
+    {% render 'pagefly-header' %}
+
+    
+
+    {{ 'custom-css-shopify.css' | asset_url | stylesheet_tag:preload:true }}
+    {% include 'qikify-smartmenu-data' %}
+    <script type="text/javascript" src="https://sdk.qikify.com/tmenu/app-v5.js?token=CnnPUqWbMh4g8WTnUN5YSn7dJPJtIseb&shop=jade-trau-dev.myshopify.com" defer="defer"></script>
+    {{ 'custom.scss.css' | asset_url | stylesheet_tag:preload:true }}
+    
+    {% comment %}
+    <!--PRELOADER_STYLE-->
+    <style>#page-transition-preloader { z-index: 999999; position: fixed; top: 0; left: 0; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; } #page-transition-preloader { background: rgba(0,0,0,.8); --color: #fff; --background: #43467F; } .preloader-graphics .ptb-preloader-3 .la-ball-beat,.preloader-graphics .ptb-preloader-3 .la-ball-beat>div{position:relative;-webkit-box-sizing:border-box;-moz-box-sizing:border-box;box-sizing:border-box}.preloader-graphics .ptb-preloader-3 .la-ball-beat{display:block;font-size:0;color:var(--color)}.preloader-graphics .ptb-preloader-3 .la-ball-beat>div{display:inline-block;float:none;background-color:currentColor;border:0 solid currentColor}.preloader-graphics .ptb-preloader-3 .la-ball-beat{width:54px;height:18px}.preloader-graphics .ptb-preloader-3 .la-ball-beat>div{width:10px;height:10px;margin:4px;border-radius:100%;animation:ptb-preloader-3-ball-beat .7s -0.15s infinite linear}.preloader-graphics .ptb-preloader-3 .la-ball-beat>div:nth-child(2n-1){animation-delay:-0.5s}.preloader-graphics .ptb-preloader-3 .la-ball-beat.la-2x{width:108px;height:36px}.preloader-graphics .ptb-preloader-3 .la-ball-beat.la-2x>div{width:20px;height:20px;margin:8px}@keyframes ptb-preloader-3-ball-beat{50%{opacity:.2;-webkit-transform:scale(0.75);-moz-transform:scale(0.75);-o-transform:scale(0.75);transform:scale(0.75)}100%{opacity:1;-webkit-transform:scale(1);-moz-transform:scale(1);-o-transform:scale(1);transform:scale(1)}}</style>
+    <!--PRELOADER_STYLE-->
+    <!--PRELOADER_SCRIPT-->
+    <script src="https://preloader.devbyte.io?SHOP_ID=jade-trau-dev.myshopify.com&ts=1607456429" async></script>
+    <!--PRELOADER_SCRIPT-->
+    {% endcomment %}
+  
+	{% include 'magiczoomplus.headers' %}
+
+  
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-YBNSC4GHK9"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-YBNSC4GHK9');
+    </script>
+    
+
+  
+  
+  {% render 'shogun-head' %}
+    {% comment %}<script async src="https://assets.apphero.co/script_tags/973_736395.js"></script>
+    <script async src="https://jade-trau-dev.myshopify.com/admin/themes/125854941348?key=assets%2Fstylesheet.css"></script>{% endcomment %}
+  <!-- Hotjar Tracking Code for https://www.jadetrau.com -->
+<script>
+    (function(h,o,t,j,a,r){
+        h.hj=h.hj||function(){(h.hj.q=h.hj.q||[]).push(arguments)};
+        h._hjSettings={hjid:2929258,hjsv:6};
+        a=o.getElementsByTagName('head')[0];
+        r=o.createElement('script');r.async=1;
+        r.src=t+h._hjSettings.hjid+j+h._hjSettings.hjsv;
+        a.appendChild(r);
+    })(window,document,'https://static.hotjar.com/c/hotjar-','.js?sv=');
+
+  
+
+    var windowsize = $(window).width(); 
+ 
+    function checkWidth() {
+        windowsize = $(window).width();
+    }
+    // Execute on load
+    checkWidth();
+    // Bind event listener
+    $(window).resize(checkWidth);
+</script>
+{% include 'hulk_po_vd.liquid' %}
+{% include 'bss-product-labels-configs' %}
+              
+  
+  {% comment %}
+  <script async src="https://assets.apphero.co/script_tags/973_936103.js"></script>
+  Add the page template as a class for easy page or template specific styling.
+  {% endcomment %}
+  {% include 'pagefly-app-header' %}</head>
+  {%- assign has_transprent_header_page = page.metafields.custom.transparent_header -%}
+    
+  <body id="{{ page_title | handle }}" data-page="{{page.handle}}" class="{%- if has_transprent_header_page and template != 'index' -%}transprent-header {% else %} {% if template != 'index' %}{% if page.handle == 'homepage-offline1' %} {% else %} default-header{% endif %} {% endif %}{%- endif -%}{% if collection.handle == 'bridal' or collection.handle == 'engagement-rings-setting-only' or collection.handle == 'engagement-ring' or page.handle == 'bridal' %} bridal-header {% endif %} {% if template == nill %}iwish{% endif %} {% if settings.layout_width_body %}boxed-layout {% endif %}{{ settings.layout_fullpage_ancho}}{% if customer %} customer-logged-in{% endif %}{% if settings.body_rtl %} rtl{% else %} ltr{% endif %} {% if page.handle == 'homepage-offline1' %} template-index {% else %}template-{{ template | replace: '.', ' ' | truncatewords: 1, '' | handle }}{% endif %}"><!--PAGE_PRELOADER_HTML-->
+
+    {% comment %}
+    <div id="loading"></div>
+    <div class="pageloader"></div>
+    {% endcomment %}
+
+
+
+    <div class="wrapper-container">
+      <div class="header-wrapper sgsfdg">
+        {% section 'header' %}
+      </div> 
+      <div class="product-quickview"></div>
+      {% include 'breadcrumb' %}
+      <main class="main-content">
+        {% if settings.header_layout == "header-vertical-left" %}
+        {% include 'header-search-cart' %}
+        {% endif %}
+
+        <div class="{% unless template contains 'collection' or template == nill %}container {% endunless %}main_container">
+          {{ content_for_layout }}
+        </div>
+      </main>
+      {% section 'secondary-footer' %}
+      {% section 'footer' %}
+      {% section 'popups' %}
+      {% include 'quick-view-product' %}
+      {% include 'popup-newsletter' %}
+      {% include 'layout-compare' %}
+    </div>
+
+    {% include 'canvas-menu' %}
+    {% include 'search-autocomplete' %}
+    {% include 'footer_scripts' %}
+    {% if template contains 'index' and isAdmin %}
+    {% include 'setup_demo' %}
+    {% endif %}
+
+    {{ weglot_includes }}
+
+    <style>
+      {% if settings.use_scale_product_image %}
+      .products-grid .grid-item .grid-image img{width:auto;max-height:{{settings.product_scale_height }}px;}
+      .products-grid .grid-item .product-image{height:{{settings.product_container_scale_height}}px;}
+      {% endif %}
+    </style>
+
+    {% if settings.age_verify %}
+    <div class="age-verify" style="">
+      <div class="content-popup">
+        {% if settings.age_verify_title != blank %}
+        <h3> {{settings.age_verify_title }}</h3>
+        {% endif %}
+        {% if settings.age_verify_subtitle != blank %}
+        <p>{{settings.age_verify_subtitle }}</p>
+        {% endif %}
+        <div class="button">
+          <a class="enter-page">Enter <i class="cs-font clever-icon-arrow-right-4"></i></a> or <a class="button-close" href="{{settings.age_verify_link}}">Exit</a>
+        </div>
+      </div>
+    </div>
+
+    <style>
+      .age-verify{display:none;}
+    </style>
+    <script>
+      $(document).ready(function(){
+        $(window).load(function() {
+          // if no cookie
+          // if no cookie
+          if ($.cookie('alert') != "true") {
+            $('.age-verify').show();
+            $(".age-verify .enter-page").click(function () {
+              $(".age-verify").slideUp("slow");
+              // set the cookie for 24 hours
+              var date = new Date();
+              date.setTime(date.getTime() + 24 * 60 * 60 * 1000);
+              $.cookie('alert', "true", {
+                expires: date
+              });
+            });
+          }
+        });
+      });
+    </script>
+    {% endif %}
+
+    <script>
+      $(window).load(function(){
+        $(".navbar-togggle").click(function(){
+          $(".megamenu.mobile_mega_nav").addClass('open_menu');
+          $("body").addClass('ovflow_hidden');
+        });
+        $(".close__s_btn").click(function(){
+          $(".megamenu.mobile_mega_nav").removeClass('open_menu');
+          $("body").removeClass('ovflow_hidden');
+        });
+
+        $(".cstm_menu").click(function(){
+          let cstm_id = $(this).data("id"); 
+          $("."+cstm_id).toggleClass('actv');
+        });
+      });  
+
+      /*
+      $(window).load(function() {
+        $(".pageloader").fadeOut("slow");
+      });
+      */
+
+      $(".mobile_mega_nav .dropee").click(function(){
+        $(this).parent(".widget-inner").toggleClass("active_s").find(".nav-links").slideToggle();
+      });
+    </script>
+
+    {% if template contains 'cart' %}
+    <script>
+      window.theme = window.theme || {};
+      /**
+     * Module to add a shipping rates calculator to cart page.
+     *
+     * Copyright (c) 2011-2016 Caroline Schnapp (11heavens.com)
+     * Dual licensed under the MIT and GPL licenses:
+     * http://www.opensource.org/licenses/mit-license.php
+     * http://www.gnu.org/licenses/gpl.html
+     * Modified by David Little, 2016
+     */
+
+      "object"==typeof Countries&&(Countries.updateProvinceLabel=function(e,t){if("string"==typeof e&&Countries[e]&&Countries[e].provinces){if("object"!=typeof t&&(t=document.getElementById("address_province_label"),null===t))return;t.innerHTML=Countries[e].label;var r=jQuery(t).parent();r.find("select");r.find(".custom-style-select-box-inner").html(Countries[e].provinces[0])}}),"undefined"==typeof Shopify.Cart&&(Shopify.Cart={}),Shopify.Cart.ShippingCalculator=function(){var _config={submitButton:"Calculate shipping",submitButtonDisabled:"Calculating...",templateId:"shipping-calculator-response-template",wrapperId:"wrapper-response",customerIsLoggedIn:!1,moneyFormat:"${{amount}}"},_render=function(e){var t=jQuery("#"+_config.templateId),r=jQuery("#"+_config.wrapperId);if(t.length&&r.length){var templateSettings={evaluate:/<%([\s\S]+?)%>/g,interpolate:/<%=([\s\S]+?)%>/g,escape:/<%-([\s\S]+?)%>/g};var n=Handlebars.compile(jQuery.trim(t.text())),a=n(e);if(jQuery(a).appendTo(r),"undefined"!=typeof Currency&&"function"==typeof Currency.convertAll){var i="";jQuery("[name=currencies]").size()?i=jQuery("[name=currencies]").val():jQuery("#currencies span.selected").size()&&(i=jQuery("#currencies span.selected").attr("data-currency")),""!==i&&Currency.convertAll(shopCurrency,i,"#wrapper-response span.money, #estimated-shipping span.money")}}},_enableButtons=function(){jQuery(".get-rates").removeAttr("disabled").removeClass("disabled").val(_config.submitButton)},_disableButtons=function(){jQuery(".get-rates").val(_config.submitButtonDisabled).attr("disabled","disabled").addClass("disabled")},_getCartShippingRatesForDestination=function(e){var t={type:"POST",url:"/cart/prepare_shipping_rates",data:jQuery.param({shipping_address:e}),success:_pollForCartShippingRatesForDestination(e),error:_onError};jQuery.ajax(t)},_pollForCartShippingRatesForDestination=function(e){var t=function(){jQuery.ajax("/cart/async_shipping_rates",{dataType:"json",success:function(r,n,a){200===a.status?_onCartShippingRatesUpdate(r.shipping_rates,e):setTimeout(t,500)},error:_onError})};return t},_fullMessagesFromErrors=function(e){var t=[];return jQuery.each(e,function(e,r){jQuery.each(r,function(r,n){t.push(e+" "+n)})}),t},_onError=function(XMLHttpRequest,textStatus){jQuery("#estimated-shipping").hide(),jQuery("#estimated-shipping em").empty(),_enableButtons();var feedback="",data=eval("("+XMLHttpRequest.responseText+")");feedback=data.message?data.message+"("+data.status+"): "+data.description:"Error : "+_fullMessagesFromErrors(data).join("; ")+".","Error : country is not supported."===feedback&&(feedback="We do not ship to this destination."),_render({rates:[],errorFeedback:feedback,success:!1}),jQuery("#"+_config.wrapperId).show()},_onCartShippingRatesUpdate=function(e,t){_enableButtons();var r="";if(t.zip&&(r+=t.zip+", "),t.province&&(r+=t.province+", "),r+=t.country,e.length){"0.00"==e[0].price?jQuery("#estimated-shipping em").html("FREE"):jQuery("#estimated-shipping em").html(_formatRate(e[0].price));for(var n=0;n<e.length;n++)e[n].price=_formatRate(e[n].price)}_render({rates:e,address:r,success:!0}),jQuery("#"+_config.wrapperId+", #estimated-shipping").fadeIn()},_formatRate=function(e){function t(e,t){return"undefined"==typeof e?t:e}function r(e,r,n,a){if(r=t(r,2),n=t(n,","),a=t(a,"."),isNaN(e)||null==e)return 0;e=(e/100).toFixed(r);var i=e.split("."),o=i[0].replace(/(\d)(?=(\d\d\d)+(?!\d))/g,"$1"+n),s=i[1]?a+i[1]:"";return o+s}if("function"==typeof Shopify.formatMoney)return Shopify.formatMoney(e,_config.moneyFormat);"string"==typeof e&&(e=e.replace(".",""));var n="",a=/\{\{\s*(\w+)\s*\}\}/,i=_config.moneyFormat;switch(i.match(a)[1]){case"amount":n=r(e,2);break;case"amount_no_decimals":n=r(e,0);break;case"amount_with_comma_separator":n=r(e,2,".",",");break;case"amount_no_decimals_with_comma_separator":n=r(e,0,".",",")}return i.replace(a,n)};return _init=function(){new Shopify.CountryProvinceSelector("address_country","address_province",{hideElement:"address_province_container"});var e=jQuery("#address_country"),t=jQuery("#address_province_label").get(0);"undefined"!=typeof Countries&&(Countries.updateProvinceLabel(e.val(),t),e.change(function(){Countries.updateProvinceLabel(e.val(),t)})),jQuery(".get-rates").click(function(){_disableButtons(),jQuery("#"+_config.wrapperId).empty().hide();var e={};e.zip=jQuery("#address_zip").val()||"",e.country=jQuery("#address_country").val()||"",e.province=jQuery("#address_province").val()||"",_getCartShippingRatesForDestination(e)}),_config.customerIsLoggedIn&&jQuery(".get-rates:eq(0)").trigger("click")},{show:function(e){e=e||{},jQuery.extend(_config,e),jQuery(function(){_init()})},getConfig:function(){return _config},formatRate:function(e){return _formatRate(e)}}}();
+
+    Shopify.Cart.ShippingCalculator.show( {
+      submitButton: theme.strings.shippingCalcSubmitButton,
+      submitButtonDisabled: theme.strings.shippingCalcSubmitButtonDisabled,
+      customerIsLoggedIn: theme.strings.shippingCalcCustomerIsLoggedIn,
+      moneyFormat: theme.strings.shippingCalcMoneyFormat                                     
+    } );
+    </script>
+    {% endif %}
+
+    <script>
+      document.documentElement.className = document.documentElement.className.replace('no-js', 'js');
+
+      window.theme = {
+        strings: {
+
+          items_count_one: {{ 'layout.cart.items_count.one' | t | json }},
+          items_count_other: {{ 'layout.cart.items_count.other' | t | json }},  
+          addToCart: {{ 'products.product.add_to_cart' | t | json }},
+          soldOut: {{ 'products.product.sold_out' | t | json }},
+          unavailable: {{ 'products.product.unavailable' | t | json }},
+          priceSaleSeparator: {{ 'products.product.price_sale_separator' | t | json }},
+          availability_value_in_stock: {{ 'products.product.availability_value_in_stock' | t | json }},
+          availability_value_out_stock: {{ 'products.product.availability_value_out_stock' | t | json }},
+          stock_countdown: {
+          title: {{ 'products.product.stock_countdown_html' | t | json }}
+        }
+      },
+        multipleСurrencies: {{ settings.show_multiple_currencies | json }},
+          moneyFormat: {{ shop.money_format | json }}
+      };
+    </script>
+
+    <script src="{{ "parallax.js" | asset_url }}" defer></script>
+    {{ 'vendor.js' | asset_url | script_tag }}
+    <script src="{{ 'slick.js' | asset_url }}" defer></script>
+    <script src="{{ 'jquery_newcore.js' | asset_url }}" defer></script>
+    <script src="{{ 'function_theme.js' | asset_url }}" defer></script>
+
+    {% comment %}<script defer src="https://connect.podium.com/widget.js#API_TOKEN=aba07d31-be3c-4c4c-8bc7-8270ecfd9a74" id="podium-widget" data-api-token="aba07d31-be3c-4c4c-8bc7-8270ecfd9a74"></script>{% endcomment %}
+      
+
+    <!-- jQuery Modal -->
+    <script src="//cdnjs.cloudflare.com/ajax/libs/jquery-modal/0.9.1/jquery.modal.min.js"></script>
+    <link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/jquery-modal/0.9.1/jquery.modal.min.css" />
+    {% comment %}
+      {% render 'mws_apo_init' %}
+      {% include 'mw_PO_objects' %}
+    {% endcomment %}
+    {% include 'iwish_v2' with 'iwishfooter' %}
+    {% if content_for_header contains 'product_label' %}
+      {% include 'bss-product-label-js' %}
+      {% include 'bss-label-style-css' %}
+      {% include 'bss-product-label-fonts' %}
+    {% endif %}
+     
+    <script>
+      $('.subcategory-new').slick({
+        slidesToShow: 4,
+        slidesToScroll: 1,
+        arrows: false,
+        nextArrow: '<button type="button" data-role="none" class="slick-next slick-arrow slick-initialized slick-slider" aria-label="Next" role="button" >{% include "arrow-right", color: "white" %}</button>',
+        prevArrow: '<button type="button" data-role="none" class="slick-prev slick-arrow" aria-label="Previous" role="button" >{% include "arrow-left", color: "white" %}</button>',
+        responsive: [ 
+          {
+            breakpoint: 600,
+            settings: {
+              slidesToShow: 3,
+              slidesToScroll: 1, 
+              arrows: true,
+            }
+          },
+          {
+            breakpoint: 480,
+            settings: {
+              slidesToShow: 2,
+              slidesToScroll: 1,
+              arrows: true,
+            }
+          }
+        ]
+      });
+  
+        // var iframe = $('.shogun-video-embed');
+        // var originalSrc = iframe.attr('src');
+        // var newSrc = originalSrc + '&controls=0';
+        // iframe.attr('src', newSrc); 
+
+      document.addEventListener('DOMContentLoaded', function() {
+        // Function to update cart count
+         
+          Shopify.getCart(function(cart) {
+            var cartCount = cart.item_count || 0;
+            console.log("cart count", cartCount);
+            // document.querySelector('.cart-count').textContent = cartCount;
+          });
+          
+      });
+ 
+  $(document).ready(function () {
+    var ownVideos = $("iframe");
+    $.each(ownVideos, function (i, video) {
+      var v_src = $(video).attr('src');
+      console.log("v_src=>",v_src);
+      if(screen.width < 991){
+        var currentUrl = v_src;
+        var url = new URL(currentUrl);
+        if($(video).hasClass("above--fold") == false){
+          url.searchParams.set("autoplay", '0'); // setting your param
+        }
+          $(video).attr('src',url);   
+      }
+    });
+  });
+  </script>
+  <script defer src="https://connect.podium.com/widget.js#ORG_TOKEN=3c823f85-9af4-46d3-87a6-ebcd3ad3d4ac" id="podium-widget" 
+          data-organization-api-token="3c823f85-9af4-46d3-87a6-ebcd3ad3d4ac"></script>
+  <script>   
+    function checkForElement() {
+      const element_imagebox = document.querySelector('#our-custom-gallery .imagebox');
+    
+      if (element_imagebox) {  
+        var elements = document.querySelectorAll('#our-custom-gallery .imagebox');
+ 
+        elements.forEach(function(element) {
+          element.addEventListener("click", function() {
+            var innerDiv = element.querySelector('.imagebox__title');
+
+            if(innerDiv != null){
+              if (innerDiv.textContent.trim() != "") { 
+                element.classList.toggle('clicked');
+                const hasImage = element.querySelector('.imagebox__hover img') == null; 
+                
+                if (hasImage) {
+                  element.classList.toggle('imagnotexist');
+                } 
+              }
+            } 
+              
+            
+          });
+        });    
+        clearInterval(intervalId);  
+      }
+    } 
+    const intervalId = setInterval(checkForElement, 100);
+
+
+    // setTimeout(function () { 
+    //   if ($('.slider-slick-menu').length) { 
+    //       $('.slider-slick-menu').slick({ 
+    //         arrows: true,
+    //         infinite: true,
+    //         speed: 300,
+    //         slidesToShow: 3,
+    //         slidesToScroll: 1,
+    //         centerMode: true, 
+    //         adaptiveHeight: true,
+    //         centerPadding: '0px',
+    //         centerMode: true,
+    //         nextArrow: '<button type="button" data-role="none" class="slick-next slick-arrow slick-initialized slick-slider" aria-label="Next" role="button" >{% include "arrow-right" %}</button>',
+    //         prevArrow: '<button type="button" data-role="none" class="slick-prev slick-arrow" aria-label="Previous" role="button" >{% include "arrow-left" %}</button>',
+    //       });
+    //   }
+    // }, 100); 
+
+    // Define the function you want to execute
+    function myFunctionCloseChatAutoOpen() {
+      // Your code here
+       $(".Prompt__CloseButton").click();
+    }
+    
+    // Set interval to execute the function every 10 seconds (10000 milliseconds)
+    setInterval(myFunctionCloseChatAutoOpen, 1000);
+  </script>
+  <script type="text/javascript">
+    var i,yourImg=document.querySelectorAll("img");
+    for(i=0;i<yourImg.length;i++){
+      if(yourImg[i].hasAttribute("fetchpriority","high")){yourImg[i].setAttribute("loading","eager")}else{yourImg[i].setAttribute("loading","lazy")};
+      if(yourImg[i].hasAttribute("alt","")){}else{yourImg[i].setAttribute("alt","")};
+    }
+  </script>
+  <script defer src="https://static.shopmy.us/Affiliates/sms_aff_clicktrack.js"></script>  
+  {% unless template == 'collection' or template == 'product' or template == 'search' %}
+
+  <div class="globo-formbuilder class-MTI3MDA0 dfdf" style="display:none;" data-id="MTI3MDA0"></div>
+
+<script>
+  $(document).on( 'click', '.open-MTI3MDA0', function (e) {
+    event.preventDefault()
+    $(".class-MTI3MDA0").show();
+  });
+  $(document).on( 'click', '.class-MTI3MDA0 .header.dismiss', function () {
+    $(".class-MTI3MDA0").hide();
+  }); 
+</script>
+{% endunless %}
+</body>
+</html>
+{% include 'call-for-price' %}

@@ -1,0 +1,398 @@
+<!--site-nav.liquid--------->
+<!--Top Menu -->
+
+<div class="megamenu sdfgsdf">
+  {% comment %} <ul class="navbar-nav site-nav new-megamenu">
+    {% assign megamenu_1_for_css = false %}
+    {% assign menu = linklists[section.settings.menu] %}
+    {% for link in menu.links %}
+    {% capture childrens %}
+    {% assign megamenu = null %}
+      
+    {% assign sublink_for_item = null %}
+    {% for block in section.blocks %}
+      {% if block.type == 'megamenu' %}
+        {% assign for_item_handle = block.settings.for_item | handle %}
+        {% if for_item_handle == link.handle %}
+          {% assign megamenu = block.settings %}
+          {% if for_item_handle == 'shop' or for_item_handle == 'discover' or for_item_handle == 'bridal' or for_item_handle == 'holiday' %}
+              {% if megamenu_1_for_css == false %}
+                {% assign megamenu_1_for_css = true %}
+                {{ 'megamenu_1.css' | asset_url | stylesheet_tag }}
+              {% endif %}
+              
+              {% include 'megamenu_1' %} 
+          {% else %}
+             {% include 'megamenu_1_alternate' %}
+          {% endif %}
+        {% endif %}
+      {% endif %}
+    {% endfor %}
+    {% if megamenu == null %}
+    <div class="dropdown-sub level1">
+      <ul>
+        {% for sub_link in link.links %}
+        <li class="{% if sub_link.levels > 0 %} menu-dropdown {%endif %}">
+          {% include 'menu-labels' with link: link sub_link: sub_link %}
+          <a href="{{ sub_link.url }}" class="">
+            <span>{{ sub_link.title }}</span>
+            {{ labels }}{% if sub_link.levels > 0 %} <i class="cs-font clever-icon-arrow-right"></i>{% endif %}</a>
+          {% if sub_link.levels > 0 %}
+          <div class="dropdown-sub level2">
+            <ul>
+              {% for sub_sub_link in sub_link.links %}
+              {% include 'menu-labels' with link: link sub_link: sub_link sub_sub_link: sub_sub_link %}
+              <li class="menu__item">
+                <a href="{{ sub_sub_link.url }}" class="">
+                <span>{{ sub_sub_link.title }}</span>
+                {{ labels }}</a>
+              </li>
+              {% endfor %}
+            </ul>
+          </div>
+          {% endif %}
+        </li>
+        {% endfor %}
+      </ul>
+    </div>
+    {% endif %}
+    {% endcapture %}
+     {% assign shoptitle = link.title | downcase %}
+      
+    <li class="  level-top {% if link.levels > 0 %}menu-dropdown{% if megamenu != null %} megamenu-dropdow{% endif %}{% endif %} {{ link.title | handleize }}" {% if link.handle == 'bridal' or link.handle == 'holiday' %} onmouseout="closeTab('{{ sub_link.title |downcase|handle }}',event, '{{ link.title }}',this)" 
+      onmouseover="openTabbridal('{{ sub_link.title |downcase|handle }}',event, '{{ link.title }}')" {% endif %}>
+      {% include 'menu-labels' with link: link %}
+      <a href="{{ link.url }}" class="" {% unless link.handle == 'bridal' or link.handle == "holiday" %}onmouseover="openhovertabshop('{{ link.title | downcase  }}')" onmouseout="openhovertabshop12('{{ link.title | downcase  }}')" {% endunless %} >
+        <span {% if link.handle == "holiday" %}class="highlight__link--holiday"{% endif %}>{{ link.title }}</span>
+        {{ labels }}{% if link.levels > 0 %}<i class="cs-font clever-icon-down"></i>{% endif %}</a>
+      {% if link.levels > 0 or megamenu != null %}
+      {{ childrens }}
+      {% endif %}
+    </li>
+    {% endfor %}
+  </ul> {% endcomment %}
+  <div class="navjade-megamenu">
+    <ul class="navjade-menu">
+      {% for block in section.blocks %}
+        <li class="navjade-menu-item">
+          <a href="{{ block.settings.main_title_link }}">{{ block.settings.main_title }}</a>
+          <div class="navjade-megamenu-panel">
+            <div class="navjade-megamenu-grid {{ block.settings.spacer_menu }}">
+              
+              {%- if block.settings.menu_1 != blank -%}
+                <div class="navjade-megamenu-col">
+                  {% if block.settings.menu_title_1 != blank %}
+                  <h3>{{ block.settings.menu_title_1 }}</h3>
+                  {% endif %}
+                  <ul>
+                    {% for link in linklists[block.settings.menu_1].links %}
+                      <li><a href="{{ link.url }}">{{ link.title }}</a></li>
+                    {% endfor %}
+                  </ul>
+                </div>
+              {%- endif -%}
+
+              {%- if block.settings.menu_2 != blank -%}
+                <div class="navjade-megamenu-col">
+                  {% if block.settings.menu_title_2 != blank %}
+                  <h3>{{ block.settings.menu_title_2 }}</h3>
+                  {% endif %}
+                  <ul>
+                    {% for link in linklists[block.settings.menu_2].links %}
+                      <li><a href="{{ link.url }}">{{ link.title }}</a></li>
+                    {% endfor %}
+                  </ul>
+                </div>
+              {%- endif -%}
+
+              {%- if block.settings.menu_3 != blank -%}
+                <div class="navjade-megamenu-col">
+                  {% if block.settings.menu_title_3 != blank %}
+                  <h3>{{ block.settings.menu_title_3 }}</h3>
+                  {% endif %}
+                  <ul>
+                    {% for link in linklists[block.settings.menu_3].links %}
+                      <li><a href="{{ link.url }}">{{ link.title }}</a></li>
+                    {% endfor %}
+                  </ul>
+                </div>
+              {%- endif -%}
+
+              {%- if block.settings.menu_image != blank -%}
+                <div class="navjade-megamenu-col navjade-megamenu-image">
+                  <a href="{{ block.settings.menu_image_link }}">
+                    <img src="{{ block.settings.menu_image | image_url: width: 400 }}" alt="">
+                  </a>
+                </div>
+              {%- endif -%}
+
+            </div>
+          </div>
+        </li>
+      {% endfor %}
+    </ul>
+  </div>
+</div>  
+{% style %}
+  .header.is-ticky .highlight__link--holiday{
+    color:#546930 !important;
+  } 
+  {%- unless template.name == "index" -%}
+    .header .highlight__link--holiday{
+      color:#546930 !important;
+    } 
+   
+  {%- endunless -%}
+  
+{% endstyle %}
+<!-- End Menu -->
+<script>
+function openhovertabshop(rer) { 
+    if (rer == "shop") { 
+        document.querySelectorAll(".menu-title.megamenu.megamenu-tab.Shop")[0].classList.add("default_one"); 
+        openTab("necklaces");
+    } else { 
+        document.querySelectorAll(".menu-title.megamenu.megamenu-tab.Discover")[0].classList.add("default_one");
+        openTab("collections"); 
+    }
+}
+
+function openhovertabshop12(rer) { 
+    if (rer == "shop") { 
+        closeTab("necklaces");
+    } else {
+        closeTab("collections"); 
+    }
+}
+
+
+
+  
+</script>
+
+<script>
+function showdata(){
+  document.querySelectorAll('.col-sm-3.col-6.mm-image.collections.hide').forEach(data => { 
+      data.classList.remove('hide')
+      document.querySelectorAll('.viewallcoll.collections27')[1].classList.add('hide');
+  });
+} 
+ 
+$("document").ready(function () {
+    setTimeout(function () {
+        $(".menu-title.megamenu.megamenu-tab").trigger("hover");
+    }, 10); 
+    	
+});
+function initializeSlickSlider() {
+    $('.slider-slick-menu').each(function() {
+      var $this = $(this);
+
+      // Check if the slider is visible and has width
+      if ($this.is(':visible') && $this.width() > 0) {
+        // Destroy existing slick instance if exists
+        if ($this.hasClass('slick-initialized')) {
+          $this.slick('unslick');
+        }
+
+        // Initialize slick
+        $this.slick({
+          arrows: true,
+          infinite: true,
+          speed: 300,
+          slidesToShow: 3,
+          slidesToScroll: 1,
+          centerMode: true, 
+          adaptiveHeight: true,
+          centerPadding: '0px',
+          nextArrow: '<button type="button" data-role="none" class="slick-next slick-arrow slick-initialized slick-slider" aria-label="Next" role="button" >{% include "arrow-right" %}</button>',
+          prevArrow: '<button type="button" data-role="none" class="slick-prev slick-arrow" aria-label="Previous" role="button" >{% include "arrow-left" %}</button>',
+        });
+      }
+    });
+  }
+function openTab(e, evt, defol_on) { 
+    document.querySelectorAll(".widget-inner .menu-title").forEach((data) => {
+        data.classList.remove("active");
+    });
+    var i;
+    var x = document.getElementsByClassName("mm-image");
+    for (i = 0; i < x.length; i++) {
+        x[i].style.display = "none"; 
+    }
+    var y = document.getElementsByClassName(e);
+    for (j = 0; j < y.length; j++) {
+        y[j].style.display = "flex"; 
+    }
+    
+    if(evt?.currentTarget){
+      evt.currentTarget.className += " active ";  
+    }
+    if (defol_on == "Shop"){
+      if(document.querySelectorAll(".menu-title.megamenu.megamenu-tab.shop.default_one")?.length > 0){
+        document.querySelectorAll(".menu-title.megamenu.megamenu-tab.shop.default_one")[0].classList.remove("default_one");
+      }
+    } else if (defol_on == "Discover"){ 
+      if( document.querySelectorAll(".menu-title.megamenu.megamenu-tab.discover.default_one")?.length > 0){
+        document.querySelectorAll(".menu-title.megamenu.megamenu-tab.discover.default_one")[0].classList.remove("default_one");
+      }
+    }
+      // Run the initialization function initially
+      initializeSlickSlider();
+      console.log('sfsdgsg');
+      // Re-initialize the slider at intervals to ensure it's correctly set up
+    var checkSlickInterval = setInterval(function() {
+        var sliders = $('.slider-slick-menu');
+        var anyInitialized = false;
+
+        sliders.each(function() {
+            var $this = $(this);
+            console.log('Checking slider:', $this);
+
+            // Check if the slider is visible and has width
+            if ($this.is(':visible') && $this.width() > 0) {
+                console.log('Slider is visible and has width:', $this.width());
+
+                // Destroy existing slick instance if exists
+                if ($this.hasClass('slick-initialized')) {
+                    $this.slick('unslick');
+                    console.log('Unslicking existing slick instance');
+                }
+
+                // Initialize slick
+                $this.slick({
+                    arrows: true,
+                    infinite: true,
+                    speed: 300,
+                    slidesToShow: 3,
+                    slidesToScroll: 1,
+                    centerMode: true,
+                    adaptiveHeight: true,
+                    centerPadding: '0px',
+                    nextArrow: '<button type="button" data-role="none" class="slick-next slick-arrow slick-initialized slick-slider" aria-label="Next" role="button" >{% include "arrow-right" %}</button>',
+                    prevArrow: '<button type="button" data-role="none" class="slick-prev slick-arrow" aria-label="Previous" role="button" >{% include "arrow-left" %}</button>',
+                });
+            }
+
+            // Check if at least one slider is initialized
+            if ($this.hasClass('slick-initialized')) {
+                anyInitialized = true;
+                console.log('At least one slider initialized');
+            }
+        });
+
+        if (anyInitialized) {
+            clearInterval(checkSlickInterval);
+            console.log('At least one slider initialized, clearing interval');
+        }
+    }, 1000);
+  
+}
+
+function openTabbridal(e, evt, defol_on) { 
+    document.querySelectorAll(".megamenu-dropdow.bridal").forEach((data) => {
+        data.classList.remove("active");
+    });
+    document.querySelectorAll(".megamenu-dropdow.holiday").forEach((data) => {
+        data.classList.remove("active");
+    });
+  
+    var i;
+    var x = document.getElementsByClassName("mm-image");
+    for (i = 0; i < x.length; i++) {
+        x[i].style.display = "none"; 
+    }
+    var y = document.getElementsByClassName(e);
+    for (j = 0; j < y.length; j++) {
+        y[j].style.display = "flex"; 
+    }
+    
+    if(evt?.currentTarget){
+      evt.currentTarget.className += " active ";  
+    }
+    if (defol_on == "Shop"){
+      if(document.querySelectorAll(".menu-title.megamenu.megamenu-tab.shop.default_one")?.length > 0){
+        document.querySelectorAll(".menu-title.megamenu.megamenu-tab.shop.default_one")[0].classList.remove("default_one");
+      }
+    } else if (defol_on == "Discover"){ 
+      if( document.querySelectorAll(".menu-title.megamenu.megamenu-tab.discover.default_one")?.length > 0){
+        document.querySelectorAll(".menu-title.megamenu.megamenu-tab.discover.default_one")[0].classList.remove("default_one");
+      }
+    }
+
+    
+     
+    
+      // Run the initialization function initially
+      initializeSlickSlider();
+      console.log('bridal console');
+      // Re-initialize the slider at intervals to ensure it's correctly set up
+      var checkSlickInterval = setInterval(function() {
+        var sliders = $('.slider-slick-menu');
+        var allInitialized = true;
+        console.log(sliders);
+        sliders.each(function() {
+          var $this = $(this);
+    
+          // Check if the slider is visible and has width
+          if ($this.is(':visible') && $this.width() > 0) {
+            // Destroy existing slick instance if exists
+            if ($this.hasClass('slick-initialized')) {
+              $this.slick('unslick');
+            }
+    
+            // Initialize slick
+            $this.slick({
+              arrows: true,
+              infinite: true,
+              speed: 300,
+              slidesToShow: 3,
+              slidesToScroll: 1,
+              centerMode: true, 
+              adaptiveHeight: true,
+              centerPadding: '0px',
+              nextArrow: '<button type="button" data-role="none" class="slick-next slick-arrow slick-initialized slick-slider" aria-label="Next" role="button" >{% include "arrow-right" %}</button>',
+              prevArrow: '<button type="button" data-role="none" class="slick-prev slick-arrow" aria-label="Previous" role="button" >{% include "arrow-left" %}</button>',
+            });
+          }
+    
+          if (!$this.hasClass('slick-initialized')) {
+            allInitialized = false;
+          }
+        });
+    
+        if (allInitialized) {
+          console.log('clear Interval');
+          clearInterval(checkSlickInterval);
+         
+        }
+      }, 1000); 
+  
+}
+
+
+function closeTab(e, evt, defol_on) {  
+    var i;
+    var x = document.getElementsByClassName("mm-image");
+    for (i = 0; i < x.length; i++) {
+        x[i].style.display = "none"; 
+    }
+    var y = document.getElementsByClassName(e);
+    for (j = 0; j < y.length; j++) {
+        y[j].style.display = "flex";
+    }
+    if(evt?.currentTarget){
+    evt.currentTarget.style.borderBottom = "";
+    }
+     if (defol_on == "Shop"){
+      if(document.querySelectorAll(".menu-title.megamenu.megamenu-tab.shop.default_one")?.length > 0){
+        document.querySelectorAll(".menu-title.megamenu.megamenu-tab.shop.default_one")[0].classList.remove("default_one");
+      }
+    } else if (defol_on == "Discover"){ 
+      if( document.querySelectorAll(".menu-title.megamenu.megamenu-tab.discover.default_one")?.length > 0){
+        document.querySelectorAll(".menu-title.megamenu.megamenu-tab.discover.default_one")[0].classList.remove("default_one");
+      }
+    }
+    
+} 
+</script>

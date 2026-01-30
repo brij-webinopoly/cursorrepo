@@ -1,0 +1,209 @@
+{% assign lable_sale = false %}
+{% if product.compare_at_price_min > product.price_min %}
+  {% assign lable_sale = true %}
+{% endif %}
+ 
+{% assign lable_out = false %}
+{% assign lable_out_inventory_policy = false %}
+ 
+{% assign id = product.id %}
+{% assign title = product.title %}
+{% assign description = product.description %}
+{% assign type = product.type %}
+{% assign vendor = product.vendor %}
+{% assign metafields = product.metafields %}
+{% if select_current_variant_by_id %}
+{% for variant in product.variants %}
+{% if variant.id == select_current_variant_by_id %}
+{% assign current_variant = variant %}
+{% break %}
+{% endif %}
+{% endfor %}
+{% else %}
+{% assign current_variant = product.selected_or_first_available_variant %}
+{% endif -%}
+{% assign current_variant_id = current_variant.id %}
+{% assign current_variant_metafields = current_variant.metafields %}
+{% assign url = current_variant.url %}
+{% assign quantity = current_variant.inventory_quantity %}
+{% assign sku = current_variant.sku %}
+{% assign barcode = current_variant.barcode %}
+{% assign price = current_variant.price %}
+{% assign compare_at_price = current_variant.compare_at_price %}
+{% assign available = current_variant.available -%}
+{% assign show_button_add_to_cart = show_button_add_to_cart | default: settings.product_add_tocart %}
+{% if product.selected_variant.id == product.selected_or_first_available_variant.id and current_variant.image != blank %}
+{% assign image = current_variant.image %}
+{% assign hover_image = null %}
+{% else -%}
+{% assign image = product.images[0] %}
+{% assign hover_image = product.images[1] %}
+{% endif -%}
+{% assign select_current_variant_by_id = null %}
+{% assign image_size = image_size | default: '600x' %}
+{% assign show_options = show_options | default: settings.product_collection_show_options %}
+{% assign show_custom_options = show_custom_options | default: settings.product_collection_show_options %}
+{% assign show_custom_options = show_custom_options | default: settings.product_collection_show_options %}
+{% assign img_hover_url = hover_image | img_url: '1x1' | replace: '_1x1.', '_{width}x.' %}
+
+{% assign lable_out = false %}
+{% for variant in product.variants %} 
+    {% if variant.inventory_quantity > 0 %} 
+      {% assign lable_out = true %}
+   {% endif %}
+{% endfor %}
+
+
+{% if variant.inventory_policy == "deny" %} 
+ {% assign lable_out_inventory_policy = true %}
+{% endif %}
+
+
+<div class="grid-item product-item {% if settings.enable_quickview %} quickview-popup{% endif %} {% if settings.enable_product_compare %}product-compares{% endif %} {% if settings.enable_wishlist %}check-wishlist {% endif %}" {% include 'product-get-attributes' %} true >
+  <div class="product-inner">
+    {% include 'wishlist-product' %}
+    {% if settings.enable_product_compare %}
+    <div class="compare-wr">
+      <a class="btn add-to-compare add-product-compare" data-handle-product="{{product.handle}}" href="javascript:void(0);" title="Compare"><i class="cs-font clever-icon-law-1"></i><span>Add to Compare<em>Added to Compare</em></span></a>
+    </div>
+    {% endif %} 
+    {% form "product", product, id: null, class: "form-add-cart", data-js-product-form: '' %}
+    <div class="product-image  js-product-images-navigation {{ product.selected_or_first_available_variant.inventory_quantity }} {{ lable_out }}">
+      {% if settings.product_collection_lable_sale %}
+        {% include "sale-label", product: product %}
+      {% endif %} 
+
+      <div class="flex product-label-flex df">
+      {% if lable_out == false and product.selected_or_first_available_variant.inventory_policy == "deny" %}
+        <div class="product-label-new">
+          <span>{{ 'product.out_of_stock' | t }}</span>
+        </div>
+      {% endif %}
+      
+      {% if product.tags contains 'One of A Kind' %}
+        <div class="product-label-new">
+          <span>One of A Kind</span>
+        </div> 
+      {% endif %}
+
+        
+      {% if product.tags contains 'New Arrivals' %}
+        <div class="product-label-new">
+          <span>New Arrivals</span>
+        </div> 
+      {% endif %}
+      {% if product.tags contains 'best sellers' %}
+        <div class="product-label-new">
+          <span>Best Sellers</span>
+        </div> 
+      {% endif %}
+      {% if template == 'collection' and lable_out == true %}
+        <div class="product-label-new product-label-new-right {{ product.selected_or_first_available_variant.inventory_quantity }}">
+          <span>In Stock</span>
+        </div> 
+      {% endif %}
+
+        
+
+      </div>
+      
+      {% if settings.product_collection_lable_new %}
+      {% include 'cleversoft-label' %}
+      {% endif %}
+      <a href="{{ product.url | within: collection }}" class="grid-image cursor-default" data-js-product-image>
+        {% if number_colum_layout == 'slide' %}
+        <img class="lazyOwl feature-images" alt="" data-src="{{ product.featured_image.src | product_img_url: 'grande' }}">
+        <img src="{{ product.images.last | img_url: 'grande' }}" alt="{{ product.images.last.alt | escape }}" class="product-card__image">
+        {% else %}
+        <img class="lazyOwl feature-images" src="{{ product.featured_image.src | product_img_url: 'grande' }}" >
+        <img src="{{ product.images.last | img_url: 'grande' }}" alt="{{ product.images.last.alt | escape }}" class="product-card__image">
+        {% endif %}
+        {% if settings.product_image_hover %}
+        <span class="product-image-hover" data-idproduct="{{ product.id }}">
+          {% for image in product.images %}
+          {% if forloop.first != true %}
+           <img src="{{ product.images.last | img_url: 'grande' }}" alt="{{ product.images.last.alt | escape }}" class="product-card__image">
+          {% break %}
+          {% endif %}
+          {% endfor %}
+        </span>
+        {% endif %}
+      </a>
+      {% include 'add-to-link' %}
+      {%- if show_button_add_to_cart -%}
+      <div class="add-to-cartS">
+        <button type="submit" class="btn btn--status js-product-button-add-to-cart" name="add" data-js-product-button-add-to-cart{% unless current_variant.available %} disabled="disabled" data-button-status="sold-out"{% endunless %}>
+          <i class="cs-font clever-icon-cart-6"></i><span class="text-button-cart">{{ 'products.product.add_to_cart.title' | t }}</span>
+          <span class="text-button-added" data-button-content="added">{{ 'products.product.add_to_cart.added' | t }}</span>
+          <span class="sold-out" data-button-content="sold-out">{{ 'products.product.add_to_cart.sold_out' | t }}</span>
+        </button>
+      </div>
+      {%- endif -%}
+      {%if settings.product_collection_countdown %}
+       {% include 'cleversoft-countdown' %}
+      {% endif %}
+    </div>
+    <div class="product-content colectionpage">
+      <h3>
+        <a class="product-title" href="{{ product.url | within: collection }}">
+          {{ product.title }}
+        </a>
+      </h3>
+      {% if settings.display_product_reviews %} 
+      <div class="product-reviews">
+        <span class="shopify-product-reviews-badge" data-id="{{ product.id }}"></span>
+      </div>
+      {% endif %}
+      {% assign content = product.description | remove: "[disable-icon-new]" %}
+      <p class="short-description">{{ content | strip_html | truncatewords: 35 }}</p>
+      
+      {% assign inquiry_flag = false %}
+      {% for product_tag in product.tags  %}
+        {% if product_tag == 'One of A Kind' or product_tag == 'Limited Edition' %}
+           {% assign inquiry_flag = true %}
+        {% endif %}
+      {% endfor %}
+      <p style="display: none;">{{ inquiry_flag }}</p>
+      {% unless inquiry_flag == true %}
+        {% if settings.product_collection_price %}
+          <div class="price-box tiii ">
+            {% if product.tags contains 'Setting-Only' or product.tags contains 'Setting Only' %}
+              <span style="text-decoration:lowercase;">starting from</span>
+            {% endif %}
+            {%- if show_sale_separator != null -%}
+            {%- assign show_sale_separator_status = show_sale_separator -%}
+            {%- else -%}
+            {%- assign show_sale_separator_status = settings.price_show_sale_separator -%}
+            {%- endif -%}
+            {%- if compare_at_price > price -%}
+            <span class="price-sale " data-js-product-price{% if show_sale_separator_status %} data-js-show-sale-separator{% endif %}><span class="old-price">{{ compare_at_price | money }}</span>
+              {% if show_sale_separator_status %}{{ 'products.product.price_sale_separator' | t }}{% endif %}<span class="special-price">{{ price | money }}</span></span>
+            {%- else -%}
+            <span class="regular-product" data-js-product-price{% if show_sale_separator_status %} data-js-show-sale-separator{% endif %}><span id="{{ collection.title }}">{% if collection.title == 'Engagement Rings (Setting Only)' %}Starting from {% endif %}{{ price | money }}</span></span>
+            {%- endif -%}
+          </div>
+        {% endif %}
+      {% else %}
+         <a href="javascript:void(0)" class="inquiry-more-btn open-MTI3MDA0">Inquire</a>
+      {% endunless %}
+      {%- if show_options and show_custom_options -%}
+      <div class="product-collection__options ">
+        {% include 'product-get-options' with hide_options_without_availability: hide_options_without_availability %}
+      </div>
+      {%- endif -%}
+      {%- if show_button_add_to_cart or show_options -%}
+      <div class="product-collection__variants{% if show_options == false or show_custom_options %} d-none{% endif %}">
+        {% include 'product-get-variants' %}
+      </div>
+      {%- endif -%}
+       
+      {% if collection.handle contains 'end-of-summer' and product.tags contains 'sample-sale-extra-markdown' %}
+          <span class="extra-sale">Extra 10% Off - Use Code: TOOHOT</span>
+      {% endif %}
+    </div>
+    {% endform %}
+  </div>
+  <style>
+    .text-button-added, .sold-out{display:none;}
+  </style>
+</div>

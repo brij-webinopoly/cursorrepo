@@ -1,0 +1,51 @@
+{% unless section.settings.footer_layout%}
+<div class="secondary-footer {{section.settings.footer_layout}}" style="background-color: {{ section.settings.bgcolor }}">
+
+  {% for block in section.blocks %}
+  <div class="secondary-column">
+       <h3>{{ block.settings.title }}</h3>
+       <p>{{ block.settings.description }}</p>
+  </div> 
+  {% endfor %}
+
+  
+</div>
+{% endunless %}
+
+{% schema %}
+  {
+    "name": "Secondary Footer",
+    "settings": [
+        {
+          "type": "checkbox",
+          "id": "footer_layout",
+          "label": "Hidden Footer"
+        },
+        {
+          "type": "color",
+          "id": "bgcolor",
+          "label": "Background Color",
+          "default": "transparent"
+        }
+    ],
+    "max_blocks": 3,
+    "blocks": [
+      {
+        "type": "custom_card",
+        "name": "custom_card",
+        "settings": [
+          {
+            "type": "text",
+            "id": "title",
+            "label": "Title"
+          },
+          {
+            "type": "html",
+            "id": "description",
+            "label": "Description"
+          }
+        ]
+      }
+    ]
+  }
+{% endschema %}

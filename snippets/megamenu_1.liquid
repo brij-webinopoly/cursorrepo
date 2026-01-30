@@ -1,0 +1,198 @@
+<!--megamenu_1.liquid----------->
+<style>
+   {% if template contains 'search' %} 
+    .header .header-inner .menu-main-home .site-nav>li.level-top:hover>a{
+       color: #3f3e40 !important;
+    }
+    .dropdown-subs .dropdown-menu-inner a.menu-title{
+       color: #3f3e40 !important;
+    }   
+  {% endif %} 
+</style>
+
+<div class="dropdown-subs megamenu_1">
+  <div class="dropdown-menu-inner container">
+    {% assign columns_left = null %}
+    {% assign columns_right = null %}
+    {% render 'megamenu-content' %}
+    {% if megamenu.second_level_column != true %}
+ 
+       <div class="second-menu 22line {% if link.levels > 0 %} nav-links row {% endif %} sub-menu-lv2 {% if megamenu.second_level_column %}  level-colum {% endif %}{{ link.title }}">
+        {{ columns_left }}
+        {% if link.levels > 0 %}
+          {% for sub_link in link.links %} 
+            <div class="{{ sub_link.title | handleize }}-submenu widget-inner{% if sub_link.levels > 0 %} {% endif %} {{ link.links.size }} {% if link.links.size >= 7  %} col-auto {% else %} col-lg-{{ megamenu.grid }} {% endif %}">
+              {% render 'menu-labels' with link: link sub_link: sub_link %}
+              {% if sub_link.title == 'Shop All' %}
+               
+                   <span class="menu-title megamenu megamenu-tab {{ link.title }}" 
+                    onclick="window.location.href='{{ sub_link.url }}';">{{ sub_link.title }}</span>
+             
+              {% else %}
+              <span class="menu-title megamenu megamenu-tab {{ link.title }} 
+                {% if sub_link.title == 'Necklaces' or sub_link.title == 'Collections' %}default_one{% endif %}" 
+                onmouseout="closeTab('{{ sub_link.title |downcase|handle }}',event, '{{ link.title }}',this)" 
+                onmouseover="openTab('{{ sub_link.title |downcase|handle }}',event, '{{ link.title }}')">{{ sub_link.title }}</span>
+              {% endif %}
+              {% if sub_link.levels > 0 %}
+                <div class="third-menu nav-links sub-menu-lv3">
+                  <ul class="">
+                    {% assign sub_sub_links_html = null %}
+                    {% assign links_html = null %}
+                    {% for sub_sub_link in sub_link.links %}
+                      {% capture links_html %}
+                        {% render 'menu-labels' with link: link sub_link: sub_link sub_sub_link: sub_sub_link %}
+                        <li class="" id="testt">
+                          <a href="{{ sub_sub_link.url }}" class="">
+                            <span>{{ sub_sub_link.title }}</span>
+                            {{ labels }}
+                          </a>
+                        </li>
+                      {% endcapture %}
+                      {% assign sub_sub_links_html = sub_sub_links_html | append: links_html %}
+                      {% assign index_modulo = forloop.index | modulo: megamenu.second_level_column_size %}
+                      {% if forloop.last or index_modulo == 0 %}
+                        <div class="col-lg">
+                          <div class="widget-inner">
+                            {{ sub_sub_links_html }}
+                          </div>
+                        </div>
+                        {% assign sub_sub_links_html = null %}
+                      {% endif %}
+                    {% endfor %}
+                  </ul>
+                </div>
+              {% endif %}
+            </div>
+          {% endfor %} 
+        {% endif %}
+        {{ columns_right }}
+      </div>
+    
+      <div class="row all_menu">   
+        {% for sub_link in link.links %} 
+          {% assign sublink_downcase = sub_link.title | handle %}  
+          {% assign counter_for_inner = 1 %} 
+          {% assign counter_for_mm = 1 %} 
+          
+          {% for block in section.blocks %}
+            {% assign for_item_downcase = block.settings.for_item | handle %}
+            {% if sublink_downcase == for_item_downcase %} 
+
+              
+              {% assign block_count_mmii = 0 %} 
+              {% assign block_count_mm = 0 %} 
+              {% for block in section.blocks %} 
+                  {% assign for_item_downcase_mmii = block.settings.for_item | handle %} 
+                
+                  {% if block.type == 'megamenu_title_image' and sublink_downcase == for_item_downcase_mmii %} 
+                    {% assign block_count_mmii = block_count_mmii | plus: 1 %}  
+                  {% endif %} 
+                
+                  {% if sublink_downcase == for_item_downcase_mmii %} 
+                    {% assign block_count_mm = block_count_mm | plus: 1 %}  
+                  {% endif %} 
+              {% endfor %}  
+              
+              
+              {% if counter_for_mm == 1 %}  
+                <div class="main-container-mm-image mm-image {{  block.settings.for_item}}">
+              {% endif %}
+                  
+                  {% if block.type == 'megamenu_title_image' %}
+                    {% if counter_for_inner == 1 %}  
+                      <div class="main-container-mm-inner-image {% if block.settings.enable_slider_into_it == true %}slider-slick-menu{% endif %}">
+                    {% endif %}
+                      <div class="{% if block.settings.enable_slider_into_it == false %}col-sm-3 col-6{% endif %}"> 
+                        <div class="mm-inner-image">
+                          {% if block.settings.image != blank %} 
+                            <a href="{{ block.settings.url | default: sub_link.url }}"> 
+                               <div class="reveal">  
+                                 
+                                   {{ block.settings.image | image_url: width: '1048x' | image_tag: class: 'mm', alt: image.alt }}
+                                   {% if block.settings.image_2 != blank %}
+                                     {{ block.settings.image_2 | image_url: width: '1048x' | image_tag: class: 'hidden', alt: image.alt }}
+                                   {% endif %}
+                               </div> 
+                            </a>
+                            <a href="{{ block.settings.url | default: sub_link.url }}"> <span>{{ block.settings.text-for-image }}</span> </a> 
+                          {% else %}
+                              {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
+                          {% endif %}
+                        </div>
+
+                        {% if block.settings.enable_slider_into_it != true %}
+                          <div class="viewallcoll {{ block.settings.for_item }}{{ forloop.index }}">
+                            <a {% if block.settings.url_all != blank %}href="{{ block.settings.url_all }}"{% else %}onclick="showdata();"{% endif %}> 
+                              <span>{{ block.settings.text-of-viewAll }}</span> 
+                            </a>
+                          </div> 
+                        {% endif %}
+                      
+                      </div>   
+                     
+                    {% if counter_for_inner == block_count_mmii %}  
+                      </div>
+                    {% endif %}
+                    {% assign counter_for_inner = counter_for_inner | plus: 1 %}  
+                  {% endif %} 
+      
+                  {% if block.type == 'megamenulist' %}
+                    <div class="{% if block.settings.enable_slider_into_it == false %}col-sm-3 col-6 {% endif %}mm-image megamenulist mm-inner-megamenulist {{  block.settings.for_item }}"> 
+                        {% for linklink_list_id in linklists[ block.settings.link_list_id ].links -%}
+                          {{ linklink_list_id.title | link_to: linklink_list_id.url }}
+                        {%- endfor %}  
+                    </div> 
+                  {% endif %} 
+
+                {% if counter_for_mm == block_count_mm %}  
+                  </div>
+                {% endif %}
+                {% assign counter_for_mm = counter_for_mm | plus: 1 %}
+                  
+            {% endif %}  
+          {% endfor %}  
+        {% endfor %} 
+      </div>
+    {% else %}
+      <div class="row nav-links {% if megamenu.second_level_column %}  level-colum {% endif %}"> 
+        {{ columns_left }}
+        {% if link.levels > 0 %}  
+          {% assign sub_links_html = null %}
+          {% for sub_link in link.links %}
+            {% capture links_html %}
+              {% render 'menu-labels' with link: link sub_link: sub_link %}
+              <div class="widget-inner {% if sub_link.levels > 0 %} {% endif %}">
+                <a href="{{ sub_link.url }}" class="">
+                  <span>{{ sub_link.title }}</span>
+                  {{ labels }}{% if sub_link.levels > 0 %} <i class="cs-font clever-icon-arrow-right-2"></i>{% endif %}</a>
+                {% if sub_link.levels > 0 %}
+                <div class="nav-links">
+                  <ul>
+                    {% for sub_sub_link in sub_link.links %}
+                    {% render 'menu-labels' with link: link sub_link: sub_link sub_sub_link: sub_sub_link %}
+                    <li><a href="{{ sub_sub_link.url }}" class="">{{ sub_sub_link.title }}<span>{{ sub_sub_link.title }}</span>{{ labels }}</a></li>
+                    {% endfor %}
+                  </ul>
+                </div>
+                {% endif %}
+              </div>
+            {% endcapture %}
+            {% assign sub_links_html = sub_links_html | append: links_html %}
+            {% assign index_modulo = forloop.index | modulo: megamenu.second_level_column_size %}
+            {% if forloop.last or index_modulo == 0 %}
+              <div class="col-lg-{{ megamenu.grid }}">
+                {{ sub_links_html }}
+              </div>
+              {% assign sub_links_html = null %}
+            {% endif %}
+          {% endfor %}
+        {% endif %}
+        {{ columns_right }}
+      </div>
+    {% endif %}
+  </div>
+</div>
+
+
+ 

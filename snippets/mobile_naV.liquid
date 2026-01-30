@@ -1,0 +1,332 @@
+<!--mobile_naV.liquid------>
+<script>
+   let oldValue = 0
+   let newValue = 0
+   window.addEventListener('scroll', (e) => { 
+      newValue = window.pageYOffset; 
+      oldValue = newValue;
+   }); 
+  
+  if (screen && screen.width < 900) {
+    window.addEventListener('load', (e) => {
+      document.querySelectorAll('.Mob > div').map(data => {
+        alert(data)
+      }) 
+    })
+  }
+
+  
+</script> 
+   
+{{ 'mobile_naV.css' | asset_url | stylesheet_tag }}
+<style>
+
+ 
+{% if template contains 'index' %}
+  @media only screen and (max-width: 1024px){
+    .mob_wr #search-top .clever-icon-search-4 {
+        margin-top: 0;
+        color: rgb(255 255 255) !important; 
+    }
+  }
+{% else %}
+     @media only screen and (max-width: 1024px){
+      .mob_wr #search-top .clever-icon-search-4 {
+          margin-top: 0; 
+          color: #3F3E40 !important;
+      }
+    }
+{% endif %}
+</style>
+  
+  
+  
+  <div class="megamenu mobile_mega_nav" style="display: block; background-color:#FFFFFF !important;">
+    <div class="container">
+       <div class="close__s">
+          <div class="close__s_btn"><img class ="cross" src="https://cdn.shopify.com/s/files/1/0418/3723/2292/files/close_bc5a5acd-03ab-43c0-9b58-980c1cb4dd8f.png?v=1658758225"></div>
+          <div class="close__s_logo">
+            <a href="/"> 
+          {% comment %}
+            <svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 88" width="150" height="27"><style>.ab{fill:black;}</style>
+              <path class="ab" d="m75.8 49.4c0 22.1-14 38.2-37.6 38.2-21.9 0-37.5-13-37.5-37.2h15.9c0 14.6 7 22.1 21.6 22.1 14.7 0 21.5-10.2 21.5-23.1v-34h-25.8v-15h41.9z"></path>
+              <path fill-rule="evenodd" class="ab" d="m152 0.4l38.3 85.5h-17.5l-7.3-16.1h-44.7l-7.3 16.1h-17.5l38.4-85.5zm-24.7 54.4h31.8l-15.9-36.5z"></path>
+              <path fill-rule="evenodd" class="ab" d="m291.5 42.4c0.4 21.6-12.8 43.5-42.7 43.5h-33.7v-85.5h33.7c29.3 0 42.4 20.9 42.7 42zm-60.4 28h17.7c19.4 0 27.1-14.2 26.7-28.1-0.3-13.3-8.2-26.7-26.7-26.7h-17.7z"></path><path class="ab" d="m385.8 0.4v15.6h-48.1v19.7h46.3v15h-46.3v19.3h48.1v15.9h-64.1v-85.5z"></path><path class="ab" d="m528.6 0.4v14.6h-27.1v70.9h-16.1v-70.9h-27.2v-14.6z"></path><path fill-rule="evenodd" class="ab" d="m631.5 85.9h-19.2l-24.9-28.6h-15.5v28.6h-16.2v-85.7c13.6 0 27.2 0.2 40.7 0.2 20.2 0.1 30.8 13.5 30.8 28.3 0 11.8-5.3 23.6-21.6 26.9l25.9 29.2zm-59.6-70.5v27.4h24.5c10.3 0 14.7-6.9 14.7-13.7 0-6.9-4.5-13.7-14.7-13.7z"></path><path fill-rule="evenodd" class="ab" d="m708 0.4l38.4 85.5h-17.6l-7.2-16.1h-44.8l-7.3 16.1h-17.5l38.4-85.5zm-24.7 54.4h31.8l-15.9-36.5z"></path><path class="ab" d="m839.3 0.5v49c0 25.3-15.5 38.3-37 38.3-20.5 0-38-12.5-38-38.3v-49h16v49c0 15.4 8.8 23.6 22.1 23.6 13.3 0 20.9-8.9 20.9-23.6v-49z"></path></svg>{% endcomment %}
+           {% if section.settings.enable_header_logosvg %}
+              {% if section.settings.header_logo_svg  != blank %}
+                <span style="height:auto; width:auto;">
+                  <img class="" src="{{ 'new-logo-black.svg' | asset_url }}" style="height:{{ section.settings.logo_height_a }}px; width:auto;" />
+                </span>
+              {% else %}
+                <img class="" src="{{ 'new-logo-black.svg' | asset_url }}" style="height:{{ section.settings.logo_height_a }}px; width:auto;" />
+              {% endif %}
+           {% else %}
+              <img src="{{ 'new-logo-black.svg' | asset_url }}" alt="{{ shop.name }}" style="height:{{ section.settings.logo_height_a }}px; width:auto;"/>
+           {% endif %}
+          
+          </a>
+          </div>
+       </div>
+    </div>
+    <ul class="navbar-nav site-nav mobileNavbarNav">
+       <div class="container">
+          {% assign menu = linklists[section.settings.menu] %}
+          {% for link in menu.links %}
+             <li class="discover {{link.title | handleize}}1 level-top ">
+                <a href="{% if link.levels > 0 %}javascript:void(0){% else%} {{ link.url }} {% endif %}" class="discover cstm_menu" data-id="{{ link.title | handleize }}_{{ forloop.index }}">
+                   <span>{{link.title}}</span>
+                   <i class="cs-font clever-icon-down"></i>
+                </a>
+                {%- if link.levels > 0 -%}
+                   <div id="accordion-{{ link.handle }}" class="accordion discover_dropdown {{ link.title | handleize }}_{{ forloop.index }}">
+                      <div class="card mb-0 secondlevel">
+                         <div class="discover card-header secondlevel bb1">
+                            <a class="card-title discover cstm_menu actv posrel m-0" data-id="{{ link.title | handleize }}_{{ forloop.index }}">
+                               <span>{{link.title}} </span>
+                            </a> 
+                         </div> 
+                         <div class="customBorderForExtend"></div>
+                           {% for child_link in link.links %}
+                              <div class="card-header collapsed thirdlevel thirdlevel_{{ forloop.index }}">
+                                 <a href="{{ child_link.url }}" class="card-title cstm_menu m-0" data-id="{{ child_link.title | handleize }}_{{ forloop.index }}">
+                                    {{child_link.title}}
+                                    {%- if child_link.levels > 0 -%}
+                                       <i class="cs-font clever-icon-down"></i> 
+                                    {% endif %}
+                                 </a> 
+                              </div> 
+                              {%- if child_link.levels > 0 -%}
+                                 <div id="{{child_link.title | handleize}}" class="accordion thirdlevel {{ child_link.title | handleize }}_{{ forloop.index }}">
+                                    <div class="discover card-header thirdlevel bb1">
+                                       <a class="card-title discover cstm_menu actv posrel m-0" data-id="{{ child_link.title | handleize }}_{{ forloop.index }}">
+                                          <span>{{child_link.title}} </span>
+                                       </a> 
+                                    </div> 
+                                    <div class="customBorderForExtend"></div>
+                                    <ul class="thirdlevel_child"> 
+                                       {%- for subchild_link in child_link.links -%}
+                                          <li class="test thirdlevel_child_{{ forloop.index }}">
+                                             <a href="{{subchild_link.url}}" class="">
+                                                <span>{{subchild_link.title}}</span>
+                                             </a>
+                                          </li> 
+                                       {%- endfor -%}    
+                                    </ul>
+                                 </div>
+                              {% endif %}
+                    
+                                  {% comment %} <div class="card-header collapsed thirdlevel innermenus thirdlevel_{{ forloop.index }}">
+                                    <a class="card-title discover" href="{{child_link.url}}">
+                                       <span>{{child_link.title}} </span>
+                                    </a>
+                                  </div> {% endcomment %}
+                             
+                           
+                               {% comment %} {% assign vari = child_link.title | upcase %}
+                               {% assign variab = vari | replace: ' ', '' %}
+                               <div class="{{ variab }} card-header collapsed elsefourthlevel elsefourthlevel_{{ forloop.index }}" data-toggle="collapse" href="#{{variab}}">
+                                 <a class="card-title tesq" {% if variab == "SHOPALL" or variab == "FINEWATCHES" %} href="{{ child_link.url }}" {% else %} href="javascript:void(0)"{% endif %}>
+                                     {% assign vi = child_link.title | downcase %}
+                                     {{child_link.title}}
+                                     {% unless variab == "SHOPALL" or variab == "FINEWATCHES" %}
+                                       <i class="cs-font clever-icon-down"></i>
+                                     {%- endunless -%}
+                                 </a> 
+                                 {% unless variab == "SHOPALL" or variab == "FINEWATCHES" %}
+                                 <div class="row Mob accordion" id={{variab}}>
+                                    <div class="discover card-header fourthlevel">
+                                        <a class="card-title discover cstm_menu actv posrel  m-0"  data-toggle="collapse" href="#{{variab}}">
+                                           <span>{{child_link.title}} </span>
+                                        </a> 
+                                    </div> 
+                                    <div class="flex flex-wrap row-gap-20" style="padding-top: 30px;border-top: 1px solid #000;     padding-bottom: 30px;">
+                                    {% for block in section.blocks %}
+                                         {% assign set = block.settings.for_item | downcase  %}
+                                         {% assign wet = set | replace: '-', ' '  %} 
+                                                             
+                                         {% if block.type == 'megamenu_title_image' %} 
+                                             <div class="col-sm-3 col-6 innermenus {{  block.settings.for_item }} {% if  vi == wet  %}show{% else %}hide{% endif %}" > 
+                                                {% if block.settings.image != blank %} 
+                                                  <a  href="{{ block.settings.url | default: sub_link.url }}"> 
+                                                      <div class="MObreveal reveal">
+                                                          <img class="mmMob mm" src="{{ block.settings.image | img_url: '2048x'  }}" alt="{{ image.alt | escape }}" />
+                                                          {% if block.settings.image_2 != blank %}
+                                                               <img class="hidden" src="{{ block.settings.image_2 | img_url: '2048x' }}" alt="{{ image.alt | escape }}" />
+                                                          {% endif %}   
+                                                      </div> 
+                                                      <span>{{ block.settings.text-for-image }}</span> 
+                                                  </a>
+                                              
+                                                 <div class="viewallcoll">
+                                                    <a href="{{ block.settings.url_all }}"> <span>{{ block.settings.text-of-viewAll }}</span> </a>
+                                                  </div> 
+                                                {% else %}
+                                                  {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
+                                                {% endif %}               
+                                             </div> 
+                                       {% endif %} 
+                                     {% endfor %} 
+                                    </div> 
+                                  </div>
+                                 {% endunless %}
+                               </div>  {% endcomment %}
+                           
+                         {% endfor %}
+                      </div>
+                   </div>
+                {%- endif -%}
+             </li>
+          {% endfor %}   
+       </div>
+    {% comment %}
+       <div class="container" style="display: none;">
+          <li class="collections  level-top menu-dropdown megamenu-dropdow">
+             <a href="javascript:void(0)" class="collections cstm_menu">
+             <span>Gift guide</span>
+             <i class="cs-font clever-icon-down"></i></a>
+             <div class="dropdown-subs ">
+                <div class="dropdown-menu-inner container">
+                   <div class=" nav-links row  sub-menu-lv2 ">
+                      <div class="widget-inner col-lg-3 ">
+                         <a href="/collections/gifts-for-her" class="menu-title"> <span>Gifts for Her</span> </a>
+                         <a href="/collections/gifts-for-her"> <img class="" src="https://cdn.shopify.com/s/files/1/0418/3723/2292/files/GiftsforHer.webp_2048x_4f9e6e31-01de-473b-8486-1dbeab6b9dd4.jpg?v=1615367030" alt=""> </a>
+                      </div>
+                      <div class="widget-inner col-lg-3 ">
+                         <a href="/collections/gifts-for-him" class="menu-title"> <span>Gifts for Him</span> </a>
+                         <a href="/collections/gifts-for-him"> <img class="" src="https://cdn.shopify.com/s/files/1/0418/3723/2292/files/mega-giftsforhim_2048x_b7248b81-3faf-4eff-bf11-ed6564629512.jpg?v=1615367180" alt=""> </a>
+                      </div>
+                      <div class="widget-inner col-lg-3 ">
+                         <a href="https://jadetrau.com/collections/personalized-gifts" class="menu-title"> <span>Personalized Gifts</span> </a>
+                         <a href="https://jadetrau.com/collections/personalized-gifts"> <img class="" src="https://cdn.shopify.com/s/files/1/0418/3723/2292/files/personalized.webp_2048x_4525192d-f548-44aa-aa51-dd81af8b3e8a.jpg?v=1615367264" alt=""> </a>
+                      </div>
+                      <div class="widget-inner col-lg-3 ">
+                         <a href="https://jadetrau.com/collections/under-2-500" class="menu-title"> <span>Under $2,500</span> </a>
+                         <a href="https://jadetrau.com/collections/under-2-500"> <img class="" src="https://cdn.shopify.com/s/files/1/0418/3723/2292/files/Best_Sellers.webp_2048x_4c6a6903-0199-4d5f-8919-9fa135b7cc37.jpg?v=1615367343" alt=""> </a>
+                      </div>
+                      <div class="widget-inner col-lg-3 ">
+                         <a href="https://jadetrau.com/collections/under-1-500" class="menu-title"> <span>Under $1,500</span> </a>
+                         <a href="https://jadetrau.com/collections/under-1-500"> <img class="" src="https://cdn.shopify.com/s/files/1/0418/3723/2292/files/ezgif.com-gif-maker_1.jpg?v=1615367461" alt=""> </a>
+                      </div>
+                   </div>
+                </div>
+             </div>
+          </li>
+       </div>
+       <div class="container" style="display: none;">
+          <li class="story  level-top menu-dropdown megamenu-dropdow">
+             <a href="javascript:void(0)" class="story cstm_menu">
+             <span>story</span>
+             <i class="cs-font clever-icon-down"></i></a>
+             <div class="dropdown-subs ">
+                <div class="dropdown-menu-inner container">
+                   <div class=" nav-links row  sub-menu-lv2 ">
+                      <div class="widget-inner col-lg-4 ">
+                         <a href="/pages/about" class="menu-title">
+                         <span>About</span>
+                         </a>
+                         <a href="/pages/about">
+                         <img class="" src="https://cdn.shopify.com/s/files/1/0418/3723/2292/files/Abuout-2s_2048x_89e06b58-e5c0-4d94-83e9-354c0ab1e2d6.jpg?v=1615442444" alt="">
+                         </a>
+                      </div>
+                      <div class="widget-inner col-lg-4 ">
+                         <a href="/pages/our-materials" class="menu-title">
+                         <span>Our Materials</span>
+                         </a>
+                         <a href="/pages/our-materials">
+                         <img class="" src="https://cdn.shopify.com/s/files/1/0418/3723/2292/files/material.jpg?v=1615442495" alt="">
+                         </a>
+                      </div>
+                     
+                      <div class="widget-inner col-lg-4 ">
+                         <a href="/pages/press" class="menu-title">
+                         <span>Press</span>
+                         </a>
+                         <a href="/pages/press">
+                         <img class="" src="//cdn.shopify.com/s/files/1/0418/3723/2292/files/story-press_2048x.jpg?v=1598739722" alt="">
+                         </a>
+                      </div>
+                      <div class="widget-inner col-lg-4 ">
+                         <a href="/pages/lookbooks" class="menu-title">
+                         <span>Lookbooks</span>
+                         </a>
+                         <a href="/pages/lookbooks">
+                         <img class="" src="https://cdn.shopify.com/s/files/1/0418/3723/2292/files/look.jpg?v=1615442550" alt="">
+                         </a>
+                      </div>
+                      <div class="widget-inner col-lg-4 ">
+                         <a href="/pages/events" class="menu-title">
+                         <span>Events</span>
+                         </a>
+                         <a href="/pages/events">
+                         <img class="" src="https://cdn.shopify.com/s/files/1/0418/3723/2292/files/event.jpg?v=1615442550" alt="">
+                         </a>
+                      </div>
+                   </div>
+                </div>
+             </div>
+          </li>
+       </div>
+       <div class="container" style="display: none;">
+          <li class="concierge  level-top menu-dropdown megamenu-dropdow">
+             <a href="javascript:void(0)" class="concierge cstm_menu">
+             <span>Bespoke</span>
+             <i class="cs-font clever-icon-down"></i></a>
+             <div class="dropdown-subs ">
+                <div class="dropdown-menu-inner container">
+                   <div class=" nav-links row  sub-menu-lv2 ">
+                      <div class="widget-inner col-lg-3 ">
+                         <a href="/pages/appointment" class="menu-title">
+                         <span>Appointment</span>
+                         </a>
+                      </div>
+                      <div class="widget-inner col-lg-3 ">
+                         <a href="/pages/engraving" class="menu-title">
+                         <span>Engraving</span>
+                         </a>
+                      </div>
+                      <div class="widget-inner col-lg-3 ">
+                         <a href="/pages/restyling" class="menu-title">
+                         <span>Restyling</span>
+                         </a>
+                      </div>
+                      <div class="widget-inner col-lg-3 ">
+                         <a href="/pages/sizing-guide" class="menu-title">
+                         <span>Size Guide</span>
+                         </a>
+                      </div>
+                   </div>
+                </div>
+             </div>
+          </li>
+       </div>
+      <li>
+        <ul>
+           <div class="container1" style = "background-color:#EFEFEF;; height:180px; width:100%">
+              <div class="account--sse container">
+                 <div class="myaccount">
+                   <div class = "hear">
+                     <div class ="haad">
+                         <div class ="ran">
+                           {% comment %}<img src="//cdn.shopify.com/s/files/1/0418/3723/2292/files/heart-vector.png?v=1673035189">{% endcomment %}
+                           <img src="//cdn.shopify.com/s/files/1/0418/3723/2292/files/make-an-appointment-21-32.png?v=1700667230">
+                         </div>
+                         {% comment %}<div class ="uu" style="letter-spacing:0.1em;" >{% include 'iwish_v2' with 'iwishmoblink' %} </div>{% endcomment %}
+                         <div class ="uu" style="letter-spacing:0.1em;" ><a href="/pages/appointment">APPOINTMENT</a></div>
+                     </div> 
+                     
+                     <div class ="haad" style="display:none;">
+                         <div class ="ran"><img src="//cdn.shopify.com/s/files/1/0418/3723/2292/files/location-vector.png?v=1673035189"></div>
+                         <div class ="uu" style="letter-spacing:0.1em;" ><a href="/pages/visit-us">VISIT US</a></div>
+                     </div>
+                   </div>
+  
+                 </div>
+             </div>
+           </div>
+        </ul>
+      </li>
+      {% endcomment %}
+    </ul> 
+  </div>
+      
+ 

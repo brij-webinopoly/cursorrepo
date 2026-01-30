@@ -1,0 +1,164 @@
+li.level-top.menu-dropdown.megamenu-dropdow:hover > a span {
+  font-weight: bold !important;
+}
+ 
+
+
+
+.viewallcoll span:after {
+    left: 40px;
+    right: 0;
+    bottom: 0;
+    background: #000;
+    position: absolute;
+    content: "" !important;
+    height: 1px;
+    transform: scaleX(0) !important;
+    will-change: transform;
+    transition: transform .25s cubic-bezier(.215,.61,.355,1);
+    width: 120px;
+}
+
+.viewallcoll span:hover:after {
+    transform: scaleX(1) !important;
+}
+
+.header.header-center.full-width.is-ticky a.lion_a, .default-header .header.header-center.full-width.is-ticky a.lion_a{
+    color: black !important;
+}
+.template-index .header-absolute:hover a.lion_a, .default-header a.lion_a {
+    color: black !important;
+}
+.col-sm-3.col-6.mm-image span {
+    text-transform: capitalize !important;
+}
+ 
+.col-sm-3.col-6.mm-image a:hover > span {
+    font-weight: 500 !important;
+    border-bottom: none !important;
+    text-decoration: underline;
+    text-transform: capitalize !important;
+}
+ 
+ 
+@media only screen and (min-width: 767px) {
+    body .header .header-inner .menu-main-home .sub-menu-lv2 .menu-title.megamenu.active {
+        font-weight: 600 !important;
+    }
+    body .header .header-inner .menu-main-home .site-nav > li.level-top:hover > a.navigable span {
+        font-weight: 600 !important;
+        text-transform: uppercase;
+    }
+    .col-sm-3.col-6.mm-image.collections.\33 2 {
+        padding-top: 15px !important;
+    }
+    .col-sm-3.col-6.mm-image.collections.\33 3,
+    .col-sm-3.col-6.mm-image.collections.\33 4,
+    .col-sm-3.col-6.mm-image.collections.\33 5,
+    .col-sm-3.col-6.mm-image.collections.\33 6 {
+        padding-top: 15px !important;
+    } 
+
+    body .site-nav li .dropdown-subs li a {
+        padding: 5px 0 !important;
+    }
+
+    .dropdown-subs .dropdown-menu-inner .sub-menu-lv2 .col-lg-3 {
+        -webkit-box-flex: 0;
+        -ms-flex: 0 0 20%;
+        flex: 0 0 20%;
+        max-width: 20%;
+    }
+
+    .dropdown-subs .dropdown-menu-inner a.menu-title {
+        margin-bottom: 15px;
+    }
+    .menu-top .menu-action .megamenu li.level-top:nth-child(2) .dropdown-subs .dropdown-menu-inner .sub-menu-lv2 .col-lg-3:nth-child(4) {
+        -webkit-box-flex: 0;
+        -ms-flex: 0 0 15%;
+        flex: 0 0 15%;
+        max-width: 15%;
+    }
+    .dropdown-subs .dropdown-menu-inner .sub-menu-lv2 .col-lg-3:nth-child(4) .col-lg .widget-inner li:nth-child(6) a {
+        font-size: 15px !important;
+        color: #ffffff !important;
+        line-height: 22px !important;
+        text-transform: uppercase !important;
+        letter-spacing: 0px !important;
+        font-weight: 400 !important;
+        margin-top: 20px;
+        margin-bottom: 15px;
+        padding: 0 !important;
+    }
+
+    .menu-top .menu-action .megamenu li.level-top:nth-child(2) .dropdown-subs .dropdown-menu-inner .sub-menu-lv2 .col-lg-3:nth-child(5) > a {
+        padding-top: 0;
+    }
+}
+ 
+
+body .header .header-inner .menu-main-home .site-nav > li.level-top:hover > a {
+    text-decoration: none !important;
+}
+
+body .header .header-inner .menu-main-home .site-nav > li > a i.cs-font {
+    display: none;
+}
+
+.site-nav li .dropdown-subs li a {
+    font-weight: 300 !important;
+}
+body .template-index .header-absolute #header-content .header-inner .site-nav .level-top > a:hover {
+    text-decoration: none !important;
+}
+body.template-index .header-absolute #header-content .header-inner .site-nav .level-top > a:hover {
+    text-decoration: none !important;
+}
+body.template-index .header-absolute #header-content .header-inner .site-nav .level-top > a:hover:before {
+    content: "";
+    visibility: visible;
+    transition: visibility 1s ease;
+}
+body.template-index .header-absolute #header-content .header-inner .site-nav .level-top > a:before {
+    width: 100%;
+    height: 2px;
+    background-color: #e8dede;
+    content: "";
+    position: absolute;
+    bottom: -13px;
+    visibility: hidden;
+    z-index: 9999;
+}
+.dropdown-subs .dropdown-menu-inner:before {
+    left: -30px;
+    border-top: 1px solid #d4d1d1;
+    position: absolute;
+    width: calc(100% + 60px);
+    height: 2px;
+    z-index: 999;
+    content: "";
+    top: -30px;
+} 
+
+.header.header-center.full-width .megamenu .dropdown-subs .nav-links.sub-menu-lv3 a {
+    text-transform: uppercase !important;
+}
+.header.header-center.full-width {
+    margin: 0px 0px !important;
+    /* padding-left: 36px !important;
+    padding-right: 36px !important; */
+}
+body.template-index .header-absolute #header-content .header-inner .site-nav .level-top > a:before {
+    display: none;
+}
+  
+a.navigable {
+    text-transform: uppercase; 
+    color: black;
+    text-align: center;
+}
+ 
+span.NaN.default_one {
+    font-weight: bold !important;
+    border-bottom: 3px solid black;
+} 

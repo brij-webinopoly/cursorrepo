@@ -1,0 +1,47 @@
+/* assets/product-zoom.css */
+.zoom-wrap {
+  position: relative;
+  overflow: hidden;
+  background-repeat: no-repeat;
+  background-position: 50% 50%;
+  /* keep aspect ratio feel while zoomed */
+  background-size: cover;
+  cursor: zoom-in;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.zoom-wrap img {
+  display: block;
+  width: 100%;
+  height: auto;
+  pointer-events: none; /* we handle pointer on the wrapper */
+  transition: opacity .15s ease;
+}
+
+.zoom-wrap.is-zoomed {
+  cursor: zoom-out;
+}
+
+.zoom-wrap.is-zoomed img {
+  opacity: 0;
+}
+
+/* subtle hint (optional) */
+.zoom-hint {
+  position: absolute;
+  right: .5rem;
+  bottom: .5rem;
+  font-size: 12px;
+  line-height: 1;
+  background: rgba(0,0,0,.55);
+  color: #fff;
+  padding: .35rem .5rem;
+  border-radius: .375rem;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* Disable hover zoom for very small screens if you want tap-only */
+@media (hover: none) and (pointer: coarse) {
+  .zoom-wrap { cursor: zoom-in; }
+}

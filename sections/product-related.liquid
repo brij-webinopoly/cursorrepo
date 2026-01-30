@@ -1,0 +1,72 @@
+<div class="related-w">
+  {% assign number_of_related_products = section.settings.number_of_related_products %}
+{% assign related_products_title = section.settings.related_products_title %}
+
+  {% if section.settings.display_related_products %} 
+  {% if section.settings.related_products_type == "tags" %}
+
+  {% include 'related-products-by-tags' %}
+  {% else %}
+
+  {% include 'related-products' %}
+  {% endif %}
+  {% endif %}
+</div>
+{% schema %}
+  {
+    "name": "Related Products",
+    "settings": [
+		
+    {
+      "type": "checkbox",
+      "id": "display_related_products",
+      "label": "Enable"
+    },
+    {
+      "type": "text",
+      "id": "related_products_title",
+      "label": "Title Of Related Products Block",
+      "default": "Related Products"
+    },
+    {
+      "type": "text",
+      "id": "number_of_related_products",
+      "label": "Number Of Related Products",
+      "default": "8"
+    },
+    {
+      "type": "radio",
+      "id": "related_products_type",
+      "label": "Type Of Related Products",
+      "options": [
+        {
+          "value": "tags",
+          "label": "By Tags"
+        },
+        {
+          "value": "collection",
+          "label": "By Collection"
+        }
+      ],
+      "default": "collection"
+    },
+    {
+      "type": "text",
+      "id": "dicover_more_txt",
+      "label": "Button Label",
+      "default": "Discover More"
+    },
+    {
+      "type": "url",
+      "id": "dicover_more_link",
+      "label": "Button Link"
+    }  
+   ]
+ }
+{% endschema %}
+
+{% stylesheet %}
+{% endstylesheet %}
+
+{% javascript %}
+{% endjavascript %}

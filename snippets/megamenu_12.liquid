@@ -1,0 +1,250 @@
+<!----megamenu_12.liquid----------->
+{{ 'megamenu_12.css' | asset_url | stylesheet_tag }}
+ 
+<div class="dropdown-subs ">
+  <div class="dropdown-menu-inner container">
+    {% assign columns_left = null %}
+    {% assign columns_right = null %}
+    {% include 'megamenu-content' %}
+    {% if megamenu.second_level_column != true %}
+
+
+             <div class="second-menu 12line_megamenu_12 {% if link.levels > 0 %} nav-links row {% endif %} sub-menu-lv2 {% if megamenu.second_level_column %}  level-colum {% endif %}">
+        {{ columns_left }}
+        {% if link.levels > 0 %}
+          {% for sub_link in link.links %}
+            
+            <div class="widget-inner{% if sub_link.levels > 0 %} {% endif %} col-lg-{{ megamenu.grid }} ">
+              {% include 'menu-labels' with link: link sub_link: sub_link %}
+               <span class="menu-title megamenu megamenu-tab" onmouseover="openTab12('{{ sub_link.title |downcase|handle }}',event)" onmouseout="closeTab12('{{ sub_link.title |downcase|handle }}',event)">{{ sub_link.title }}</span>
+            
+            
+       
+              {% if sub_link.levels > 0 %}
+                <div class="third-menu nav-links sub-menu-lv3">
+                  <ul class="">
+                    {% assign sub_sub_links_html = null %}
+                    {% assign links_html = null %}
+                    {% for sub_sub_link in sub_link.links %}
+                      {% capture links_html %}
+                        {% include 'menu-labels' with link: link sub_link: sub_link sub_sub_link: sub_sub_link %}
+                        <li class="">
+                          <a href="{{ sub_sub_link.url }}" class="">
+                            <span>{{ sub_sub_link.title }}</span>
+                            {{ labels }}
+                          </a>
+                        </li>
+                      {% endcapture %}
+                      {% assign sub_sub_links_html = sub_sub_links_html | append: links_html %}
+                      {% assign index_modulo = forloop.index | modulo: megamenu.second_level_column_size %}
+                      {% if forloop.last or index_modulo == 0 %}
+                        <div class="col-lg">
+                          <div class="widget-inner">
+                            {{ sub_sub_links_html }}
+                          </div>
+                        </div>
+                        {% assign sub_sub_links_html = null %}
+                      {% endif %}
+                    {% endfor %}
+                  </ul>
+                </div>
+              {% endif %}
+            </div>
+          {% endfor %}
+          <div class="row">
+          {% for block in section.blocks %}
+            {% if forloop.index > 26 %}
+               {% if block.type == 'megamenu_title_image' %}
+                  <div class="col-sm-3 col-6 mm-image12 {{  block.settings.for_item }} mega_menu12_discover{{ forloop.index }}" style="display:block;">
+                   
+                  {% if block.settings.image != blank %}
+                
+                      <a  href="{{ block.settings.url | default: sub_link.url }}"> 
+                    <div class="reveal">
+                        <img class="mm" src="{{ block.settings.image | img_url: '2048x'  }}" alt="{{ image.alt | escape }}" />
+             
+                     <img class="hidden" src="{{ block.settings.image_2 | img_url: '2048x' }}" alt="{{ image.alt | escape }}" />
+                    </div> 
+                    </a>
+                      <a href="{{ block.settings.url | default: sub_link.url }}"> <span>{{ block.settings.text-for-image }}</span> </a>
+                  
+                     <div class="viewallcoll">
+                  <a href="{{ block.settings.url_all }}"> <span>{{ block.settings.text-of-viewAll }}</span> </a>
+                      </div>
+                   
+                
+                    {% else %}
+                      {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
+                    {% endif %}
+                 </div>
+          
+             {% endif %}
+                 {% endif %}
+             {% endfor %}
+           
+         
+          
+
+          </div>
+           
+        {% endif %}
+        {{ columns_right }}
+      </div>
+     
+ {% comment %}
+      <div class="second-menu {% if link.levels > 0 %} nav-links row {% endif %} sub-menu-lv2 {% if megamenu.second_level_column %}  level-colum {% endif %}">
+        {{ columns_left }}
+        {% if link.levels > 0 %}
+          {% for sub_link in link.links %}
+            <div class="widget-inner{% if sub_link.levels > 0 %} {% endif %} col-lg-{{ megamenu.grid }} ">
+              {% include 'menu-labels' with link: link sub_link: sub_link %}
+              <a href="{{ sub_link.url }}" class="menu-title {{ sub_link.title }}">
+                <span>{{ sub_link.title }} </span>
+                {{ labels }}{% if sub_link.levels > 0 %} <i class="cs-font clever-icon-arrow-right-2"></i>{% endif %}
+              </a>
+            
+              {% for block in section.blocks %}
+                <div class="col-sm-3 col-6">
+                {% if block.type == 'megamenu_title_image' %}
+                  {% assign for_item_array = block.settings.for_item | split: '+' %}
+                  {% assign for_item_link_handle = for_item_array[0] | handle %}
+                  {% assign for_item_sub_link_handle = for_item_array[1] | handle %}
+                  {% if link.handle == for_item_link_handle and sub_link.handle == for_item_sub_link_handle %}
+                    {% if block.settings.image != blank %}
+                      <a href="{{ block.settings.url | default: sub_link.url }}"> 
+                        <img class="mm" src="{{ block.settings.image | img_url: '2048x'  }}" alt="{{ image.alt | escape }}" />
+                      </a>
+                      <a href="{{ block.settings.url | default: sub_link.url }}"> <h5>{{ block.settings.text-for-image }}</h5> </a>
+                    {% else %}
+                      {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
+                    {% endif %}
+                  {% endif %}
+                {% endif %}
+                </div>
+              {% endfor %}
+       
+              {% if sub_link.levels > 0 %}
+                <div class="third-menu nav-links sub-menu-lv3">
+                  <ul class="">
+                    {% assign sub_sub_links_html = null %}
+                    {% assign links_html = null %}
+                    {% for sub_sub_link in sub_link.links %}
+                      {% capture links_html %}
+                        {% include 'menu-labels' with link: link sub_link: sub_link sub_sub_link: sub_sub_link %}
+                        <li class="">
+                          <a href="{{ sub_sub_link.url }}" class="">
+                            <span>{{ sub_sub_link.title }}</span>
+                            {{ labels }}
+                          </a>
+                        </li>
+                      {% endcapture %}
+                      {% assign sub_sub_links_html = sub_sub_links_html | append: links_html %}
+                      {% assign index_modulo = forloop.index | modulo: megamenu.second_level_column_size %}
+                      {% if forloop.last or index_modulo == 0 %}
+                        <div class="col-lg">
+                          <div class="widget-inner">
+                            {{ sub_sub_links_html }}
+                          </div>
+                        </div>
+                        {% assign sub_sub_links_html = null %}
+                      {% endif %}
+                    {% endfor %}
+                  </ul>
+                </div>
+              {% endif %}
+            </div>
+          {% endfor %}
+        {% endif %}
+        {{ columns_right }}
+      </div>
+{% endcomment  %}
+    {% else %}
+      <div class="row nav-links {% if megamenu.second_level_column %}  level-colum {% endif %}">
+
+        {{ columns_left }}
+        {% if link.levels > 0 %}
+
+        {% assign sub_links_html = null %}
+        {% for sub_link in link.links %}
+        {% capture links_html %}
+        {% include 'menu-labels' with link: link sub_link: sub_link %}
+        <div class="widget-inner {% if sub_link.levels > 0 %} {% endif %}">
+          <a href="{{ sub_link.url }}" class="">
+            <span>{{ sub_link.title }}</span>
+            {{ labels }}{% if sub_link.levels > 0 %} <i class="cs-font clever-icon-arrow-right-2"></i>{% endif %}</a>
+          {% if sub_link.levels > 0 %}
+          <div class="nav-links">
+            <ul>
+              {% for sub_sub_link in sub_link.links %}
+              {% include 'menu-labels' with link: link sub_link: sub_link sub_sub_link: sub_sub_link %}
+              <li><a href="{{ sub_sub_link.url }}" class="">{{ sub_sub_link.title }}<span>{{ sub_sub_link.title }}</span>{{ labels }}</a></li>
+              {% endfor %}
+            </ul>
+          </div>
+          {% endif %}
+        </div>
+        {% endcapture %}
+        {% assign sub_links_html = sub_links_html | append: links_html %}
+        {% assign index_modulo = forloop.index | modulo: megamenu.second_level_column_size %}
+        {% if forloop.last or index_modulo == 0 %}
+        <div class="col-lg-{{ megamenu.grid }}">
+          {{ sub_links_html }}
+        </div>
+        {% assign sub_links_html = null %}
+        {% endif %}
+        {% endfor %}
+        {% endif %}
+        {{ columns_right }}
+      </div>
+    {% endif %}
+  </div>
+</div>
+
+<!--  <script>
+  
+function openTab12(e,evt) {
+  var i;
+  var x = document.getElementsByClassName("mm-image12");
+  for (i = 0; i < x.length; i++) {
+    x[i].style.display = "none";  
+    console.log( "hide" + e);
+  }
+  var y = document.getElementsByClassName(e);
+  for (j = 0; j < y.length; j++) {
+    y[j].style.display = "block"; 
+    console.log( "show");
+  }
+  
+  evt.currentTarget.className += " active ";
+/*      currentTarget.classList.add('active'); */
+    evt.currentTarget.style.borderBottom = "3px solid black";
+   console.log( y);
+   console.log( x);
+}
+ openTab12("collection");
+
+</script>
+<script>
+  
+function closeTab12(e,evt) {
+  var i;
+  var x = document.getElementsByClassName("mm-image12");
+  for (i = 0; i < x.length; i++) {
+    x[i].style.display = "none";  
+    console.log( "hide" + e);
+  }
+  var y = document.getElementsByClassName(e);
+  for (j = 0; j < y.length; j++) {
+    y[j].style.display = "block"; 
+    console.log( "show");
+  }
+  
+  evt.currentTarget.className -= " active ";
+   
+    evt.currentTarget.style.borderBottom = "";
+   console.log( y);
+   console.log( x);
+}
+ openTab12("collection");
+
+</script>  -->

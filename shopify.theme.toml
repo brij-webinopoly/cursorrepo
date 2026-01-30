@@ -1,0 +1,5 @@
+[environments.dev]
+theme = "158264295645"
+store = "jade-trau-dev"
+path = "./"
+allow-live = true

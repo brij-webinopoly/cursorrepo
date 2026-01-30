@@ -1,0 +1,228 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "pf-577e9185": {
+      "type": "pf-577e9185",
+      "settings": {}
+    },
+    "57bdf405-2f9c-4d1d-8ab0-fc39985cfa03": {
+      "type": "our-gallery-custom",
+      "blocks": {
+        "f3758a7d-91f1-4fd4-a50c-f9fe7a927e94": {
+          "type": "image",
+          "settings": {
+            "gallery_image": "shopify://shop_images/EmeraldCarinaPendant-2.jpg",
+            "gallery_text": "<p><strong>Emerald Carina Pendant</strong></p><p></p><p>18-karat gold cluster pendant with 3 fancy shaped diamonds, one of which is a emerald pear-shaped diamond</p>"
+          }
+        },
+        "bf138714-c04b-4326-9d00-7259d902d135": {
+          "type": "image",
+          "settings": {
+            "gallery_image": "shopify://shop_images/YellowMedallion.jpg",
+            "gallery_text": "<p><strong>Custom Yellow Radiant Medallion</strong></p><p></p><p></p>"
+          }
+        },
+        "ce6496aa-4831-45ec-ae63-0bf25aa33544": {
+          "type": "image",
+          "settings": {
+            "gallery_image": "shopify://shop_images/PinkBaguetteKeyCharm_-_BehindTheScene.jpg",
+            "gallery_text": "<p><strong>Custom Gold Ring with initials and garnet inlay</strong></p><p></p><p>Gorgeous 14k gold ring with the customer’s last name initial embossed with an inlaid 12k circle-cut garnet gemstone</p>"
+          }
+        },
+        "4e650488-017d-468d-914d-2a37a19e3f8f": {
+          "type": "image",
+          "settings": {
+            "gallery_image": "shopify://shop_images/EmSmallPenelopeNecklacce.jpg",
+            "gallery_text": "<p><strong>Custom Gold Ring with initials and garnet inlay</strong></p><p></p><p>Gorgeous 14k gold ring with the customer’s last name initial embossed with an inlaid 12k circle-cut garnet gemstone</p>"
+          }
+        },
+        "40648c4e-609d-4b2c-a4e2-075868e7de4a": {
+          "type": "image",
+          "settings": {
+            "gallery_image": "shopify://shop_images/13_faf1f1ce-4cb8-4ba1-88b2-dd052f6aac79.jpg",
+            "gallery_text": "<p><strong>Custom Gold Ring with initials and garnet inlay</strong></p><p></p><p>Gorgeous 14k gold ring with the customer’s last name initial embossed with an inlaid 12k circle-cut garnet gemstone</p>"
+          }
+        },
+        "18ba980f-746c-4948-b54a-11dc76d57f29": {
+          "type": "image",
+          "settings": {
+            "gallery_image": "shopify://shop_images/EmeraldPiaNecklace.jpg",
+            "gallery_text": "<p><strong>Custom Gold Ring with initials and garnet inlay</strong></p><p></p><p>Gorgeous 14k gold ring with the customer’s last name initial embossed with an inlaid 12k circle-cut garnet gemstone</p>"
+          }
+        },
+        "13b708bb-1bd3-46c2-b4e2-181acf1ba796": {
+          "type": "image",
+          "settings": {
+            "gallery_image": "shopify://shop_images/02_df8fcf7c-d272-4249-8e34-c8339d206c6b.jpg",
+            "gallery_text": "<p><strong>Custom Gold Ring with initials and garnet inlay</strong></p><p></p><p>Gorgeous 14k gold ring with the customer’s last name initial embossed with an inlaid 12k circle-cut garnet gemstone</p>"
+          }
+        },
+        "941f1341-27ba-42fb-a647-b182ecddcac6": {
+          "type": "image",
+          "settings": {
+            "gallery_image": "shopify://shop_images/AlchemyMedallionHeart.jpg",
+            "gallery_text": "<p><strong>Custom Gold Ring with initials and garnet inlay</strong></p><p></p><p>Gorgeous 14k gold ring with the customer’s last name initial embossed with an inlaid 12k circle-cut garnet gemstone</p>"
+          }
+        },
+        "e4541e75-a483-403c-82c9-c660970aaee0": {
+          "type": "image",
+          "settings": {
+            "gallery_image": "shopify://shop_images/Untitled-3.jpg",
+            "gallery_text": ""
+          }
+        },
+        "96e84718-cae5-4e31-a65a-4e502b2a4e90": {
+          "type": "image",
+          "settings": {
+            "gallery_image": "shopify://shop_images/JT_02.jpg",
+            "gallery_text": ""
+          }
+        },
+        "1d9fd471-3723-4fd3-becc-61fbd7742654": {
+          "type": "image",
+          "settings": {
+            "gallery_image": "shopify://shop_images/SMPenelopeFancy.jpg",
+            "gallery_text": ""
+          }
+        },
+        "d18c16f2-4b71-4161-a0b2-474b731e3e4f": {
+          "type": "image",
+          "settings": {
+            "gallery_image": "shopify://shop_images/29_YG.jpg",
+            "gallery_text": ""
+          }
+        },
+        "ee725d63-0929-4345-b904-45c6cc59f09f": {
+          "type": "image",
+          "settings": {
+            "gallery_image": "shopify://shop_images/29_B.jpg",
+            "gallery_text": ""
+          }
+        },
+        "e5d6fc2a-77af-41fd-9ea6-9d2ecc8e6f5e": {
+          "type": "image",
+          "settings": {
+            "gallery_image": "shopify://shop_images/After.jpg",
+            "gallery_text": ""
+          }
+        },
+        "481a4f45-d7cf-44a0-9a30-d58e33b79393": {
+          "type": "image",
+          "settings": {
+            "gallery_image": "shopify://shop_images/07_YG.jpg",
+            "gallery_text": ""
+          }
+        },
+        "4387e4b3-71cf-4aff-a87d-1bf4245fda29": {
+          "type": "image",
+          "settings": {
+            "gallery_image": "shopify://shop_images/89472288_646727256115731_5709253578280453232_n.jpg",
+            "gallery_text": ""
+          }
+        },
+        "8862b273-24b7-4b9b-977b-a9d0ff56d68e": {
+          "type": "image",
+          "settings": {
+            "gallery_image": "shopify://shop_images/71557535_367192027517729_8083167914473592295_n.jpg",
+            "gallery_text": ""
+          }
+        },
+        "2b5a16c1-4924-4381-9337-e87299045f8a": {
+          "type": "image",
+          "settings": {
+            "gallery_image": "shopify://shop_images/JadeCustomRing.jpg",
+            "gallery_text": ""
+          }
+        },
+        "15476f06-6de9-408c-b15c-36d3239b46be": {
+          "type": "image",
+          "settings": {
+            "gallery_image": "shopify://shop_images/Emerald_Penelope_Necklace_Restyling.png",
+            "gallery_text": ""
+          }
+        },
+        "4ce90e34-aabc-4a8d-a559-55a390d1a730": {
+          "type": "image",
+          "settings": {
+            "gallery_image": "shopify://shop_images/Sapphire_Bridal_Set.jpg",
+            "gallery_text": ""
+          }
+        },
+        "ea1ad9f7-6783-48be-8d63-102ad0538bdc": {
+          "type": "image",
+          "settings": {
+            "gallery_image": "shopify://shop_images/CUSTOM_AFTER_YG.jpg",
+            "gallery_text": ""
+          }
+        },
+        "95cfac27-4b9a-4410-8f49-1cfa64521278": {
+          "type": "image",
+          "settings": {
+            "gallery_image": "shopify://shop_images/82437831_108278494164715_6587323854164674848_n.jpg",
+            "gallery_text": ""
+          }
+        },
+        "4149c829-8b8f-41f7-a114-7df459d9032c": {
+          "type": "image",
+          "settings": {
+            "gallery_image": "shopify://shop_images/JT4262N.jpg",
+            "gallery_text": ""
+          }
+        },
+        "2f170156-9e30-42b8-acbf-b65892e7fc4c": {
+          "type": "image",
+          "settings": {
+            "gallery_image": "shopify://shop_images/116135228_159918395662317_6647997549440250048_n.jpg",
+            "gallery_text": ""
+          }
+        }
+      },
+      "block_order": [
+        "f3758a7d-91f1-4fd4-a50c-f9fe7a927e94",
+        "bf138714-c04b-4326-9d00-7259d902d135",
+        "ce6496aa-4831-45ec-ae63-0bf25aa33544",
+        "4e650488-017d-468d-914d-2a37a19e3f8f",
+        "40648c4e-609d-4b2c-a4e2-075868e7de4a",
+        "18ba980f-746c-4948-b54a-11dc76d57f29",
+        "13b708bb-1bd3-46c2-b4e2-181acf1ba796",
+        "941f1341-27ba-42fb-a647-b182ecddcac6",
+        "e4541e75-a483-403c-82c9-c660970aaee0",
+        "96e84718-cae5-4e31-a65a-4e502b2a4e90",
+        "1d9fd471-3723-4fd3-becc-61fbd7742654",
+        "d18c16f2-4b71-4161-a0b2-474b731e3e4f",
+        "ee725d63-0929-4345-b904-45c6cc59f09f",
+        "e5d6fc2a-77af-41fd-9ea6-9d2ecc8e6f5e",
+        "481a4f45-d7cf-44a0-9a30-d58e33b79393",
+        "4387e4b3-71cf-4aff-a87d-1bf4245fda29",
+        "8862b273-24b7-4b9b-977b-a9d0ff56d68e",
+        "2b5a16c1-4924-4381-9337-e87299045f8a",
+        "15476f06-6de9-408c-b15c-36d3239b46be",
+        "4ce90e34-aabc-4a8d-a559-55a390d1a730",
+        "ea1ad9f7-6783-48be-8d63-102ad0538bdc",
+        "95cfac27-4b9a-4410-8f49-1cfa64521278",
+        "4149c829-8b8f-41f7-a114-7df459d9032c",
+        "2f170156-9e30-42b8-acbf-b65892e7fc4c"
+      ],
+      "settings": {}
+    },
+    "217650cf-3561-4750-800e-300aba06c5a7": {
+      "type": "pagefly-section",
+      "settings": {
+        "section_id": "pf-f63ee822"
+      }
+    }
+  },
+  "order": [
+    "pf-577e9185",
+    "57bdf405-2f9c-4d1d-8ab0-fc39985cfa03",
+    "217650cf-3561-4750-800e-300aba06c5a7"
+  ]
+}
