@@ -7,30 +7,25 @@
   <!--[if IE 9 ]><html class="ie9 no-js"> <![endif]-->
   <!--[if (gt IE 9)|!(IE)]><!--> <html class="no-js"> <!--<![endif]-->
   <head>
-    <link rel="stylesheet" href="https://obscure-escarpment-2240.herokuapp.com/stylesheets/bcpo-front.css">
+    <link rel="preconnect" href="https://use.typekit.net" crossorigin>
+    <link rel="preconnect" href="https://cdn.shopify.com" crossorigin>
+    <link rel="stylesheet" href="https://obscure-escarpment-2240.herokuapp.com/stylesheets/bcpo-front.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://obscure-escarpment-2240.herokuapp.com/stylesheets/bcpo-front.css"></noscript>
     <script>var bcpo_product={{ product | json }}; {% if product.metafields.bcpo.bcpo_data %}var bcpo_data={{ product.metafields.bcpo.bcpo_data }};{% endif %} {% if shop.metafields.bcpo.bcpo_settings %}var bcpo_settings={{ shop.metafields.bcpo.bcpo_settings }};{% endif %}var inventory_quantity = [];{% for v in product.variants %}inventory_quantity.push({{v.inventory_quantity}});{% endfor %}if(bcpo_product) { for (var i = 0; i < bcpo_product.variants.length; i += 1) { bcpo_product.variants[i].inventory_quantity = inventory_quantity[i]; }}window.bcpo = window.bcpo || {}; bcpo.cart = {{cart | json}}; bcpo.ogFormData = FormData;</script>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-619829409"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'AW-619829409');
-</script>
-    <!-- Basic page needs ================================================== -->
-    <meta charset="utf-8">
-    <meta name="google-site-verification" content="oqIybKp_5B5nZW8fsYsqJIIXERBm88hy0rdLgqhGd1E" />
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <!-- Google tag (gtag.js) -->
+<!-- Google tag (gtag.js) - consolidated -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-D9EFMX9ZRZ"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
+  gtag('config', 'AW-619829409');
   gtag('config', 'G-D9EFMX9ZRZ');
+  gtag('config', 'G-YBNSC4GHK9');
 </script>
+    <!-- Basic page needs ================================================== -->
+    <meta charset="utf-8">
+    <meta name="google-site-verification" content="oqIybKp_5B5nZW8fsYsqJIIXERBm88hy0rdLgqhGd1E" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <!-- Title and description ================================================== -->
     <title>
       {{ page_title }}{% if current_tags %} &ndash; tagged "{{ current_tags | join: ', ' }}"{% endif %}{% if current_page != 1 %} &ndash; Page {{ current_page }}{% endif %}{% unless page_title contains shop.name %} &ndash; {{ shop.name }}{% endunless %}
@@ -44,8 +39,10 @@
 
     <!-- Helpers ================================================== -->
     <link rel="canonical" href="{{ canonical_url }}">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
     {% include 'meta-social' %}
+    {% if template.name == 'product' and product.featured_image %}
+    <link rel="preload" as="image" href="{{ product.featured_image | img_url: '800x' }}" imagesrcset="{{ product.featured_image | img_url: '400x' }} 400w, {{ product.featured_image | img_url: '800x' }} 800w" imagesizes="50vw">
+    {% endif %}
     <!-- Favicon -->
     {% if settings.favicon != blank %}
     <link rel="shortcut icon" href="{{ settings.favicon | img_url: '32x32' }}" type="image/png">
@@ -72,6 +69,7 @@
     {{ 'fullpage.css' | asset_url | stylesheet_tag:preload:true }}
     {% endif %}
     <!-- Theme base and media queries -->
+    <link rel="preload" href="{{ 'styles.css' | asset_url }}" as="style">
     {{ 'theme_exention.css' | asset_url | stylesheet_tag:preload:true }}
     {{ 'fonts.css' | asset_url | stylesheet_tag:preload:true }} 
     {{ 'styles.css' | asset_url | stylesheet_tag:preload:true }} 
@@ -82,6 +80,10 @@
     {% if settings.display_csseditor %}
     {{ 'bannereditor.css' | asset_url | stylesheet_tag:preload:true }}
     {% endif %}
+    {{ 'template-overrides.css' | asset_url | stylesheet_tag }}
+    {% if template.name == 'product' %}
+    {{ 'product-pdp.css' | asset_url | stylesheet_tag }}
+    {% endif %}
     <!-- Scripts -->
     {% include 'head_scripts' %}
     <script src="{{ 'skrollr.js' | asset_url }}" defer></script>
@@ -90,7 +92,10 @@
     <script src="{{ 'threesixty.min.js' | asset_url }}" defer></script>
     <!-- Header hook for plugins ================================================== -->
 
-    <script async type="text/javascript" src="//static.klaviyo.com/onsite/js/klaviyo.js?company_id=L5rTxn"></script> 
+    {% comment %} Klaviyo: load on main storefront only (exclude cart/checkout for speed) {% endcomment %}
+    {% unless template.name == 'cart' or template.name == 'search' %}
+    <script async type="text/javascript" src="//static.klaviyo.com/onsite/js/klaviyo.js?company_id=L5rTxn"></script>
+    {% endunless %}
 
     {% include 'meteor-menu', load: 'head' %}
     {{ content_for_header }}
@@ -107,391 +112,10 @@
     {% comment %}
     If you store has customers disabled, you can remove the following JS file
     {% endcomment %}
-  {% if product.tags contains 'Personal_gift' %} 
-    <style>
-.modal{
- position: fixed !important;
-    z-index: 1000000 !important;
-    padding-top: 100px !important;
-    left: 0 !important;
-    top: 0 !important;
-    width: 100% !important;
-    height: 100% !important;
-    overflow: auto !important;
-  background-color: rgba(0,0,0,0.4) !important;
-  max-width:100% !important;
-}
-
-      
-    </style>
-    {% endif %}
-    {% if template != 'index' and page.metafields.custom.transparent_header != true %}
-      <style>
-        li.level-top.menu-dropdown.megamenu-dropdow.bridal span,  li.level-top.menu-dropdown.bridal span{
-        color:black !Important;    
-    }
-      </style>
-    {% endif %}
-     {% if template contains 'index' %}
-        <style>
-         
-          @media only screen and (max-width: 751px) {
-              /*         #header-mobile {
-                    margin-top:30px;
-                  } */
-              i.cs-font.clever-icon-cart-1 {
-                  color: white !important;
-              }
-          }
-          a.navigable span {
-              height: 39px !important;
-              color: white;
-          }
-          body {
-              background-color: #efefef !important;
-              /* font-family: sofia-pro !important; */
-              /*font-family: 'Johnston ITC Pro Medium' !important; */
-          }
-          
-          .header-layout-01 .header .header-cart-container.menu i {
-              color: white !important;
-          } 
-        </style>
-     {% endif %}
-     {% if template contains 'customers' %}
-        <style>
-            .container.main_container {
-                padding-bottom: 30px;
-            }
-            .header .header-inner .menu-main-home .site-nav > li.level-top:hover > a {
-                color: #3f3e40 !important;
-            }
-            .dropdown-subs .dropdown-menu-inner a.menu-title {
-                color: #3f3e40 !important;
-            }
-            .login-page .content-login {
-                background: none !important;
-            }
-            main.main-content {
-                background: #efefef !important;
-            }
-            
-            /* .logo-sticky svg {
-                width: 220px !important;
-            } */
-            .header .header-inner .menu-main-home .site-nav > li.level-top:hover > a {
-                color: #3f3e40 !important;
-            }
-            .header-inner .site-nav {
-                border-bottom: 1px solid #3f3e40 !important;
-            }
-            .header.header-center.full-width {
-                background: #efefef !important;
-                padding-top: 15px;
-            }
-            .a {
-                fill: #3f3e40 !important;
-            }
-            a.lion_a.navigable {
-                color: #3f3e40 !important;
-            }
-            img.blackico {
-                display: block !important;
-            }
-            img.whiteico {
-                display: none !important;
-            }
-
-          </style>
-       {% endif %}
-       {% if template contains 'search' %}
-          <style>
-           .product-content h3 a:hover {
-                color: #3f3e40 !important;
-            }
-            main.main-content {
-                background: #efefef !important;
-            }
-            .search-page .page-header h2 {
-                color: #3f3e40 !important;
-            }
-            /* .logo-sticky svg {
-                width: 220px !important;
-            } */
-            .header .header-inner .menu-main-home .site-nav > li.level-top:hover > a {
-                color: #3f3e40 !important;
-            }
-            .header-inner .site-nav {
-                border-bottom: 1px solid #3f3e40 !important;
-            }
-            .header.header-center.full-width {
-                background: #fff !important;
-                padding-top: 15px;
-            }
-            .a {
-                fill: #3f3e40 !important;
-            }
-            a.lion_a.navigable {
-                color: #3f3e40 !important;
-            }
-            img.blackico {
-                display: block !important;
-            }
-            img.whiteico {
-                display: none !important;
-            }
-
-          </style>
-      {% endif %}
- {% if template contains 'collection' %}
-    <style>
-    .header-absolute.header-layout-01 {
-        background-color: #fff;
-    }
-    .header-absolute .header {
-        background-color: #fff !important;
-    }
-    .col-md-2.col-12.header_twoLi a {
-        color: rgb(121 119 124) !important;
-    }
-    .whiteico {
-        display: none;
-    }
-    img.blackico {
-        display: revert !important;
-        max-width: 88% !important;
-    }
-    
-    @media only screen and (max-width: 751px) {
-/*         #header-mobile {
-            position: relative !important;
-            background: #efefef !important;
-        } */
-        .mob_wr #search-top .clever-icon-search-4 {
-            color: #3f3e40 !important;
-        }
-        button.navbar-togggle i {
-            color: #3f3e40 !important;
-        }
-        i.cs-font.clever-icon-cart-1 {
-            color: #3f3e40 !important;
-        }
-    }
-    .a {
-        fill: #3f3e40 !important;
-    }
-    .header-layout-01 .header .header-cart-container.menu i {
-        color: #3f3e40 !important;
-    }
-    a.navigable span {
-        color: #3f3e40;
-    }
-    .header-inner .site-nav {
-        border-bottom: 1px solid #3f3e40 !important;
-    }
-    li.level-top.menu-dropdown.megamenu-dropdow.shop span {
-        color: black !important;
-    }
-    li.level-top.menu-dropdown.megamenu-dropdow.discover span {
-        color: black !important;
-    }
-    li.level-top.menu-dropdown.megamenu-dropdow.about span {
-        color: black !important;
-    }
-    li.level-top.menu-dropdown.megamenu-dropdow.custom span {
-        color: black !important;
-    }
-    
-    </style>
-{% endif %}
+  {% comment %} Template-specific styles moved to template-overrides.css (body class personal-gift-product added on product template) {% endcomment %}
 
 
-       
-{% if template.name == 'product' %}
-  
-<style>
-      .header-absolute.header-layout-01 {
-    background-color: #fff !important;
-}
-.header-absolute .header {
-    background-color: #fff !Important;
-       }
-  
-     .col-md-2.col-12.header_twoLi a {
-    color: rgb(121 119 124) !important;
-  }
-       .whiteico {
-    display: none;
-}
-      img.blackico {
-    display: revert !important;
-    max-width:88% !Important;
-}
-  a.navigable span{
-    color: rgb(0 0 0) !important;
-}
-a.navigable span:hover {
-    color: rgb(0 0 0) !important;
-}
 
-  .a {
-    fill: #000000 !important;
-}
-  .header-inner .site-nav {
-    border-bottom: 1px solid rgb(0 0 0) !important;
-    line-height: 2em;
-    width: 100%;
-    padding: 12px;
-    padding-top: 0px !important;
-}
-      li.level-top.menu-dropdown.megamenu-dropdow.shop span {
-    color:black !Important;    
-  }
-  li.level-top.menu-dropdown.megamenu-dropdow.discover span {
-    color:black !Important;    
-  }
-  li.level-top.menu-dropdown.megamenu-dropdow.about span {
-    color:black !Important;    
-  }
-  li.level-top.menu-dropdown.megamenu-dropdow.custom span {
-    color:black !Important;    
-  }
-  
- 
-</style>
-
-{% endif %}
-{% if template.name == 'page' and page.handle != 'homepage-offline1' %}
-  <style>
-    @media only screen and (max-width: 751px) {
-/*         #header-mobile {
-            margin-top: 30px;
-        }
-        .here .mob_wr #search-top .clever-icon-search-4 {
-            color: white !important;
-        }
-    
-        .header-cart .top-cart a.cartToggle i {
-            color: white !important;
-        } */
-        .a {
-            fill: #3f3e40 !important;
-        }
-    }
-    /* .logo-sticky svg {
-        width: 220px !important;
-    } */
-   
-    .header-inner .site-nav {
-        border-bottom: 1px solid #fff !important;
-        line-height: 2em;
-        width: 100%;
-        padding: 12px;
-        padding-top: 0px !important;
-    }
-    {% if page.metafields.custom.transparent_header == false %}
-
-      .header-inner .site-nav {
-        border-bottom: 1px solid rgb(0 0 0) !important;
-      }
-       .header-absolute.header-layout-01 {
-        background-color: #fff !important;
-    }
-    .header-absolute .header {
-        background-color: #fff !important;
-    }
-    
-    .col-md-2.col-12.header_twoLi a {
-        color: rgb(121 119 124) !important;
-    }
-    .whiteico {
-        display: none;
-    }
-    img.blackico {
-        display: revert !important;
-        max-width: 88% !important;
-    }
-    a.navigable span {
-        color: rgb(0 0 0) !important;
-    }
-    a.navigable span:hover {
-        color: rgb(0 0 0) !important;
-    }
-    @media only screen and (min-width: 752px) {
-        .a {
-            fill: #000000 !important;
-        }
-    }
-    li.level-top.menu-dropdown.megamenu-dropdow.shop span {
-        color: black !important;
-    }
-    li.level-top.menu-dropdown.megamenu-dropdow.discover span {
-        color: black !important;
-    }
-    li.level-top.menu-dropdown.megamenu-dropdow.about span {
-        color: black !important;
-    }
-    li.level-top.menu-dropdown.megamenu-dropdow.custom span {
-        color: black !important;
-    }
-    {% endif %}
-    
-  </style> 
-{% endif %}
-
-{% if template.name == 'cart' %}
-<style>
-  .header-absolute.header-layout-01 {
-      background-color: #fff !important;
-  }
-  .header-absolute .header {
-      background-color: #fff !important;
-  }
-  
-  .col-md-2.col-12.header_twoLi a {
-      color: rgb(121 119 124) !important;
-  }
-  .whiteico {
-      display: none;
-  }
-  img.blackico {
-      display: revert !important;
-      max-width: 88% !important;
-  }
-  a.navigable span {
-      color: rgb(0 0 0) !important;
-  }
-  a.navigable span:hover {
-      color: rgb(0 0 0) !important;
-  }
-  
-  .a {
-      fill: #000000 !important;
-  }
-  .header-inner .site-nav {
-      border-bottom: 1px solid rgb(0 0 0) !important;
-      line-height: 2em;
-      width: 100%;
-      padding: 12px;
-      padding-top: 0px !important;
-  }
-  
-  li.level-top.menu-dropdown.megamenu-dropdow.shop span {
-      color: black !important;
-  }
-  li.level-top.menu-dropdown.megamenu-dropdow.discover span {
-      color: black !important;
-  }
-  li.level-top.menu-dropdown.megamenu-dropdow.about span {
-      color: black !important;
-  }
-  li.level-top.menu-dropdown.megamenu-dropdow.custom span {
-      color: black !important;
-  }
-
-</style>
-
-{% endif %}
 
 
 
@@ -540,27 +164,24 @@ a.navigable span:hover {
   {% render 'shogun-head' %}
     {% comment %}<script async src="https://assets.apphero.co/script_tags/973_736395.js"></script>
     <script async src="https://jade-trau-dev.myshopify.com/admin/themes/125854941348?key=assets%2Fstylesheet.css"></script>{% endcomment %}
-  <!-- Hotjar Tracking Code for https://www.jadetrau.com -->
+  <!-- Hotjar: load after page load to improve initial LCP -->
 <script>
-    (function(h,o,t,j,a,r){
-        h.hj=h.hj||function(){(h.hj.q=h.hj.q||[]).push(arguments)};
-        h._hjSettings={hjid:2929258,hjsv:6};
-        a=o.getElementsByTagName('head')[0];
-        r=o.createElement('script');r.async=1;
-        r.src=t+h._hjSettings.hjid+j+h._hjSettings.hjsv;
-        a.appendChild(r);
-    })(window,document,'https://static.hotjar.com/c/hotjar-','.js?sv=');
+    window.addEventListener('load', function() {
+        (function(h,o,t,j,a,r){
+            h.hj=h.hj||function(){(h.hj.q=h.hj.q||[]).push(arguments)};
+            h._hjSettings={hjid:2929258,hjsv:6};
+            a=o.getElementsByTagName('head')[0];
+            r=o.createElement('script');r.async=1;
+            r.src=t+h._hjSettings.hjid+j+h._hjSettings.hjsv;
+            a.appendChild(r);
+        })(window,document,'https://static.hotjar.com/c/hotjar-','.js?sv=');
+    });
 
-  
-
-    var windowsize = $(window).width(); 
- 
+    var windowsize = $(window).width();
     function checkWidth() {
         windowsize = $(window).width();
     }
-    // Execute on load
     checkWidth();
-    // Bind event listener
     $(window).resize(checkWidth);
 </script>
 {% include 'hulk_po_vd.liquid' %}
@@ -574,7 +195,7 @@ a.navigable span:hover {
   {% include 'pagefly-app-header' %}</head>
   {%- assign has_transprent_header_page = page.metafields.custom.transparent_header -%}
     
-  <body id="{{ page_title | handle }}" data-page="{{page.handle}}" class="{%- if has_transprent_header_page and template != 'index' -%}transprent-header {% else %} {% if template != 'index' %}{% if page.handle == 'homepage-offline1' %} {% else %} default-header{% endif %} {% endif %}{%- endif -%}{% if collection.handle == 'bridal' or collection.handle == 'engagement-rings-setting-only' or collection.handle == 'engagement-ring' or page.handle == 'bridal' %} bridal-header {% endif %} {% if template == nill %}iwish{% endif %} {% if settings.layout_width_body %}boxed-layout {% endif %}{{ settings.layout_fullpage_ancho}}{% if customer %} customer-logged-in{% endif %}{% if settings.body_rtl %} rtl{% else %} ltr{% endif %} {% if page.handle == 'homepage-offline1' %} template-index {% else %}template-{{ template | replace: '.', ' ' | truncatewords: 1, '' | handle }}{% endif %}"><!--PAGE_PRELOADER_HTML-->
+  <body id="{{ page_title | handle }}" data-page="{{page.handle}}" class="{%- if has_transprent_header_page and template != 'index' -%}transprent-header {% else %} {% if template != 'index' %}{% if page.handle == 'homepage-offline1' %} {% else %} default-header{% endif %} {% endif %}{%- endif -%}{% if collection.handle == 'bridal' or collection.handle == 'engagement-rings-setting-only' or collection.handle == 'engagement-ring' or page.handle == 'bridal' %} bridal-header {% endif %}{% if product.tags contains 'Personal_gift' %} personal-gift-product{% endif %} {% if template == nill %}iwish{% endif %} {% if settings.layout_width_body %}boxed-layout {% endif %}{{ settings.layout_fullpage_ancho}}{% if customer %} customer-logged-in{% endif %}{% if settings.body_rtl %} rtl{% else %} ltr{% endif %} {% if page.handle == 'homepage-offline1' %} template-index {% else %}template-{{ template | replace: '.', ' ' | truncatewords: 1, '' | handle }}{% endif %}"><!--PAGE_PRELOADER_HTML-->
 
     {% comment %}
     <div id="loading"></div>
@@ -738,7 +359,7 @@ a.navigable span:hover {
     </script>
 
     <script src="{{ "parallax.js" | asset_url }}" defer></script>
-    {{ 'vendor.js' | asset_url | script_tag }}
+    <script src="{{ 'vendor.js' | asset_url }}" defer></script>
     <script src="{{ 'slick.js' | asset_url }}" defer></script>
     <script src="{{ 'jquery_newcore.js' | asset_url }}" defer></script>
     <script src="{{ 'function_theme.js' | asset_url }}" defer></script>
@@ -821,70 +442,67 @@ a.navigable span:hover {
   </script>
   <script defer src="https://connect.podium.com/widget.js#ORG_TOKEN=3c823f85-9af4-46d3-87a6-ebcd3ad3d4ac" id="podium-widget" 
           data-organization-api-token="3c823f85-9af4-46d3-87a6-ebcd3ad3d4ac"></script>
-  <script>   
-    function checkForElement() {
-      const element_imagebox = document.querySelector('#our-custom-gallery .imagebox');
-    
-      if (element_imagebox) {  
-        var elements = document.querySelectorAll('#our-custom-gallery .imagebox');
- 
-        elements.forEach(function(element) {
-          element.addEventListener("click", function() {
+  <script>
+    (function() {
+      function initOurCustomGallery() {
+        var container = document.querySelector('#our-custom-gallery');
+        if (!container) return;
+        var boxes = container.querySelectorAll('.imagebox');
+        if (!boxes.length) return;
+        boxes.forEach(function(element) {
+          if (element.dataset.galleryInit) return;
+          element.dataset.galleryInit = '1';
+          element.addEventListener('click', function() {
             var innerDiv = element.querySelector('.imagebox__title');
-
-            if(innerDiv != null){
-              if (innerDiv.textContent.trim() != "") { 
-                element.classList.toggle('clicked');
-                const hasImage = element.querySelector('.imagebox__hover img') == null; 
-                
-                if (hasImage) {
-                  element.classList.toggle('imagnotexist');
-                } 
+            if (innerDiv && innerDiv.textContent.trim() !== '') {
+              element.classList.toggle('clicked');
+              if (element.querySelector('.imagebox__hover img') == null) {
+                element.classList.toggle('imagnotexist');
               }
-            } 
-              
-            
+            }
           });
-        });    
-        clearInterval(intervalId);  
+        });
       }
-    } 
-    const intervalId = setInterval(checkForElement, 100);
 
+      var galleryRoot = document.querySelector('main.main-content') || document.body;
+      if (!galleryRoot) {
+        document.addEventListener('DOMContentLoaded', initOurCustomGallery);
+        return;
+      }
+      var observer = new MutationObserver(function(mutations) {
+        if (document.querySelector('#our-custom-gallery .imagebox')) {
+          initOurCustomGallery();
+          observer.disconnect();
+        }
+      });
+      observer.observe(galleryRoot, { childList: true, subtree: true });
+      initOurCustomGallery();
+    })();
 
-    // setTimeout(function () { 
-    //   if ($('.slider-slick-menu').length) { 
-    //       $('.slider-slick-menu').slick({ 
-    //         arrows: true,
-    //         infinite: true,
-    //         speed: 300,
-    //         slidesToShow: 3,
-    //         slidesToScroll: 1,
-    //         centerMode: true, 
-    //         adaptiveHeight: true,
-    //         centerPadding: '0px',
-    //         centerMode: true,
-    //         nextArrow: '<button type="button" data-role="none" class="slick-next slick-arrow slick-initialized slick-slider" aria-label="Next" role="button" >{% include "arrow-right" %}</button>',
-    //         prevArrow: '<button type="button" data-role="none" class="slick-prev slick-arrow" aria-label="Previous" role="button" >{% include "arrow-left" %}</button>',
-    //       });
-    //   }
-    // }, 100); 
-
-    // Define the function you want to execute
-    function myFunctionCloseChatAutoOpen() {
-      // Your code here
-       $(".Prompt__CloseButton").click();
-    }
-    
-    // Set interval to execute the function every 10 seconds (10000 milliseconds)
-    setInterval(myFunctionCloseChatAutoOpen, 1000);
+    (function() {
+      var chatCloseInterval;
+      function closeChatIfOpen() {
+        var btn = document.querySelector('.Prompt__CloseButton');
+        if (btn) btn.click();
+      }
+      document.addEventListener('DOMContentLoaded', function() {
+        chatCloseInterval = setInterval(closeChatIfOpen, 5000);
+        setTimeout(function() { clearInterval(chatCloseInterval); }, 30000);
+      });
+    })();
   </script>
   <script type="text/javascript">
-    var i,yourImg=document.querySelectorAll("img");
-    for(i=0;i<yourImg.length;i++){
-      if(yourImg[i].hasAttribute("fetchpriority","high")){yourImg[i].setAttribute("loading","eager")}else{yourImg[i].setAttribute("loading","lazy")};
-      if(yourImg[i].hasAttribute("alt","")){}else{yourImg[i].setAttribute("alt","")};
-    }
+    (function(){
+      var imgs = document.querySelectorAll("img");
+      for (var i = 0; i < imgs.length; i++) {
+        var img = imgs[i];
+        if (img.getAttribute("fetchpriority") === "high") {
+          img.setAttribute("loading", "eager");
+        } else {
+          img.setAttribute("loading", "lazy");
+        }
+      }
+    })();
   </script>
   <script defer src="https://static.shopmy.us/Affiliates/sms_aff_clicktrack.js"></script>  
   {% unless template == 'collection' or template == 'product' or template == 'search' %}

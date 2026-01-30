@@ -4,10 +4,10 @@
       <div class="pdp_materials_inner">
         <div class="pdp_materials_inner_box_img">  
           {% if product.metafields.global.diamond_education_img.value != null %}
-            <img src="{{ product.metafields.global.diamond_education_img.value | img_url:'master' }}" alt="" title="" width="100%">
+            <img src="{{ product.metafields.global.diamond_education_img.value | img_url: '800x' }}" srcset="{{ product.metafields.global.diamond_education_img.value | img_url: '600x' }} 600w, {{ product.metafields.global.diamond_education_img.value | img_url: '800x' }} 800w" sizes="(max-width: 768px) 100vw, 800px" alt="{{ product.metafields.global.diamond_education_title.value | default: section.settings.title | escape }}" loading="lazy" width="800">
           {% else %} 
             {% if section.settings.image != blank %}
-            <img src="{{ section.settings.image | img_url:'master' }}" alt="" title="" width="100%">
+            <img src="{{ section.settings.image | img_url: '800x' }}" srcset="{{ section.settings.image | img_url: '600x' }} 600w, {{ section.settings.image | img_url: '800x' }} 800w" sizes="(max-width: 768px) 100vw, 800px" alt="{{ section.settings.title | escape }}" loading="lazy" width="800">
             {% else %}
             <div class="onboard">
               {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
